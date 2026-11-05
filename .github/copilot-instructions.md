@@ -1,0 +1,42 @@
+# NeurIPS 2026 Reproduction Workspace
+
+This workspace supports participation in the [NeurIPS 2026 ML Intern Reproductions](https://huggingface.co/Neurips-2026-MLIntern-Repro) event. The event page currently marks many logistics and submission details as TBD. Check the latest official guide, claim list, and starter template before treating any format or deadline here as final; official instructions take precedence.
+
+## Checking event rules
+
+- Before event-related work or advice, open the official event page and check its latest linked guide, claim list, and starter template when available. This applies to paper or claim selection, experiment planning, rule interpretation, and preparing or publishing a submission. If the sources cannot be reached, say so and do not present remembered rules or dates as current.
+- Compare the current official information with these instructions. If a detail previously marked TBD is announced, or a rule or deadline changes, tell the user what changed and cite the official source. Recommend the specific update needed in this file; do not silently change competition rules or deadlines here.
+
+## Reproduction standards
+
+- Define the claim before experimenting. Record the paper title and version, authors, link, claim ID if available, exact page/table/figure/equation, paper-reported value, metric, dataset and split, model, and evaluation protocol. Prefer a claim from the official claim list when available.
+- Write down the intended reproduction protocol before running: entry point, data and preprocessing, checkpoint, evaluation procedure, expected outputs, and any known deviations. Mark missing details as unknown and investigate them; do not silently guess or present an implementation choice as a paper requirement.
+- Prefer the authors' official code, checkpoint, and data. Record the source revision or artifact identifier. Distinguish paper instructions from implementation choices. Do not silently change upstream code; keep necessary local patches small and document what changed and why.
+- Estimate compute, storage, and network needs before starting. For stochastic experiments, use the paper's seed/repetition procedure when stated; otherwise justify the number of runs and report every run, not only the best one.
+- Start with a smoke test, then run the planned experiment. A smoke test or partial run is useful for debugging, but is not evidence that the claim was reproduced.
+- Make experiments repeatable. Record the exact command, configuration, code revision, seed(s), software versions, relevant hardware, runtime, data/checkpoint identifiers, and any deviations from the paper. Pin dependencies with the repository's existing mechanism; use a lockfile or container when appropriate.
+- Preserve complete run output, including failed runs. Do not overwrite or selectively omit runs when reporting results. Keep large artifacts out of version control when appropriate, but provide stable public links or clear retrieval instructions.
+- Compare the reproduced and reported values using the paper's stated tolerance or evaluation procedure. If none is specified, explain the comparison criterion and its limitations rather than inventing an authoritative threshold.
+
+## Verdicts and reporting
+
+- Use only the event's verdicts: `verified`, `falsified`, or `inconclusive`.
+- Use `verified` only when the stated protocol was followed and the observed result agrees under a justified comparison criterion. Describe meaningful variance and any reduced scale.
+- Use `falsified` only when a valid, sufficiently controlled experiment provides evidence against the claim. Include the runnable evidence and distinguish a problem in the paper's claim from a bug, environment mismatch, or reproduction error.
+- Use `inconclusive` when evidence is insufficient, the run is incomplete, compute/data access is limiting, or confounders prevent a sound conclusion. State what remains unresolved.
+- Report both the paper's number and the observed number, with units and metric definitions. Be explicit about deviations, failed attempts, uncertainty, and limitations; do not imply full-scale reproduction when using fewer steps, less data, or different hardware.
+
+## Submission and workspace hygiene
+
+- Follow the current official requirement of one public Hugging Face Space per paper unless the rules change. The published checklist currently calls for a runnable experiment script, exact environment, paper and observed results, full run logs, verdict, and agent trace. Make each item easy to locate, and adapt to the official folder layout and starter template when released instead of inventing a competing format.
+- Keep the agent conversation trace separate from experiment stdout/stderr logs. For VS Code Copilot, open the session in the Chat view, run `Chat: Export Chat...` from the Command Palette, and save the JSON transcript. VS Code also offers `Copy All` from the chat context menu to copy the conversation as Markdown. Review the export before sharing; do not assume a VS Code export by itself meets the event's Hub dataset format or publishing requirements. Use the event's official publishing method when available. For other agents, use their native export and follow the same review and format checks.
+- Keep credentials, access tokens, private data, and personal information out of source, logs, notebooks, and agent traces. Inspect public artifacts before publishing; do not publish data or model files unless their licenses and terms permit it.
+- Track the per-participant limit of five papers. Ask before starting another paper if this workspace already tracks five.
+- Preserve existing user work. Avoid destructive cleanup, expensive training, or large downloads without first explaining the cost or risk. Prefer focused scripts and documented commands over opaque notebook-only workflows.
+- When making code changes, add or update focused tests where practical and run the narrowest relevant check. Do not present unrun commands or tests as successful.
+
+## Working with AI agents
+
+- Separate facts from hypotheses. Cite the source file, paper passage, command output, or run log behind substantive conclusions.
+- Ask for confirmation before spending substantial compute, using paid services, uploading artifacts, or publishing anything. Never expose secrets in prompts, traces, or generated files.
+- Record the agent and model actually used, the extent of human assistance, and whether other reproductions were consulted, as requested by the event page. Keep agent contributions and human changes transparent; do not fabricate traces or claim that an agent performed work it did not perform.
