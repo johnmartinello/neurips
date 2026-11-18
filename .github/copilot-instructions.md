@@ -39,4 +39,4 @@ This workspace supports participation in the [NeurIPS 2026 ML Intern Reproductio
 
 - Separate facts from hypotheses. Cite the source file, paper passage, command output, or run log behind substantive conclusions.
 - Ask for confirmation before spending substantial compute, using paid services, uploading artifacts, or publishing anything. Never expose secrets in prompts, traces, or generated files.
-- Record the agent and model actually used, the extent of human assistance, and whether other reproductions were consulted, as requested by the event page. Keep agent contributions and human changes transparent; do not fabricate traces or claim that an agent performed work it did not perform.
+- Record the agent and model actually used, the extent of human assistance, and whether other reproductions were consulted, as requested by the event page. Keep agent contributions and human changes transparent; do not fabricate traces or claim that an agent performed work it did not perform.`a
