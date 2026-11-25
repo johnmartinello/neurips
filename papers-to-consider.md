@@ -138,6 +138,100 @@ Candidate papers found through the official NeurIPS 2026 ML Intern Reproductions
 - **Claim ID / exact paper location:** To confirm in the official listing and paper before running.
 - **Initial note:** The reported gains are modest; verify confidence intervals, within-user/study pairing, aggregation across studies, exact model versions, and data access terms. The low absolute accuracy does not support confident prediction of an individual's privacy decisions.
 
+## FedAdaVR: Adaptive Variance Reduction for Robust Federated Learning under Limited Client Participation
+
+- **Status:** Option to consider; not yet selected.
+- **Paper:** Version 3, arXiv:2601.22204.
+- **Authors:** S M Ruhul Kabir Howlader, Xiao Chen, Yifei Xie, Lu Liu.
+- **Paper:** https://arxiv.org/abs/2601.22204v3
+- **Claim provided by the user:** Quantizing historical client updates reduces their server-side storage payload while retaining competitive CIFAR-10 learning behavior; communication remains FP32.
+- **Paper location:** Table 4 estimates server-side storage across model sizes and client populations; Figure 10 compares accuracy and loss for the four precisions on CIFAR-10 with LQ-1 partitioning. The official claim ID remains unconfirmed.
+- **Task provided by the user:** Implement and audit the specified storage formats, then reproduce the matched four-precision learning/storage trade-off.
+- **Initial note:** FP32, FP16, Int8 and packed Int4 apply to stored historical updates, not client-server communication. The paper reports nominal value-payload reductions of 50%, 75% and 87.5% for FP16, Int8 and Int4 relative to FP32; account for scales, padding and other overhead separately. The CIFAR-10 LQ-1 setup uses 250 clients, five participating per round, 1,500 rounds and the final 150 rounds for average accuracy. Exact implementation and experiment configuration still need verification.
+
+## DisRFM: Polar Riemannian Flow Matching for Structure-Preserving Graph Domain Adaptation
+
+- **Status:** Option to consider; not yet selected.
+- **Paper:** Version 2, arXiv:2602.00656.
+- **Authors:** Yingxu Wang, Xinwang Liu, Mengzhu Wang, Siyang Gao, Nan Yin.
+- **Paper:** https://arxiv.org/abs/2602.00656v2
+- **Claim provided by the user:** The reported polar-flow adaptation system improves target classification over its no-flow/radial/angular/polar ablations on the tested Mutagenicity transfers.
+- **Paper location:** Table 2 in the current v2 paper reports component ablations on Mutagenicity; Table 1 is the broader cross-domain benchmark. The official claim ID remains unconfirmed.
+- **Task provided by the user:** Reproduce the component-ablation improvement with target-label isolation and exact domain provenance.
+- **Initial note:** DisRFM is an unsupervised graph domain adaptation method: source labels train the classifier, while target labels must remain isolated from training and model selection. It represents graph embeddings using Riemannian polar coordinates and combines radial alignment, confidence-filtered angular alignment and topology-conditioned flow matching. The tested Mutagenicity partitions (M0-M3), exact graph construction, provenance and ablation protocol need verification before running; the paper reports five independent runs and A100 hardware.
+
+## How Does RL Post-training Induce Skill Composition? A Case Study on Countdown
+
+- **Status:** Option to consider; not yet selected.
+- **Paper:** Version 2, arXiv:2512.01775.
+- **Authors:** Simon Park, Simran Kaur, Sanjeev Arora.
+- **Paper:** https://arxiv.org/abs/2512.01775v2
+- **Authors' code:** https://github.com/princeton-pli/RL-skill-comp
+- **Claim provided by the user:** Reproduce fixed-length compositional transfer after removing the A/B+C pattern and its entire n=4 derivative family from RL training.
+- **Paper location:** The v2 paper describes the result in Figure 3 and Appendix B.2 (full held-out family in Table 8); the user-provided event image labels it Table 7. The official claim ID remains unconfirmed.
+- **Task provided by the user:** Reproduce fixed-length compositional transfer after removing the A/B+C pattern and its entire n=4 derivative family from RL training.
+- **Initial note:** This tests compositional rather than length generalization by holding Countdown input size fixed while withholding the canonical pattern A/B+C and its four-number extensions from RL training. The paper's setup uses Qwen2.5 models and GRPO; evaluation samples 32 answers per held-out question at temperature 0.6 and analyzes pattern coverage and precision, not just aggregate pass@k. Verify the exact canonicalization, all excluded derivatives, training/evaluation splits, seeds and checkpoints. The exclusion is from RL training, not necessarily pretraining, so do not claim the base model never saw these patterns.
+
+## Fisher Information and the Geometry of Memorization in Neural Networks
+
+- **Status:** Option to consider; not yet selected.
+- **Paper:** https://arxiv.org/abs/2610.16161 · [Event claim, index position 879](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/blob/main/site/p/2610.16161.json)
+- **Claim:** Projecting the first convolutional layer of a ResNet-20 onto about 45 leading Fisher directions retains about 78% CIFAR-10 test accuracy (83% before projection), but accuracy on 500 memorized noise images falls to about 23%. The last layer does not show the same separation (Figure 1A–B).
+
+## Compositional Reasoning in Language Models under Reinforcement Learning Post-Training
+
+- **Status:** Option to consider; not yet selected.
+- **Paper:** https://arxiv.org/abs/2609.19465 · [Event claim, index position 776](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/blob/main/site/p/2609.19465.json)
+- **Claim:** At test length 10, Qwen3-4B trained on compound tasks reaches about 53% exact match on Level III branch-and-merge tasks, versus about 0% after training on atomic tasks alone. Both reach at least 95% on the corresponding atomic tasks (Figure 3).
+
+## Robustness of Internal Signals for Hallucination Detection in Vision-Language Models
+
+- **Status:** Option to consider; not yet selected.
+- **Paper:** https://arxiv.org/abs/2610.27041 · [Event claim, index position 914](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/blob/main/site/p/2610.27041.json)
+- **Claim:** For LLaVA-1.5-13B captions on 5,000 COCO validation images, replacing the image with a blank gray image barely changes the attention-based PAS detector's AUPRC (0.514 to 0.509), while the negative-log-likelihood detector drops from 0.447 to 0.181.
+
+## Diversity Curves for Graph Representation Learning
+
+- **Status:** Option to consider; not yet selected.
+- **Paper:** https://arxiv.org/abs/2605.06466 · [Event claim, index position 335](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/blob/main/site/p/2605.06466.json)
+- **Claim:** On 240 synthetic graphs from four graph families, shortest-path diversity curves achieve a silhouette score of 0.42 ± 0.03 versus 0.28 ± 0.04 for the strongest baseline, the shortest-path graph kernel (Table 1).
+
+## The Labeling Problem in Hallucination Detection Benchmarks: An Empirical Evaluation
+
+- **Status:** Option to consider; not yet selected.
+- **Paper:** https://arxiv.org/abs/2610.08026 · [Event claim, index position 857](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/blob/main/site/p/2610.08026.json)
+- **Claim:** Changing the GPT-5-mini judge's criterion from faithfulness to a reference answer to factual correctness improves agreement with human factual-correctness labels across three answer-generating models. The largest gain is for Mistral-7B answers: Cohen's kappa rises from 0.194 to 0.626.
+
+## Learning Options for Compositional Motor Control with Adapter Banks
+
+- **Status:** Option to consider; not yet selected.
+- **Paper:** https://arxiv.org/abs/2609.17042 · [Event claim, index position 773](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/blob/main/site/p/2609.17042.json)
+- **Claim:** After 350 steps optimizing how to combine movements in a frozen controller, the adapter-bank student reaches about 0.005 final hand-position L1 error on a novel two-petal trajectory, versus about 0.04 for the rule-input-conditioned teacher.
+
+## Exposing and Mitigating Temporal Attack in Deepfake Video Detection
+
+- **Status:** Option to consider; not yet selected.
+- **Paper:** https://arxiv.org/abs/2605.07398 · [Event claim, index position 356](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/blob/main/site/p/2605.07398.json)
+- **Claim:** Across six video test sets and four temporal perturbations, SpinShield improves AUC by an average of 21.30 percentage points over the strongest video-level baseline.
+
+## ECG-Reasoning-Benchmark: A Benchmark for Evaluating Clinical Reasoning Capabilities in ECG Interpretation
+
+- **Status:** Option to consider; not yet selected.
+- **Paper:** https://arxiv.org/abs/2603.14326 · [Event claim, index position 222](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/blob/main/site/p/2603.14326.json)
+- **Claim:** On PTB-XL, Qwen3-VL-8B-Instruct completes only 5.80% of reasoning chains under the strict criterion. Its diagnostic accuracy is 53.70% when asked directly and 87.48% when given the ground-truth reasoning history.
+
+## Mapping Uncharted Symmetries: Machine Discovery in Combinatorics
+
+- **Status:** Option to consider; not yet selected.
+- **Paper:** https://arxiv.org/abs/2605.19063 · [Event claim, index position 490](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/blob/main/site/p/2605.19063.json)
+- **Claim:** On 2,366 noncrossing partitions with homogeneity fixed at 2, MapSeek-Functional satisfies all prescribed counting constraints in 49/50 runs with no validation split, 18/50 with 5% validation, and 2/50 with 10% validation (Table 1). Satisfying those finite constraints is not a proof of a general formula.
+
+## ITPEval: Benchmarking Formal Translation Across Interactive Theorem Provers
+
+- **Status:** Option to consider; not yet selected.
+- **Paper:** https://arxiv.org/abs/2607.19407 · [Event claim, index position 719](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/blob/main/site/p/2607.19407.json)
+- **Claim:** On a single zero-shot attempt per directed translation pair, the target prover accepts 57/192 (29.7%) of GPT-5.5's proof translations on the controlled benchmark, compared with 36/696 (5.2%) on the cross-library benchmark.
+
 ## Claim-list browsing progress
 
 - Current position reported by the user: page 194/1046.
