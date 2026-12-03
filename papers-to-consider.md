@@ -117,11 +117,12 @@ Candidate and selected papers found through the official NeurIPS 2026 ML Intern 
 - **Paper:** Version 1, arXiv:2611.10858.
 - **Authors:** Zhakshylyk Nurlanov, Tobias Weißberg, Florian Bernard.
 - **Paper:** https://arxiv.org/abs/2611.10858v1
-- **Authors' code:** https://github.com/nurlanov-zh/VectorMark (pinned at commit `728bb92ba662af74e2b76f6f116fb021a43e8e6b`)
+- **Authors' repository:** https://github.com/nurlanov-zh/VectorMark (inspected at commit `728bb92ba662af74e2b76f6f116fb021a43e8e6b`).
 - **Official event claim:** https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/resolve/main/data/p/2611.10858.json
 - **Claim (from the live official claim list):** On 1,000 MS-COCO val images at per-key FPR 1e-6, VectorMark's strict all-colluder TPR under K-user averaging is 1.00 at K=5 and 0.996 at K=10, versus at most 0.945 (K=5) and 0.171 (K=10) for any baseline (SS-DFT), while keeping 0.985 single-key TPR under geometric transforms, where every baseline is at or below 0.491.
 - **Paper location:** Table 1, page 6.
-- **Initial note:** Appendix C reports ~280 seconds for the main evaluation grid using the released model (full training reported ~25h on one H200). Inspect the analytic calibration behind the per-key FPR of 1e-6 (1,000 images cannot empirically establish such a low tail rate), reproduce strict all-colluder TPR under identical image/attack draws, and track visual quality alongside detection.
+- **Reproduction blocker (Dec 3, 2026):** The authors' repository says the code and pretrained models are coming soon. The event card's reference to a released model conflicts with the repository; check for updates or contact the authors. An independent implementation remains possible, but the inspected paper sections leave architecture and training details to clarify. A partial implementation or different result alone would not falsify the claim.
+- **Initial note:** Appendix C reports ~280 seconds for the main evaluation grid and ~25 hours on one H200 for training; these are author-reported costs, not estimates for our hardware. Inspect the analytic calibration behind the per-key FPR of 1e-6, reproduce strict all-colluder TPR under identical image/attack draws, and track visual quality alongside detection. Tests of key geometry or calibration alone do not reproduce the image-level claim.
 
 ## scShapeBench: Discovering geometry from high dimensional scRNAseq data
 
