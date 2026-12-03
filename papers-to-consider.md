@@ -1,6 +1,24 @@
 # Papers to consider
 
-Candidate papers found through the official NeurIPS 2026 ML Intern Reproductions site. This is a shortlist, not a selection or reproduction record; verify the current claim ID and paper details against the official list before starting work.
+Candidate and selected papers found through the official NeurIPS 2026 ML Intern Reproductions site. Verify the latest claim card and paper details against the live official list before starting experiments.
+
+## Selected papers (3/5 — up to 2 more may be added later)
+
+1. **`2611.10858`** — *Beyond Bit Matching: Orthogonal Watermarks for Collusion-Resistant Image Fingerprinting* (VectorMark)
+2. **`2603.05228`** — *The Geometric Inductive Bias of Grokking: Bypassing Phase Transitions via Architectural Topology*
+3. **`2609.17376`** — *Large Language Models Develop Belief State Geometry In-Context*
+
+## The Geometric Inductive Bias of Grokking: Bypassing Phase Transitions via Architectural Topology
+
+- **Status:** Selected (3/5).
+- **Paper:** Version 3, arXiv:2603.05228.
+- **Author:** Alper YILDIRIM.
+- **Paper:** https://arxiv.org/abs/2603.05228v3
+- **Authors' code:** https://github.com/AlperYildirim1/geometric-grokking (pinned at commit `a73f13ec9c5b5af6b8abee796956b0a52927e76a`)
+- **Official event claim:** https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/resolve/main/data/p/2603.05228.json
+- **Claim (from the live official claim list):** Reproduce whether removing data-dependent attention routing permits direct modular-addition generalization, retaining the spherical-with-decay failure and timing limitations. Table 3 reports mean peak test accuracy 100% for uniform LayerNorm and spherical weight decay 0 (each 10/10 reaching 100%), while spherical weight decay 1 has mean peak 97.65% (only 6/10 reaching 100%).
+- **Paper location:** Table 3 and Figure 2.
+- **Initial note:** Small 1-layer Transformer (width 128, 4 heads of dim 32, ReLU MLP width 512, full-batch AdamW) suited for local execution. Compute exact held-out accuracy, per-seed peak within a fixed horizon, and aligned train/test onset curves separately; do not conflate average per-run peak with final or fixed-checkpoint accuracy.
 
 ## Conditional Optimal Bridge for Riemannian Activation Steering (COBRAS)
 
@@ -60,18 +78,19 @@ Candidate papers found through the official NeurIPS 2026 ML Intern Reproductions
 
 ## Large Language Models Develop Belief State Geometry In-Context
 
-- **Status:** Option to consider; not yet selected.
+- **Status:** Selected (3/5).
 - **Paper:** Version 2, arXiv:2609.17376.
-- **Authors:** Daniel Balcells, Andrew Jun Lee, Chirag Rastogi, Paul M. Riechers, Adam Shai, Xavier Poncini.
+- **Authors:** Daniel Balcells, Andrew Jun Lee, Chirag Rastogi, Paul Riechers, Adam Shai, Xavier Poncini.
 - **Paper:** https://arxiv.org/abs/2609.17376v2
-- **Official event page:** https://huggingface.co/Neurips-2026-MLIntern-Repro
-- **Claim (from the official claim list):** For Qwen3.5-9B prompted with Wing(α=0.98, x=0.4) data, held-out R² of linearly decoding the belief state from residual activations is ≈0.99 at layers ≳6, versus ≈0.88 from ground-truth NTP or log-NTP. For Strata(α=0.97, t0=0.38, t1=0.54) it is ≈0.96–0.97 at layers ≳2, versus ≈0.89 (log-NTP) and ≈0.80 (NTP).
-- **Claim ID / exact paper location:** To confirm in the official listing and paper before running.
-- **Initial note:** The key reproduction details are exact Wing/Strata data generation, probe train/test split, regularization, and layer-selection procedure, all of which can affect held-out R². Check the authors' configs and scripts before running.
+- **Authors' code:** https://github.com/andrewjlee0/belief-state-geometry-in-context (pinned at commit `b9bd5601da0f445f3f86ce2a1689646f5c91b024`)
+- **Official event claim:** https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/resolve/main/data/p/2609.17376.json
+- **Claim (from the live official claim list):** In pinned Figures 5/26, Wing residual→belief R² is approximately 0.99 versus NTP→belief approximately 0.88, while solid log-NTP→belief is also approximately 0.99 (so the imported Wing claim of improvement over both baselines is not supported by these curves). Strata residual→belief is approximately 0.96–0.97 versus log-NTP approximately 0.89 and NTP approximately 0.80.
+- **Paper location:** Figure 5 (bottom row), page 9 (all parametrizations and LLMs in Appendix L).
+- **Initial note:** Fit per-sequence linear probes on the final 5,000 positions of 20,000-token HMM sequences (20% fit / 80% held-out) across 10 sequences for Qwen3.5-9B, comparing residual activations, ground-truth NTP, and log-NTP by layer. Reported Section 5 probe cost is ~1 GPU-hour per LLM (intervention sweep is outside scope).
 
 ## A Mechanistic Analysis of Looped Reasoning Language Models
 
-- **Status:** Option to consider; not yet selected.
+- **Status:** Excluded (listed in `data/skipped.json` on the live official claim-list Space as of Dec 3, 2026).
 - **Paper:** Version 2, arXiv:2604.11791.
 - **Authors:** Hugh Blayney, Álvaro Arroyo, Johan Obando-Ceron, Pablo Samuel Castro, Aaron Courville, Michael M. Bronstein, Xiaowen Dong.
 - **Paper:** https://arxiv.org/abs/2604.11791v2
@@ -94,15 +113,15 @@ Candidate papers found through the official NeurIPS 2026 ML Intern Reproductions
 
 ## Beyond Bit Matching: Orthogonal Watermarks for Collusion-Resistant Image Fingerprinting
 
-- **Status:** Option to consider; not yet selected.
+- **Status:** Selected (3/5).
 - **Paper:** Version 1, arXiv:2611.10858.
 - **Authors:** Zhakshylyk Nurlanov, Tobias Weißberg, Florian Bernard.
 - **Paper:** https://arxiv.org/abs/2611.10858v1
-- **Authors' code:** https://github.com/nurlanov-zh/VectorMark
-- **Official event page:** https://huggingface.co/Neurips-2026-MLIntern-Repro
-- **Claim (from the official claim list):** On 1,000 MS-COCO val images at per-key FPR 1e-6, VectorMark's strict all-colluder TPR under K-user averaging is 1.00 at K=5 and 0.996 at K=10, versus at most 0.945 (K=5) and 0.171 (K=10) for any baseline (SS-DFT), while keeping 0.985 single-key TPR under geometric transforms, where every baseline is at or below 0.491.
-- **Claim ID / exact paper location:** To confirm in the official listing and paper before running.
-- **Initial note:** Inspect the analytic calibration behind the per-key FPR of 1e-6; 1,000 images cannot empirically establish such a low tail rate. Reproduce the strict all-colluder TPR definition and track visual quality alongside detection.
+- **Authors' code:** https://github.com/nurlanov-zh/VectorMark (pinned at commit `728bb92ba662af74e2b76f6f116fb021a43e8e6b`)
+- **Official event claim:** https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/resolve/main/data/p/2611.10858.json
+- **Claim (from the live official claim list):** On 1,000 MS-COCO val images at per-key FPR 1e-6, VectorMark's strict all-colluder TPR under K-user averaging is 1.00 at K=5 and 0.996 at K=10, versus at most 0.945 (K=5) and 0.171 (K=10) for any baseline (SS-DFT), while keeping 0.985 single-key TPR under geometric transforms, where every baseline is at or below 0.491.
+- **Paper location:** Table 1, page 6.
+- **Initial note:** Appendix C reports ~280 seconds for the main evaluation grid using the released model (full training reported ~25h on one H200). Inspect the analytic calibration behind the per-key FPR of 1e-6 (1,000 images cannot empirically establish such a low tail rate), reproduce strict all-colluder TPR under identical image/attack draws, and track visual quality alongside detection.
 
 ## scShapeBench: Discovering geometry from high dimensional scRNAseq data
 
