@@ -1,0 +1,258 @@
+{
+  "paper": {
+    "arxiv_id": "2602.13483",
+    "version_claim_card": "v2",
+    "version_latest": "v3",
+    "title": "Finding Interpretable Prompt-Specific Circuits in Language Models",
+    "authors": [
+      "Gabriel Franco",
+      "Lucas M. Tassis",
+      "Azalea Rohr",
+      "Mark Crovella"
+    ],
+    "claim_card_url": "https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/resolve/main/data/p/2602.13483.json",
+    "accpp_repo": "https://github.com/gaabrielfranco/finding-interpretable-circuits",
+    "accpp_commit": "f7d30cc4dab224c2e280fd2972d8d0a1b4a4b559",
+    "acc_repo": "https://github.com/gaabrielfranco/pinpointing-attention-causal-communication",
+    "acc_commit": "2a33ff5a878d03cec5efa4986f9db706d397091b"
+  },
+  "seed": 0,
+  "table1_settings": [
+    {
+      "id": "gemma-2-2b__ioi",
+      "task": "ioi",
+      "model_cli": "gemma-2-2b",
+      "model_short": "gemma-2-2b",
+      "n_prompts": 256,
+      "expected_n_traced": 206,
+      "has_fig23": false,
+      "paper": {
+        "acc_nodes_mean": 688,
+        "acc_nodes_se": 12,
+        "accpp_nodes_mean": 87,
+        "accpp_nodes_se": 3,
+        "acc_edges_mean": 7086,
+        "acc_edges_se": 200,
+        "accpp_edges_mean": 215,
+        "accpp_edges_se": 11
+      }
+    },
+    {
+      "id": "gpt2-small__ioi",
+      "task": "ioi",
+      "model_cli": "gpt2-small",
+      "model_short": "gpt2-small",
+      "n_prompts": 256,
+      "expected_n_traced": 230,
+      "has_fig23": true,
+      "canonical_baseline": "Path Patching",
+      "paper": {
+        "acc_nodes_mean": 205,
+        "acc_nodes_se": 2,
+        "accpp_nodes_mean": 85,
+        "accpp_nodes_se": 1,
+        "acc_edges_mean": 639,
+        "acc_edges_se": 9,
+        "accpp_edges_mean": 154,
+        "accpp_edges_se": 3
+      },
+      "paper_fig23": {
+        "acc": {"precision": 0.5758, "recall": 0.7308, "f1": 0.6441},
+        "accpp": {"precision": 0.5588, "recall": 0.7308, "f1": 0.6333},
+        "baselines": {
+          "ACDC": {"precision": 1.0000, "recall": 0.3462, "f1": 0.5143},
+          "EAP": {"precision": 0.6053, "recall": 0.8846, "f1": 0.7188}
+        }
+      }
+    },
+    {
+      "id": "pythia-160m__ioi",
+      "task": "ioi",
+      "model_cli": "EleutherAI/pythia-160m",
+      "model_short": "pythia-160m",
+      "n_prompts": 256,
+      "expected_n_traced": 159,
+      "has_fig23": true,
+      "canonical_baseline": "EAP-IG",
+      "paper": {
+        "acc_nodes_mean": 123,
+        "acc_nodes_se": 2,
+        "accpp_nodes_mean": 76,
+        "accpp_nodes_se": 1,
+        "acc_edges_mean": 354,
+        "acc_edges_se": 8,
+        "accpp_edges_mean": 147,
+        "accpp_edges_se": 4
+      },
+      "paper_fig23": {
+        "acc": {"precision": 0.3056, "recall": 0.7857, "f1": 0.4400},
+        "accpp": {"precision": 0.2703, "recall": 0.7143, "f1": 0.3922},
+        "baselines": {}
+      }
+    },
+    {
+      "id": "gemma-2-2b__gp",
+      "task": "gp",
+      "model_cli": "gemma-2-2b",
+      "model_short": "gemma-2-2b",
+      "n_prompts": 100,
+      "expected_n_traced": 94,
+      "has_fig23": false,
+      "paper": {
+        "acc_nodes_mean": 121,
+        "acc_nodes_se": 20,
+        "accpp_nodes_mean": 8,
+        "accpp_nodes_se": 0,
+        "acc_edges_mean": 806,
+        "acc_edges_se": 159,
+        "accpp_edges_mean": 7,
+        "accpp_edges_se": 1
+      }
+    },
+    {
+      "id": "gpt2-small__gp",
+      "task": "gp",
+      "model_cli": "gpt2-small",
+      "model_short": "gpt2-small",
+      "n_prompts": 100,
+      "expected_n_traced": 100,
+      "has_fig23": true,
+      "canonical_baseline": "ACDC",
+      "paper": {
+        "acc_nodes_mean": 114,
+        "acc_nodes_se": 3,
+        "accpp_nodes_mean": 27,
+        "accpp_nodes_se": 1,
+        "acc_edges_mean": 263,
+        "acc_edges_se": 10,
+        "accpp_edges_mean": 28,
+        "accpp_edges_se": 1
+      },
+      "paper_fig23": {
+        "acc": {"precision": 0.4138, "recall": 0.7500, "f1": 0.5333},
+        "accpp": {"precision": 0.4000, "recall": 0.7500, "f1": 0.5217},
+        "baselines": {
+          "Edge Pruning": {"precision": 0.5455, "recall": 0.7500, "f1": 0.6316}
+        }
+      }
+    },
+    {
+      "id": "pythia-160m__gp",
+      "task": "gp",
+      "model_cli": "EleutherAI/pythia-160m",
+      "model_short": "pythia-160m",
+      "n_prompts": 100,
+      "expected_n_traced": 99,
+      "has_fig23": false,
+      "paper": {
+        "acc_nodes_mean": 63,
+        "acc_nodes_se": 3,
+        "accpp_nodes_mean": 33,
+        "accpp_nodes_se": 2,
+        "acc_edges_mean": 132,
+        "acc_edges_se": 8,
+        "accpp_edges_mean": 52,
+        "accpp_edges_se": 4
+      }
+    },
+    {
+      "id": "gpt2-small__gt",
+      "task": "gt",
+      "model_cli": "gpt2-small",
+      "model_short": "gpt2-small",
+      "n_prompts": 256,
+      "expected_n_traced": 166,
+      "has_fig23": true,
+      "canonical_baseline": "Path Patching",
+      "paper": {
+        "acc_nodes_mean": 176,
+        "acc_nodes_se": 3,
+        "accpp_nodes_mean": 45,
+        "accpp_nodes_se": 1,
+        "acc_edges_mean": 594,
+        "acc_edges_se": 12,
+        "accpp_edges_mean": 81,
+        "accpp_edges_se": 2
+      },
+      "paper_fig23": {
+        "acc": {"precision": 0.4000, "recall": 1.0000, "f1": 0.5714},
+        "accpp": {"precision": 0.3750, "recall": 1.0000, "f1": 0.5455},
+        "baselines": {
+          "EAP": {"precision": 0.4348, "recall": 0.8333, "f1": 0.5714},
+          "ACDC": {"precision": 0.5789, "recall": 0.9167, "f1": 0.7097},
+          "Edge Pruning": {"precision": 0.5263, "recall": 0.8333, "f1": 0.6452}
+        }
+      }
+    },
+    {
+      "id": "pythia-160m__gt",
+      "task": "gt",
+      "model_cli": "EleutherAI/pythia-160m",
+      "model_short": "pythia-160m",
+      "n_prompts": 256,
+      "expected_n_traced": 39,
+      "has_fig23": false,
+      "paper": {
+        "acc_nodes_mean": 78,
+        "acc_nodes_se": 4,
+        "accpp_nodes_mean": 43,
+        "accpp_nodes_se": 5,
+        "acc_edges_mean": 177,
+        "acc_edges_se": 13,
+        "accpp_edges_mean": 88,
+        "accpp_edges_se": 12
+      }
+    }
+  ],
+  "profiles": {
+    "smoke": {
+      "description": "Fast end-to-end smoke test (n=8 GPT-2 Small IOI, ACC + ACC++)",
+      "settings": ["gpt2-small__ioi"],
+      "override_n_prompts": 8,
+      "run_interventions": false
+    },
+    "partial": {
+      "description": "Official claim-card partial profile (GPT-2 Small IOI n=256 + Figure 23 P/R/F1)",
+      "settings": ["gpt2-small__ioi"],
+      "override_n_prompts": null,
+      "run_interventions": true
+    },
+    "non_gemma": {
+      "description": "All 6 non-Gemma Table 1 settings + all 4 Figure 23 reference-circuit comparisons",
+      "settings": [
+        "gpt2-small__ioi",
+        "gpt2-small__gp",
+        "gpt2-small__gt",
+        "pythia-160m__ioi",
+        "pythia-160m__gp",
+        "pythia-160m__gt"
+      ],
+      "override_n_prompts": null,
+      "run_interventions": true
+    },
+    "gemma": {
+      "description": "Gemma-2 2B IOI (n=256) and GP (n=100) for ACC and ACC++",
+      "settings": [
+        "gemma-2-2b__ioi",
+        "gemma-2-2b__gp"
+      ],
+      "override_n_prompts": null,
+      "run_interventions": false
+    },
+    "full": {
+      "description": "Complete Table 1 (all 8 settings) + complete Figure 23 (all 4 reference-circuit comparisons)",
+      "settings": [
+        "gpt2-small__ioi",
+        "gpt2-small__gp",
+        "gpt2-small__gt",
+        "pythia-160m__ioi",
+        "pythia-160m__gp",
+        "pythia-160m__gt",
+        "gemma-2-2b__ioi",
+        "gemma-2-2b__gp"
+      ],
+      "override_n_prompts": null,
+      "run_interventions": true
+    }
+  }
+}

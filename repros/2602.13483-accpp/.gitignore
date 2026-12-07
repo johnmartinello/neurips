@@ -1,0 +1,22 @@
+# Local environments & caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Large data/model artifacts (store on Modal Volume / HF Bucket, not git)
+artifacts/
+upstream/
+*.graphml
+*.hdf5
+*.h5
+*.parquet
+*.safetensors
+*.bin
+*.pt
+
+# Never commit credentials or raw unscrubbed traces
+.env
+*.pem
+*.key
+traces/*_raw*

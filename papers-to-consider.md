@@ -2,15 +2,29 @@
 
 Candidate and selected papers found through the official NeurIPS 2026 ML Intern Reproductions site. Verify the latest claim card and paper details against the live official list before starting experiments.
 
-## Selected papers (3/5 — up to 2 more may be added later)
+## Selected papers (5/5 — all slots filled)
 
 1. **`2611.10858`** — *Beyond Bit Matching: Orthogonal Watermarks for Collusion-Resistant Image Fingerprinting* (VectorMark)
 2. **`2603.05228`** — *The Geometric Inductive Bias of Grokking: Bypassing Phase Transitions via Architectural Topology*
 3. **`2609.17376`** — *Large Language Models Develop Belief State Geometry In-Context*
+4. **`2602.08616`** — *Breaking the Grid: Distance-Guided Reinforcement Learning in Large Discrete Action Spaces*
+5. **`2602.13483`** — *Finding Interpretable Prompt-Specific Circuits in Language Models* (ACC++)
+
+## Finding Interpretable Prompt-Specific Circuits in Language Models (ACC++)
+
+- **Status:** Selected (5/5).
+- **Paper:** Version 3 (camera-ready NeurIPS 2026; claim card references v2 — Table 1 and core algorithm verified identical between v2 and v3), arXiv:2602.13483.
+- **Authors:** Gabriel Franco, Lucas M. Tassis, Azalea Rohr, Mark Crovella.
+- **Paper:** https://arxiv.org/abs/2602.13483v3 (claim card link: https://arxiv.org/abs/2602.13483v2)
+- **Authors' code:** https://github.com/gaabrielfranco/finding-interpretable-circuits (pinned at commit `f7d30cc4dab224c2e280fd2972d8d0a1b4a4b559`; standalone library: https://github.com/gaabrielfranco/accpp-tracer; original ACC NeurIPS 2025 baseline: https://github.com/gaabrielfranco/pinpointing-attention-causal-communication pinned at commit `2a33ff5a878d03cec5efa4986f9db706d397091b`). Note: the live claim card built from blinded v2 says no official code was found, but v3 unblinds the official repository.
+- **Official event claim:** https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/resolve/main/data/p/2602.13483.json
+- **Claim (from the live official claim list):** Under the same tracing setup, ACC++ circuits for IOI in GPT-2 Small have 85 ± 1 nodes and 154 ± 3 edges versus 205 ± 2 nodes and 639 ± 9 edges for ACC, and across all 8 task/model settings ACC++ circuits are smaller (about 1.8× to 15× fewer nodes and 2× to over 100× fewer edges; the paper summarizes this as 2× to 10× smaller), while keeping precision/recall against reference circuits comparable to ACC.
+- **Paper location:** Table 1, page 5 (supporting: Figures 18, 19, 23 in Appendix E of v2 / Figures 12–14 and 18 in Appendix E of v3).
+- **Initial note:** Start with GPT-2 Small IOI (`n=256`, seed 0) as an explicitly partial profile, then complete all 8 Table 1 task/model settings (IOI/GP/GT on GPT-2 Small and Pythia-160M; IOI/GP on Gemma-2 2B) plus the 4 canonical reference-circuit precision/recall/F1 evaluations (GPT-2 Small IOI/GP/GT and Pythia-160M IOI). Pre-traced HF graphs are not yet published (upstream Issue #1 open), so both ACC and ACC++ are traced from scratch. Target execution platform: Modal (Linux, Python 3.10.17, GPU) to satisfy Gemma-2 2B memory (~25–30 GB ACC++; ~22 GB HDF5 SVD cache for original ACC), avoid upstream Windows `.split("/")` bugs, and match exact pinned `transformer-lens` versions across isolated ACC and ACC++ environments.
 
 ## The Geometric Inductive Bias of Grokking: Bypassing Phase Transitions via Architectural Topology
 
-- **Status:** Selected (3/5).
+- **Status:** Selected (5/5).
 - **Paper:** Version 3, arXiv:2603.05228.
 - **Author:** Alper YILDIRIM.
 - **Paper:** https://arxiv.org/abs/2603.05228v3
@@ -18,7 +32,7 @@ Candidate and selected papers found through the official NeurIPS 2026 ML Intern 
 - **Official event claim:** https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/resolve/main/data/p/2603.05228.json
 - **Claim (from the live official claim list):** Reproduce whether removing data-dependent attention routing permits direct modular-addition generalization, retaining the spherical-with-decay failure and timing limitations. Table 3 reports mean peak test accuracy 100% for uniform LayerNorm and spherical weight decay 0 (each 10/10 reaching 100%), while spherical weight decay 1 has mean peak 97.65% (only 6/10 reaching 100%).
 - **Paper location:** Table 3 and Figure 2.
-- **Initial note:** Small 1-layer Transformer (width 128, 4 heads of dim 32, ReLU MLP width 512, full-batch AdamW) suited for local execution. Compute exact held-out accuracy, per-seed peak within a fixed horizon, and aligned train/test onset curves separately; do not conflate average per-run peak with final or fixed-checkpoint accuracy.
+- **Initial note:** Small 1-layer Transformer (width 128, 4 heads of dim 32, ReLU MLP width 512, full-batch AdamW); full local execution time and memory are unverified. The official card blocks reproduction pending historical code/configuration provenance and matched-control/learning-curve protocol. Compute exact held-out accuracy, per-seed peak within a fixed horizon, and aligned train/test onset curves separately; do not conflate average per-run peak with final or fixed-checkpoint accuracy.
 
 ## Conditional Optimal Bridge for Riemannian Activation Steering (COBRAS)
 
@@ -45,14 +59,15 @@ Candidate and selected papers found through the official NeurIPS 2026 ML Intern 
 
 ## Breaking the Grid: Distance-Guided Reinforcement Learning in Large Discrete Action Spaces
 
-- **Status:** Option to consider; not yet selected.
+- **Status:** Selected (5/5).
 - **Paper:** Version 3, arXiv:2602.08616.
 - **Authors:** Heiko Hoppe, Fabian Akkerman, Wouter van Heeswijk, Maximilian Schiffer.
 - **Paper:** https://arxiv.org/abs/2602.08616v3
-- **Official event page:** https://huggingface.co/Neurips-2026-MLIntern-Repro
+- **Authors' code and data:** https://github.com/HeikoFHH/Distance-Guided-RL (pinned at commit `09eb81fe6ec911c5fac1b1267ac1e17a7aad480e`)
+- **Official event claim:** https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/resolve/main/data/p/2602.08616.json
 - **Claim (from the official claim list):** On the discrete Recommender environment with 343^10 actions, DGRL reaches a median (over 10 seeds) peak training reward of 1941.89 (std 53.86), vs. 783.96 (std 49.54) for the strongest baseline DNC (SA) with A2C, a 147% improvement. DNC (greedy) and Cacla reach about 731.
-- **Claim ID / exact paper location:** To confirm in the official listing and paper before running.
-- **Initial note:** The multi-seed peak-reward comparison is concrete, but reproduction cost and variance depend on the training budget, evaluation cadence, and peak calculation. Check the authors' experiment code and establish those details before running.
+- **Paper location:** Table 9 (continuation of Table 8), page 33; hyperparameters in Appendix D.3.
+- **Initial note:** The official task compares DGRL and DNC (SA) across 10 seeds each; the other two table baselines require additional runs. The released recommender data include the 343-item dataset, selected with `--small_data True`; the default uses 500 items, and `--n_actions 10` is needed for the claim. The repository does not include the original experiment configurations or results. Resolve the exact tuned settings, peak aggregation and evaluation cadence before running. The authors report 56-thread, 64 GB RAM nodes with RTX 4090 GPUs and 2–24 hours depending on algorithm and environment; the Recommender-specific runtime and local hardware feasibility are unknown.
 
 ## Hallucination as Commitment Failure: Larger LLMs Misfire Despite Knowing the Answer
 
@@ -78,7 +93,7 @@ Candidate and selected papers found through the official NeurIPS 2026 ML Intern 
 
 ## Large Language Models Develop Belief State Geometry In-Context
 
-- **Status:** Selected (3/5).
+- **Status:** Selected (5/5).
 - **Paper:** Version 2, arXiv:2609.17376.
 - **Authors:** Daniel Balcells, Andrew Jun Lee, Chirag Rastogi, Paul Riechers, Adam Shai, Xavier Poncini.
 - **Paper:** https://arxiv.org/abs/2609.17376v2
@@ -113,7 +128,7 @@ Candidate and selected papers found through the official NeurIPS 2026 ML Intern 
 
 ## Beyond Bit Matching: Orthogonal Watermarks for Collusion-Resistant Image Fingerprinting
 
-- **Status:** Selected (3/5).
+- **Status:** Selected (5/5).
 - **Paper:** Version 1, arXiv:2611.10858.
 - **Authors:** Zhakshylyk Nurlanov, Tobias Weißberg, Florian Bernard.
 - **Paper:** https://arxiv.org/abs/2611.10858v1
