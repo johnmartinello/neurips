@@ -1,0 +1,179 @@
+{
+  "paper": {
+    "arxiv_id": "2605.06466",
+    "version": "v2",
+    "openreview_id": "CrzgnsQq7F",
+    "title": "Diversity Curves for Graph Representation Learning",
+    "authors": [
+      "Katharina Limbeck",
+      "Nadja Häusermann",
+      "Martin Carrasco",
+      "Guy Wolf",
+      "Bastian Rieck"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2605.06466v2",
+    "claim_card_url": "https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/resolve/main/data/p/2605.06466.json",
+    "upstream_repo": "https://github.com/aidos-lab/diversity_curves",
+    "upstream_commit": "636b834ac5a70b923472600153cb5d863e83c512",
+    "magnipy_repo": "https://github.com/aidos-lab/magnipy",
+    "magnipy_branch": "magnitude_computations",
+    "magnipy_commit": "006af508f706a1bb1fdbb74c67ce691ea0772f03"
+  },
+  "dataset": {
+    "n_low": 10,
+    "n_high": 30,
+    "n_steps": 1,
+    "n_graphs_per_size": 3,
+    "total_graphs": 240,
+    "models": {
+      "ER": {"ER_probs": [0.75], "ER_nps": null},
+      "RPG": {"RPG_probs": [[0.9, 0.1]], "RPG_props": [0.3333333333333333, 0.3333333333333333]},
+      "SBM": {"SBM_probs": [0.8, 0.05], "SBM_blocks": [[0.25, 0.25, 0.25]]},
+      "RG": {"RG_probs": [0.25]}
+    },
+    "n_repeats_diversity_curve": 3,
+    "n_resamples_clustering": 100,
+    "resample_fraction": 0.5
+  },
+  "falsification": {
+    "min_silhouette": 0.35,
+    "must_exceed_best_baseline_by_resample_std": true,
+    "primary_baseline_key": "kernel_shortest_path"
+  },
+  "profiles": {
+    "smoke": {
+      "nrange": [10, 20],
+      "nsteps": 1,
+      "ngraphs": 2,
+      "description": "80-graph smoke test (10 node sizes x 2 graphs x 4 models) exercising StratifiedGroupKFold and all baselines"
+    },
+    "primary": {
+      "nrange": [10, 30],
+      "nsteps": 1,
+      "ngraphs": 3,
+      "description": "Exact unmodified upstream Table 1 and Table S.1 run (240 graphs, n=10..29)"
+    },
+    "sensitivity": {
+      "dataset_seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+      "nrange": [10, 30],
+      "nsteps": 1,
+      "ngraphs": 3,
+      "description": "10 independently regenerated 240-graph datasets for Table 1 methods + make_splits CV leakage diagnostic"
+    }
+  },
+  "table1_methods": [
+    {
+      "key": "divcurves_shortest_path_distance",
+      "display_name": "Diversity Curves (ours)",
+      "tableS1_name": "Shortest Path",
+      "group": "Diversity Curves",
+      "table1_acc_mean": 0.90,
+      "table1_acc_std": 0.06,
+      "table1_silh_mean": 0.42,
+      "table1_silh_std": 0.03
+    },
+    {
+      "key": "kernel_weisfeiler_lehman_optimal_assignment",
+      "display_name": "Kernel WL Opt. Assig.",
+      "tableS1_name": "Kernel WL Optimal Assignment",
+      "group": "Kernel",
+      "table1_acc_mean": 0.90,
+      "table1_acc_std": 0.05,
+      "table1_silh_mean": 0.02,
+      "table1_silh_std": 0.00
+    },
+    {
+      "key": "kernel_shortest_path",
+      "display_name": "Kernel Shortest Path",
+      "tableS1_name": "Kernel Shortest Path",
+      "group": "Kernel",
+      "table1_acc_mean": 0.77,
+      "table1_acc_std": 0.07,
+      "table1_silh_mean": 0.28,
+      "table1_silh_std": 0.04
+    },
+    {
+      "key": "toper_all_sub",
+      "display_name": "TopER",
+      "tableS1_name": "TopER All Filtrations",
+      "group": "TopER",
+      "table1_acc_mean": 0.70,
+      "table1_acc_std": 0.10,
+      "table1_silh_mean": -0.06,
+      "table1_silh_std": 0.02
+    },
+    {
+      "key": "graph_embedding_netLSD",
+      "display_name": "NetLSD",
+      "tableS1_name": "NetLSD",
+      "group": "Embeddings",
+      "table1_acc_mean": 0.90,
+      "table1_acc_std": 0.03,
+      "table1_silh_mean": 0.06,
+      "table1_silh_std": 0.04
+    },
+    {
+      "key": "graph_embedding_feathergraph",
+      "display_name": "FEATHER",
+      "tableS1_name": "FEATHER",
+      "group": "Embeddings",
+      "table1_acc_mean": 0.75,
+      "table1_acc_std": 0.09,
+      "table1_silh_mean": 0.11,
+      "table1_silh_std": 0.02
+    },
+    {
+      "key": "spectral_zoo",
+      "display_name": "SpectralZoo",
+      "tableS1_name": "SpectralZoo",
+      "group": "Embeddings",
+      "table1_acc_mean": 0.72,
+      "table1_acc_std": 0.09,
+      "table1_silh_mean": 0.05,
+      "table1_silh_std": 0.03
+    },
+    {
+      "key": "persistent_homology_vietoris_rips",
+      "display_name": "PH Vietoris-Rips",
+      "tableS1_name": "PH Vietoris Rips",
+      "group": "Persistent Homology",
+      "table1_acc_mean": 0.78,
+      "table1_acc_std": 0.07,
+      "table1_silh_mean": -0.01,
+      "table1_silh_std": 0.03
+    }
+  ],
+  "tableS1_paper": {
+    "divcurves_shortest_path_distance": {"name": "Shortest Path", "group": "Diversity Curves", "acc_mean": 0.904, "acc_std": 0.059, "silh_mean": 0.423, "silh_std": 0.034, "db_mean": 0.753, "db_std": 0.060, "ch_mean": 191.237, "ch_std": 33.144, "ari_kmeans_mean": 0.495, "ari_kmeans_std": 0.071, "ari_agglo_mean": 0.313, "ari_agglo_std": 0.111},
+    "divcurves_pca_shortest_path_distance": {"name": "Shortest Path PCA", "group": "Diversity Curves", "acc_mean": 0.892, "acc_std": 0.065, "silh_mean": 0.432, "silh_std": 0.035, "db_mean": 0.737, "db_std": 0.060, "ch_mean": 194.064, "ch_std": 34.006, "ari_kmeans_mean": 0.500, "ari_kmeans_std": 0.075, "ari_agglo_mean": 0.323, "ari_agglo_std": 0.123},
+    "div_function_shortest_path_distance": {"name": "Spread Function Shortest Path", "group": "Diversity Function", "acc_mean": 0.829, "acc_std": 0.029, "silh_mean": 0.033, "silh_std": 0.019, "db_mean": 3.949, "db_std": 0.390, "ch_mean": 12.517, "ch_std": 2.420, "ari_kmeans_mean": 0.097, "ari_kmeans_std": 0.050, "ari_agglo_mean": 0.095, "ari_agglo_std": 0.049},
+    "graph_embedding_netLSD": {"name": "NetLSD", "group": "Embeddings", "acc_mean": 0.900, "acc_std": 0.033, "silh_mean": 0.055, "silh_std": 0.038, "db_mean": 1.332, "db_std": 0.112, "ch_mean": 38.799, "ch_std": 7.908, "ari_kmeans_mean": 0.150, "ari_kmeans_std": 0.054, "ari_agglo_mean": 0.092, "ari_agglo_std": 0.045},
+    "graph_embedding_feathergraph": {"name": "FEATHER", "group": "Embeddings", "acc_mean": 0.750, "acc_std": 0.091, "silh_mean": 0.108, "silh_std": 0.023, "db_mean": 1.914, "db_std": 0.287, "ch_mean": 74.719, "ch_std": 8.443, "ari_kmeans_mean": 0.293, "ari_kmeans_std": 0.033, "ari_agglo_mean": 0.277, "ari_agglo_std": 0.038},
+    "spectral_zoo": {"name": "SpectralZoo", "group": "Embeddings", "acc_mean": 0.721, "acc_std": 0.088, "silh_mean": 0.050, "silh_std": 0.031, "db_mean": 2.875, "db_std": 2.025, "ch_mean": 33.794, "ch_std": 4.979, "ari_kmeans_mean": 0.257, "ari_kmeans_std": 0.048, "ari_agglo_mean": 0.140, "ari_agglo_std": 0.082},
+    "graph_embedding_graph2vec": {"name": "Graph2Vec", "group": "Embeddings", "acc_mean": 0.504, "acc_std": 0.094, "silh_mean": -0.005, "silh_std": 0.001, "db_mean": 7.365, "db_std": 0.291, "ch_mean": 1.405, "ch_std": 0.102, "ari_kmeans_mean": 0.023, "ari_kmeans_std": 0.024, "ari_agglo_mean": 0.002, "ari_agglo_std": 0.008},
+    "kernel_weisfeiler_lehman_optimal_assignment": {"name": "Kernel WL Optimal Assignment", "group": "Kernel", "acc_mean": 0.900, "acc_std": 0.046, "silh_mean": 0.019, "silh_std": 0.004, "db_mean": null, "db_std": null, "ch_mean": null, "ch_std": null, "ari_kmeans_mean": null, "ari_kmeans_std": null, "ari_agglo_mean": 0.259, "ari_agglo_std": 0.046},
+    "kernel_core_framework": {"name": "Kernel Core Framework", "group": "Kernel", "acc_mean": 0.842, "acc_std": 0.064, "silh_mean": 0.249, "silh_std": 0.026, "db_mean": null, "db_std": null, "ch_mean": null, "ch_std": null, "ari_kmeans_mean": null, "ari_kmeans_std": null, "ari_agglo_mean": 0.446, "ari_agglo_std": 0.077},
+    "kernel_mds_core_framework": {"name": "Kernel Core Framework MDS", "group": "Kernel", "acc_mean": 0.821, "acc_std": 0.038, "silh_mean": 0.266, "silh_std": 0.026, "db_mean": 1.414, "db_std": 0.178, "ch_mean": 91.392, "ch_std": 11.984, "ari_kmeans_mean": 0.459, "ari_kmeans_std": 0.049, "ari_agglo_mean": 0.472, "ari_agglo_std": 0.060},
+    "kernel_mds_weisfeiler_lehman_optimal_assignment": {"name": "Kernel WL Optimal Assignment MDS", "group": "Kernel", "acc_mean": 0.796, "acc_std": 0.101, "silh_mean": 0.045, "silh_std": 0.020, "db_mean": 3.491, "db_std": 0.551, "ch_mean": 13.624, "ch_std": 2.199, "ari_kmeans_mean": 0.185, "ari_kmeans_std": 0.045, "ari_agglo_mean": 0.202, "ari_agglo_std": 0.057},
+    "kernel_mds_weisfeiler_lehman": {"name": "Kernel WL MDS", "group": "Kernel", "acc_mean": 0.779, "acc_std": 0.072, "silh_mean": 0.239, "silh_std": 0.034, "db_mean": 2.531, "db_std": 0.443, "ch_mean": 21.090, "ch_std": 4.602, "ari_kmeans_mean": 0.429, "ari_kmeans_std": 0.061, "ari_agglo_mean": 0.273, "ari_agglo_std": 0.094},
+    "kernel_shortest_path": {"name": "Kernel Shortest Path", "group": "Kernel", "acc_mean": 0.771, "acc_std": 0.073, "silh_mean": 0.284, "silh_std": 0.044, "db_mean": null, "db_std": null, "ch_mean": null, "ch_std": null, "ari_kmeans_mean": null, "ari_kmeans_std": null, "ari_agglo_mean": 0.426, "ari_agglo_std": 0.057},
+    "kernel_mds_shortest_path": {"name": "Kernel Shortest Path MDS", "group": "Kernel", "acc_mean": 0.767, "acc_std": 0.046, "silh_mean": 0.274, "silh_std": 0.038, "db_mean": 1.597, "db_std": 0.169, "ch_mean": 57.105, "ch_std": 11.254, "ari_kmeans_mean": 0.444, "ari_kmeans_std": 0.065, "ari_agglo_mean": 0.423, "ari_agglo_std": 0.064},
+    "kernel_weisfeiler_lehman": {"name": "Kernel WL", "group": "Kernel", "acc_mean": 0.746, "acc_std": 0.094, "silh_mean": 0.213, "silh_std": 0.029, "db_mean": null, "db_std": null, "ch_mean": null, "ch_std": null, "ari_kmeans_mean": null, "ari_kmeans_std": null, "ari_agglo_mean": 0.031, "ari_agglo_std": 0.090},
+    "kernel_pyramid_match": {"name": "Kernel Pyramid Match", "group": "Kernel", "acc_mean": 0.671, "acc_std": 0.039, "silh_mean": 0.002, "silh_std": 0.009, "db_mean": null, "db_std": null, "ch_mean": null, "ch_std": null, "ari_kmeans_mean": null, "ari_kmeans_std": null, "ari_agglo_mean": 0.017, "ari_agglo_std": 0.016},
+    "kernel_mds_pyramid_match": {"name": "Kernel Pyramid Match MDS", "group": "Kernel", "acc_mean": 0.588, "acc_std": 0.051, "silh_mean": -0.009, "silh_std": 0.012, "db_mean": 7.657, "db_std": 3.929, "ch_mean": 7.242, "ch_std": 1.145, "ari_kmeans_mean": 0.065, "ari_kmeans_std": 0.038, "ari_agglo_mean": 0.045, "ari_agglo_std": 0.032},
+    "kernel_neighborhood_hash": {"name": "Kernel Neighbourhood Hash", "group": "Kernel", "acc_mean": 0.500, "acc_std": 0.062, "silh_mean": -0.032, "silh_std": 0.006, "db_mean": null, "db_std": null, "ch_mean": null, "ch_std": null, "ari_kmeans_mean": null, "ari_kmeans_std": null, "ari_agglo_mean": 0.002, "ari_agglo_std": 0.008},
+    "kernel_mds_neighborhood_hash": {"name": "Kernel Neighbourhood Hash MDS", "group": "Kernel", "acc_mean": 0.421, "acc_std": 0.066, "silh_mean": -0.066, "silh_std": 0.008, "db_mean": 20.290, "db_std": 10.776, "ch_mean": 0.683, "ch_std": 0.411, "ari_kmeans_mean": -0.007, "ari_kmeans_std": 0.008, "ari_agglo_mean": -0.003, "ari_agglo_std": 0.007},
+    "toper_degree_sub": {"name": "TopER Degree", "group": "TopER", "acc_mean": 0.758, "acc_std": 0.091, "silh_mean": -0.064, "silh_std": 0.021, "db_mean": 5.288, "db_std": 1.902, "ch_mean": 31.191, "ch_std": 6.050, "ari_kmeans_mean": 0.089, "ari_kmeans_std": 0.019, "ari_agglo_mean": 0.089, "ari_agglo_std": 0.024},
+    "toper_closeness_sub": {"name": "TopER Closeness", "group": "TopER", "acc_mean": 0.746, "acc_std": 0.066, "silh_mean": -0.093, "silh_std": 0.019, "db_mean": 8.445, "db_std": 7.621, "ch_mean": 25.482, "ch_std": 5.115, "ari_kmeans_mean": 0.084, "ari_kmeans_std": 0.020, "ari_agglo_mean": 0.076, "ari_agglo_std": 0.020},
+    "toper_all_sub": {"name": "TopER All Filtrations", "group": "TopER", "acc_mean": 0.700, "acc_std": 0.096, "silh_mean": -0.055, "silh_std": 0.020, "db_mean": 3.255, "db_std": 0.499, "ch_mean": 27.534, "ch_std": 5.504, "ari_kmeans_mean": 0.101, "ari_kmeans_std": 0.025, "ari_agglo_mean": 0.073, "ari_agglo_std": 0.028},
+    "toper_popularity_sub": {"name": "TopER Popularity", "group": "TopER", "acc_mean": 0.696, "acc_std": 0.093, "silh_mean": -0.022, "silh_std": 0.037, "db_mean": 1.344, "db_std": 0.129, "ch_mean": 29.667, "ch_std": 7.188, "ari_kmeans_mean": 0.113, "ari_kmeans_std": 0.076, "ari_agglo_mean": 0.062, "ari_agglo_std": 0.019},
+    "toper_forricci_sub": {"name": "TopER Forricci", "group": "TopER", "acc_mean": 0.646, "acc_std": 0.088, "silh_mean": -0.067, "silh_std": 0.022, "db_mean": 2.950, "db_std": 1.701, "ch_mean": 31.450, "ch_std": 5.224, "ari_kmeans_mean": 0.112, "ari_kmeans_std": 0.024, "ari_agglo_mean": 0.112, "ari_agglo_std": 0.027},
+    "toper_olricci_sub": {"name": "TopER Olricci", "group": "TopER", "acc_mean": 0.592, "acc_std": 0.069, "silh_mean": -0.099, "silh_std": 0.015, "db_mean": 10.200, "db_std": 9.354, "ch_mean": 13.468, "ch_std": 3.562, "ari_kmeans_mean": 0.059, "ari_kmeans_std": 0.020, "ari_agglo_mean": 0.043, "ari_agglo_std": 0.017},
+    "persistent_homology_vietoris_rips": {"name": "PH Vietoris Rips", "group": "Persistent Homology", "acc_mean": 0.783, "acc_std": 0.067, "silh_mean": -0.010, "silh_std": 0.031, "db_mean": 2.227, "db_std": 0.175, "ch_mean": 16.156, "ch_std": 2.031, "ari_kmeans_mean": 0.085, "ari_kmeans_std": 0.028, "ari_agglo_mean": 0.053, "ari_agglo_std": 0.029},
+    "persistent_homology_laplacian": {"name": "PH Laplacian", "group": "Persistent Homology", "acc_mean": 0.783, "acc_std": 0.074, "silh_mean": -0.132, "silh_std": 0.018, "db_mean": 2.668, "db_std": 0.247, "ch_mean": 11.701, "ch_std": 2.184, "ari_kmeans_mean": 0.055, "ari_kmeans_std": 0.021, "ari_agglo_mean": 0.034, "ari_agglo_std": 0.019},
+    "persistent_homology_alpha_complex": {"name": "PH Alpha Complex", "group": "Persistent Homology", "acc_mean": 0.742, "acc_std": 0.103, "silh_mean": 0.014, "silh_std": 0.021, "db_mean": 1.992, "db_std": 0.182, "ch_mean": 43.715, "ch_std": 6.740, "ari_kmeans_mean": 0.202, "ari_kmeans_std": 0.034, "ari_agglo_mean": 0.160, "ari_agglo_std": 0.054},
+    "persistent_homology_forman_ricci_curvature": {"name": "PH Fricci", "group": "Persistent Homology", "acc_mean": 0.742, "acc_std": 0.067, "silh_mean": -0.099, "silh_std": 0.020, "db_mean": 2.498, "db_std": 0.220, "ch_mean": 30.874, "ch_std": 4.917, "ari_kmeans_mean": 0.090, "ari_kmeans_std": 0.031, "ari_agglo_mean": 0.043, "ari_agglo_std": 0.029},
+    "persistent_homology_degree": {"name": "PH Degree", "group": "Persistent Homology", "acc_mean": 0.725, "acc_std": 0.062, "silh_mean": -0.160, "silh_std": 0.019, "db_mean": 3.016, "db_std": 0.353, "ch_mean": 8.580, "ch_std": 1.651, "ari_kmeans_mean": 0.040, "ari_kmeans_std": 0.020, "ari_agglo_mean": 0.018, "ari_agglo_std": 0.014},
+    "persistent_homology_ollivier_ricci_curvature": {"name": "PH Olricci", "group": "Persistent Homology", "acc_mean": 0.696, "acc_std": 0.085, "silh_mean": -0.125, "silh_std": 0.023, "db_mean": 2.945, "db_std": 0.473, "ch_mean": 34.161, "ch_std": 5.567, "ari_kmeans_mean": 0.092, "ari_kmeans_std": 0.031, "ari_agglo_mean": 0.060, "ari_agglo_std": 0.023}
+  }
+}

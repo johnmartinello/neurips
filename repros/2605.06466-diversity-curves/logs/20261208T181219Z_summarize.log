@@ -1,0 +1,9 @@
+# step: summarize
+# started_utc: 2026-12-08T18:12:19.065190+00:00
+# command: docker run --rm -v <REPRO_DIR>:/workspace -w /workspace diversity-curves-repro:2605.06466 python scripts/summarize_results.py
+
+Summary complete. Verdict: verified
+Primary unmodified run reproduces Diversity Curves silhouette 0.423 ± 0.034 (paper: 0.423 ± 0.034; Table 1: 0.42 ± 0.03), exceeding best baseline Kernel Shortest Path (0.284 ± 0.044, paper: 0.284 ± 0.044) by +0.139 (> resample std). Across all 10/10 independently regenerated 240-graph datasets, Diversity Curves silhouette stays in [0.436, 0.492] (mean 0.462 ± 0.019, all >= 0.35) and exceeds the best baseline by +0.129 to +0.165.
+
+# exit_code: 0
+# elapsed_seconds: 6.114

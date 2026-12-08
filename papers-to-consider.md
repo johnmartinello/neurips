@@ -2,7 +2,11 @@
 
 Candidate and selected papers found through the official NeurIPS 2026 ML Intern Reproductions site. Verify the latest claim card and paper details against the live official list before starting experiments.
 
-## Selected papers (5/5 — all slots filled)
+## Reproduced papers (1/5 — no existing selected slots swapped yet)
+
+1. **`2605.06466`** — *Diversity Curves for Graph Representation Learning* — **Verdict: `verified`** ([`repros/2605.06466-diversity-curves/`](./repros/2605.06466-diversity-curves/README.md); local Docker Linux Python 3.10.22; exact 3-decimal match on all 8 Table 1 rows + 10/10 regenerated-dataset seeds passing official falsification criteria).
+
+## Selected papers (5/5 — all slots filled; not yet swapped)
 
 1. **`2611.10858`** — *Beyond Bit Matching: Orthogonal Watermarks for Collusion-Resistant Image Fingerprinting* (VectorMark)
 2. **`2603.05228`** — *The Geometric Inductive Bias of Grokking: Bypassing Phase Transitions via Architectural Topology*
@@ -227,9 +231,13 @@ Candidate and selected papers found through the official NeurIPS 2026 ML Intern 
 
 ## Diversity Curves for Graph Representation Learning
 
-- **Status:** Option to consider; not yet selected.
-- **Paper:** https://arxiv.org/abs/2605.06466 · [Event claim, index position 335](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/blob/main/site/p/2605.06466.json)
-- **Claim:** On 240 synthetic graphs from four graph families, shortest-path diversity curves achieve a silhouette score of 0.42 ± 0.03 versus 0.28 ± 0.04 for the strongest baseline, the shortest-path graph kernel (Table 1).
+- **Status:** **Reproduced (1/5) — Verdict: `verified`** (no existing selected slot swapped yet).
+- **Paper:** Version 2 (camera-ready NeurIPS 2026, OpenReview `CrzgnsQq7F`), arXiv:2605.06466.
+- **Authors:** Katharina Limbeck, Nadja Häusermann, Martin Carrasco, Guy Wolf, Bastian Rieck.
+- **Paper:** https://arxiv.org/abs/2605.06466v2 · [Event claim, index position 335](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/blob/main/site/p/2605.06466.json) · [Live Spaces claim card](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/resolve/main/data/p/2605.06466.json)
+- **Authors' code (pinned):** https://github.com/aidos-lab/diversity_curves @ `636b834ac5a70b923472600153cb5d863e83c512` (`magnipy` @ `006af508f706a1bb1fdbb74c67ce691ea0772f03`).
+- **Claim:** On 240 synthetic graphs (10–29 nodes) from four random-graph models (ER, RP, SBM, RG), shortest-path diversity curves achieve a silhouette score of 0.42 ± 0.03 (Table S.1: 0.423 ± 0.034) versus 0.28 ± 0.04 (0.284 ± 0.044) for the strongest baseline, the shortest-path graph kernel (Table 1, p. 7).
+- **Local reproduction:** [`repros/2605.06466-diversity-curves/`](./repros/2605.06466-diversity-curves/README.md) (Docker Linux Python 3.10.22, CPU-only). Primary run matched all 8 Table 1 rows to all 3 decimal places (`0.423 ± 0.034` vs `0.284 ± 0.044`), and 10/10 independently regenerated 240-graph datasets passed the official falsification test (`0.462 ± 0.019`, range `0.436`–`0.492`, margin `+0.129` to `+0.165`). Documented a 1-line third-party `toper==1.0.3` bug (`reduce_thresholds` missing `max_len`) and an upstream `make_splits` CV index-leakage bug (affects Accuracy column only; zero effect on Silhouette Score).
 
 ## The Labeling Problem in Hallucination Detection Benchmarks: An Empirical Evaluation
 

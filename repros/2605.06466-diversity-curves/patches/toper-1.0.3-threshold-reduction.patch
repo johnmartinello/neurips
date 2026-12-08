@@ -1,0 +1,8 @@
+--- a/toper/threshold_reduction.py
++++ b/toper/threshold_reduction.py
+@@ -17,4 +17,4 @@
+     return reduced_list
+ 
+ def reduce_thresholds(thresholds, max_len=501):
+-    return thresholds if len(thresholds) <= max_len else reduce_list(thresholds)
++    return thresholds if len(thresholds) <= max_len else reduce_list(thresholds, max_len)

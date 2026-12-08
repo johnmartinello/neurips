@@ -1,0 +1,162 @@
+# step: test
+# started_utc: 2026-12-08T17:34:39.737881+00:00
+# command: docker run --rm -v <REPRO_DIR>:/workspace -w /workspace diversity-curves-repro:2605.06466 pytest -v tests/
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.22, pytest-8.3.4, pluggy-1.7.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /workspace
+collecting ... collected 6 items
+
+tests/test_diversity_curves.py::test_spread_analytical_appendix_c_values PASSED [ 16%]
+tests/test_diversity_curves.py::test_upstream_magnipy_matches_independent_spread PASSED [ 33%]
+tests/test_diversity_curves.py::test_upsampling_and_diversity_curve_interpolation_invariants FAILED [ 50%]
+tests/test_diversity_curves.py::test_kernel_distance_and_resample_silhouette_match_upstream PASSED [ 66%]
+tests/test_diversity_curves.py::test_upstream_make_splits_leakage_vs_fixed PASSED [ 83%]
+tests/test_diversity_curves.py::test_falsification_evaluator_boundaries PASSED [100%]
+
+=================================== FAILURES ===================================
+_________ test_upsampling_and_diversity_curve_interpolation_invariants _________
+
+    def test_upsampling_and_diversity_curve_interpolation_invariants():
+        """Verify node upsampling counts, cardinality coverage, and disconnected interpolation."""
+        G = nx.disjoint_union(nx.path_graph(3), nx.path_graph(3))  # 6 nodes, 2 connected components
+        nx.set_node_attributes(G, 1, name="feature")
+    
+        # Upsampling balanced counts: 6 -> 15 adds 9 nodes (1 full perm + 3 distinct nodes)
+        np.random.seed(0)
+        sampled = get_upsample_nodes(G, 15)
+        assert len(sampled) == 9
+        counts = {v: sampled.count(v) for v in G.nodes()}
+        assert max(counts.values()) - min(counts.values()) <= 1
+        G_up = upsample_graph(G, sampled, lables=[f"u{i}" for i in range(len(sampled))])
+        assert G_up.number_of_nodes() == 15
+        assert nx.number_connected_components(G_up) == 2
+    
+        # Full diversity curve across scales 1..10: index 1 == 1.0, index 2 == 2.0 (2 components)
+        def dist_fn(g):
+            return get_dist(G=g, X=None, X2=None, metric="shortest_path_distance", mode="structure")
+    
+>       all_spreads, _ = get_mag_graphs([G], dist_fn, ts=[1], upsample_to=10, n_repeats=2)
+
+tests/test_diversity_curves.py:103: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/opt/upstream/diversity_curves/diversity_curves/process.py:41: in get_mag_graphs
+    this_graph, S, spread, n_nodes_spread, weight_list = repeat_edge_dropping(
+/opt/upstream/diversity_curves/diversity_curves/coarsen.py:471: in repeat_edge_dropping
+    mag_edge_pooling(
+/opt/upstream/diversity_curves/diversity_curves/coarsen.py:203: in mag_edge_pooling
+    compute_magnitude_subgraphs_with_dist(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+G = <networkx.classes.graph.Graph object at 0x7f17b8b013f0>, ts = [1]
+dist_fn = <function test_upsampling_and_diversity_curve_interpolation_invariants.<locals>.dist_fn at 0x7f17b8b5cf70>
+subgraphs = [<networkx.classes.graph.Graph object at 0x7f17b8b01420>, <networkx.classes.graph.Graph object at 0x7f17b8b01360>]
+method = 'spread', get_weights = False
+
+    def compute_magnitude_subgraphs_with_dist(
+        G, ts, dist_fn, subgraphs=None, method="cholesky", get_weights=False
+    ):
+        """
+        Compute the magnitude of a graph using a specified distance function.
+        The magnitude is computed across a fixed choice of scales.
+        This function computes the magnitude of each connected component
+        of the graph separately and sums them up to obtain the total magnitude.
+    
+        Parameters
+        ----------
+        G : networkx.Graph
+            The input graph.
+        ts : array-like, shape (`n_ts`, )
+            A vector of scaling parameters at which to evaluate magnitude.
+        dist_fn : function
+            A function that takes a graph as input and returns a distance matrix.
+        subgraphs : list of networkx.Graph, optional
+            A list of subgraphs. If provided, the magnitude will be computed
+            on each subgraph and summed up. If None, the connected components
+            of the graph will be used as subgraphs.
+        method : str
+            The method used to compute magnitude. If 'cholesky' is chosen, the Cholesky decomposition
+            will be used to compute magnitude. If 'spread' is chosen, the spread of a metric space will be computed.
+        get_weights : bool
+            If True output the magnitude weights. If False output the magnitude function.
+    
+        Returns
+        -------
+        magnitude : array_like, shape (`n_ts`, ) or shape (`n_obs`, `n_ts`)
+            Either a vector with the values of the magnitude function
+            or a matrix with the magnitude weights (whose ij-th entry is the magnitude weight
+            of the ith observation evaluated at the jth scaling parameter).
+        ts : array_like, shape (`n_ts`, )
+            The scales at which magnitude has been evaluated.
+        subgraphs : list of networkx.Graph
+            The subgraphs on which the magnitude has been computed.
+        Ds : list of np.array
+            The distance matrices of the subgraphs.
+        mags : list of array_like, shape (`n_ts`, ) or shape (`n_obs`, `n_ts`)
+            The magnitudes of the subgraphs.
+        """
+        if subgraphs is None:
+            subgraphs = [G.subgraph(c).copy() for c in nx.connected_components(G)]
+        mags = []
+        Ds = []
+    
+        for s in subgraphs:
+>           D = dist_fn(G=s)
+E           TypeError: test_upsampling_and_diversity_curve_interpolation_invariants.<locals>.dist_fn() got an unexpected keyword argument 'G'
+
+/usr/local/lib/python3.10/site-packages/magnipy/magnitude/compute.py:540: TypeError
+=============================== warnings summary ===============================
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:64
+  /usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+    prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:85
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:85
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:85
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:85
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:85
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:85
+  /usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:89
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:89
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:89
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:89
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:89
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:89
+  /usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+../usr/local/lib/python3.10/site-packages/matplotlib/_mathtext.py:45
+  /usr/local/lib/python3.10/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+../usr/local/lib/python3.10/site-packages/networkit/profiling/profiling.py:26
+  /usr/local/lib/python3.10/site-packages/networkit/profiling/profiling.py:26: DeprecationWarning: Importing display from IPython.core.display is deprecated since IPython 7.14, please import from IPython.display
+    from IPython.core.display import *
+
+../usr/local/lib/python3.10/site-packages/networkit/profiling/profiling.py:26
+  /usr/local/lib/python3.10/site-packages/networkit/profiling/profiling.py:26: DeprecationWarning: Importing clear_output from IPython.core.display is deprecated since IPython 7.14, please import from IPython.display
+    from IPython.core.display import *
+
+../usr/local/lib/python3.10/site-packages/networkit/profiling/profiling.py:26
+  /usr/local/lib/python3.10/site-packages/networkit/profiling/profiling.py:26: DeprecationWarning: Importing publish_display_data from IPython.core.display is deprecated since IPython 7.14, please import from IPython.display
+    from IPython.core.display import *
+
+../usr/local/lib/python3.10/site-packages/networkit/profiling/profiling.py:26
+  /usr/local/lib/python3.10/site-packages/networkit/profiling/profiling.py:26: DeprecationWarning: Importing update_display from IPython.core.display is deprecated since IPython 7.14, please import from IPython.display
+    from IPython.core.display import *
+
+../usr/local/lib/python3.10/site-packages/networkit/profiling/profiling.py:26
+  /usr/local/lib/python3.10/site-packages/networkit/profiling/profiling.py:26: DeprecationWarning: Importing DisplayHandle from IPython.core.display is deprecated since IPython 7.14, please import from IPython.display
+    from IPython.core.display import *
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_diversity_curves.py::test_upsampling_and_diversity_curve_interpolation_invariants
+=================== 1 failed, 5 passed, 19 warnings in 8.17s ===================
+
+# exit_code: 1
+# elapsed_seconds: 11.287

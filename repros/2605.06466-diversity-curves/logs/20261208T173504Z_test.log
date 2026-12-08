@@ -1,0 +1,69 @@
+# step: test
+# started_utc: 2026-12-08T17:35:04.132698+00:00
+# command: docker run --rm -v <REPRO_DIR>:/workspace -w /workspace diversity-curves-repro:2605.06466 pytest -v tests/
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.22, pytest-8.3.4, pluggy-1.7.0 -- /usr/local/bin/python3.10
+cachedir: .pytest_cache
+rootdir: /workspace
+collecting ... collected 6 items
+
+tests/test_diversity_curves.py::test_spread_analytical_appendix_c_values PASSED [ 16%]
+tests/test_diversity_curves.py::test_upstream_magnipy_matches_independent_spread PASSED [ 33%]
+tests/test_diversity_curves.py::test_upsampling_and_diversity_curve_interpolation_invariants PASSED [ 50%]
+tests/test_diversity_curves.py::test_kernel_distance_and_resample_silhouette_match_upstream PASSED [ 66%]
+tests/test_diversity_curves.py::test_upstream_make_splits_leakage_vs_fixed PASSED [ 83%]
+tests/test_diversity_curves.py::test_falsification_evaluator_boundaries PASSED [100%]
+
+=============================== warnings summary ===============================
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:64
+  /usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+    prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:85
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:85
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:85
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:85
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:85
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:85
+  /usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:89
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:89
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:89
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:89
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:89
+../usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:89
+  /usr/local/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+../usr/local/lib/python3.10/site-packages/matplotlib/_mathtext.py:45
+  /usr/local/lib/python3.10/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+../usr/local/lib/python3.10/site-packages/networkit/profiling/profiling.py:26
+  /usr/local/lib/python3.10/site-packages/networkit/profiling/profiling.py:26: DeprecationWarning: Importing display from IPython.core.display is deprecated since IPython 7.14, please import from IPython.display
+    from IPython.core.display import *
+
+../usr/local/lib/python3.10/site-packages/networkit/profiling/profiling.py:26
+  /usr/local/lib/python3.10/site-packages/networkit/profiling/profiling.py:26: DeprecationWarning: Importing clear_output from IPython.core.display is deprecated since IPython 7.14, please import from IPython.display
+    from IPython.core.display import *
+
+../usr/local/lib/python3.10/site-packages/networkit/profiling/profiling.py:26
+  /usr/local/lib/python3.10/site-packages/networkit/profiling/profiling.py:26: DeprecationWarning: Importing publish_display_data from IPython.core.display is deprecated since IPython 7.14, please import from IPython.display
+    from IPython.core.display import *
+
+../usr/local/lib/python3.10/site-packages/networkit/profiling/profiling.py:26
+  /usr/local/lib/python3.10/site-packages/networkit/profiling/profiling.py:26: DeprecationWarning: Importing update_display from IPython.core.display is deprecated since IPython 7.14, please import from IPython.display
+    from IPython.core.display import *
+
+../usr/local/lib/python3.10/site-packages/networkit/profiling/profiling.py:26
+  /usr/local/lib/python3.10/site-packages/networkit/profiling/profiling.py:26: DeprecationWarning: Importing DisplayHandle from IPython.core.display is deprecated since IPython 7.14, please import from IPython.display
+    from IPython.core.display import *
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 6 passed, 19 warnings in 8.08s ========================
+
+# exit_code: 0
+# elapsed_seconds: 11.177

@@ -1,0 +1,589 @@
+# step: smoke
+# started_utc: 2026-12-08T17:35:15.682560+00:00
+# command: docker run --rm -v <REPRO_DIR>:/workspace -w /workspace diversity-curves-repro:2605.06466 python scripts/run_table1.py --profile smoke
+
+Captured hardware manifest: Python 3.10.22, upstream SHA 636b834ac5a70b923472600153cb5d863e83c512
+Dataset summary (smoke): 80 graphs, SHA-256=a567c86c643ada6d...
+Executing unmodified upstream command: /usr/local/bin/python -m simulations.sim_distributions --output_dir /workspace/artifacts/smoke/ --ngraphs 2 --nrange 10 20 --nsteps 1
+model ER kwargs {'ER_probs': [0.75], 'ER_nps': None}
+model RPG kwargs {'RPG_probs': [[0.9, 0.1]], 'RPG_props': [0.3333333333333333, 0.3333333333333333]}
+model SBM kwargs {'SBM_probs': [0.8, 0.05], 'SBM_blocks': [[0.25, 0.25, 0.25]]}
+model RG kwargs {'RG_probs': [0.25]}
+Computing MAG with metric: shortest_path_distance
+Silhouette Score: 0.404 ± 0.068
+Davies-Bouldin Score: 0.756 ± 0.113
+Calinski-Harabasz Score: 69.764 ± 19.955
+Fold 0: test accuracy = 0.6250 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 0.8750 (k=5)
+Fold 3: test accuracy = 0.8750 (k=5)
+Fold 4: test accuracy = 1.0000 (k=5)
+Fold 5: test accuracy = 0.8750 (k=5)
+Fold 6: test accuracy = 1.0000 (k=5)
+Fold 7: test accuracy = 0.8750 (k=5)
+Fold 8: test accuracy = 0.8750 (k=5)
+Fold 9: test accuracy = 1.0000 (k=5)
+
+Mean test accuracy: 0.8750
+Std test accuracy:  0.1118
+Fold 0: test accuracy = 0.6250 (k=5)
+Fold 1: test accuracy = 0.6250 (k=5)
+Fold 2: test accuracy = 0.8750 (k=5)
+Fold 3: test accuracy = 0.8750 (k=5)
+Fold 4: test accuracy = 1.0000 (k=5)
+Fold 5: test accuracy = 0.8750 (k=5)
+Fold 6: test accuracy = 1.0000 (k=5)
+Fold 7: test accuracy = 0.8750 (k=5)
+Fold 8: test accuracy = 1.0000 (k=5)
+Fold 9: test accuracy = 1.0000 (k=5)
+
+Mean test accuracy: 0.8750
+Std test accuracy:  0.1369
+Silhouette Score: 0.412 ± 0.069
+Davies-Bouldin Score: 0.742 ± 0.113
+Calinski-Harabasz Score: 70.960 ± 20.494
+Fold 0: test accuracy = 0.7500 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 0.6250 (k=5)
+Fold 3: test accuracy = 0.7500 (k=5)
+Fold 4: test accuracy = 0.8750 (k=5)
+Fold 5: test accuracy = 0.7500 (k=5)
+Fold 6: test accuracy = 0.7500 (k=5)
+Fold 7: test accuracy = 0.7500 (k=5)
+Fold 8: test accuracy = 1.0000 (k=5)
+Fold 9: test accuracy = 0.7500 (k=5)
+
+Mean test accuracy: 0.7750
+Std test accuracy:  0.0935
+Silhouette Score: 0.050 ± 0.032
+Davies-Bouldin Score: 2.917 ± 0.518
+Calinski-Harabasz Score: 7.472 ± 1.991
+Silhouette Score: 0.103 ± 0.089
+Davies-Bouldin Score: 1.242 ± 0.224
+Calinski-Harabasz Score: 21.248 ± 11.050
+Fold 0: test accuracy = 0.7500 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 1.0000 (k=5)
+Fold 3: test accuracy = 0.8750 (k=5)
+Fold 4: test accuracy = 1.0000 (k=5)
+Fold 5: test accuracy = 0.8750 (k=5)
+Fold 6: test accuracy = 1.0000 (k=5)
+Fold 7: test accuracy = 0.8750 (k=5)
+Fold 8: test accuracy = 0.8750 (k=5)
+Fold 9: test accuracy = 1.0000 (k=5)
+
+Mean test accuracy: 0.9000
+Std test accuracy:  0.0935
+Silhouette Score: -0.013 ± 0.004
+Davies-Bouldin Score: 4.417 ± 0.172
+Calinski-Harabasz Score: 1.032 ± 0.072
+Fold 0: test accuracy = 0.3750 (k=5)
+Fold 1: test accuracy = 0.5000 (k=5)
+Fold 2: test accuracy = 0.3750 (k=5)
+Fold 3: test accuracy = 0.6250 (k=5)
+Fold 4: test accuracy = 0.5000 (k=5)
+Fold 5: test accuracy = 0.1250 (k=5)
+Fold 6: test accuracy = 0.1250 (k=5)
+Fold 7: test accuracy = 0.6250 (k=5)
+Fold 8: test accuracy = 0.6250 (k=5)
+Fold 9: test accuracy = 0.2500 (k=5)
+
+Mean test accuracy: 0.4125
+Std test accuracy:  0.1858
+Silhouette Score: 0.217 ± 0.042
+Davies-Bouldin Score: 1.624 ± 0.421
+Calinski-Harabasz Score: 44.708 ± 8.497
+Fold 0: test accuracy = 0.7500 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 0.7500 (k=5)
+Fold 3: test accuracy = 0.8750 (k=5)
+Fold 4: test accuracy = 0.7500 (k=5)
+Fold 5: test accuracy = 0.6250 (k=5)
+Fold 6: test accuracy = 0.8750 (k=5)
+Fold 7: test accuracy = 0.6250 (k=5)
+Fold 8: test accuracy = 1.0000 (k=5)
+Fold 9: test accuracy = 0.7500 (k=5)
+
+Mean test accuracy: 0.7750
+Std test accuracy:  0.1090
+Silhouette Score: 0.087 ± 0.095
+Fold 0: test accuracy = 0.6250 (k=5)
+Fold 1: test accuracy = 0.5000 (k=5)
+Fold 2: test accuracy = 0.5000 (k=5)
+Fold 3: test accuracy = 0.7500 (k=5)
+Fold 4: test accuracy = 0.7500 (k=5)
+Fold 5: test accuracy = 0.7500 (k=5)
+Fold 6: test accuracy = 0.7500 (k=5)
+Fold 7: test accuracy = 0.7500 (k=5)
+Fold 8: test accuracy = 0.5000 (k=5)
+Fold 9: test accuracy = 0.7500 (k=5)
+
+Mean test accuracy: 0.6625
+Std test accuracy:  0.1125
+Silhouette Score: 0.081 ± 0.081
+Davies-Bouldin Score: 3.277 ± 1.277
+Calinski-Harabasz Score: 10.262 ± 5.477
+Fold 0: test accuracy = 0.5000 (k=5)
+Fold 1: test accuracy = 0.6250 (k=5)
+Fold 2: test accuracy = 0.7500 (k=5)
+Fold 3: test accuracy = 0.7500 (k=5)
+Fold 4: test accuracy = 0.7500 (k=5)
+Fold 5: test accuracy = 0.7500 (k=5)
+Fold 6: test accuracy = 0.7500 (k=5)
+Fold 7: test accuracy = 0.6250 (k=5)
+Fold 8: test accuracy = 0.7500 (k=5)
+Fold 9: test accuracy = 0.7500 (k=5)
+
+Mean test accuracy: 0.7000
+Std test accuracy:  0.0829
+Silhouette Score: 0.002 ± 0.022
+Fold 0: test accuracy = 0.6250 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 0.6250 (k=5)
+Fold 3: test accuracy = 0.7500 (k=5)
+Fold 4: test accuracy = 0.3750 (k=5)
+Fold 5: test accuracy = 0.5000 (k=5)
+Fold 6: test accuracy = 0.5000 (k=5)
+Fold 7: test accuracy = 0.5000 (k=5)
+Fold 8: test accuracy = 1.0000 (k=5)
+Fold 9: test accuracy = 0.5000 (k=5)
+
+Mean test accuracy: 0.6125
+Std test accuracy:  0.1718
+Silhouette Score: -0.019 ± 0.033
+Davies-Bouldin Score: 4.489 ± 1.992
+Calinski-Harabasz Score: 5.301 ± 1.253
+Fold 0: test accuracy = 0.2500 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 0.5000 (k=5)
+Fold 3: test accuracy = 0.8750 (k=5)
+Fold 4: test accuracy = 0.7500 (k=5)
+Fold 5: test accuracy = 0.3750 (k=5)
+Fold 6: test accuracy = 0.5000 (k=5)
+Fold 7: test accuracy = 0.6250 (k=5)
+Fold 8: test accuracy = 0.8750 (k=5)
+Fold 9: test accuracy = 0.6250 (k=5)
+
+Mean test accuracy: 0.6125
+Std test accuracy:  0.1972
+Silhouette Score: -0.059 ± 0.014
+Fold 0: test accuracy = 0.3750 (k=5)
+Fold 1: test accuracy = 0.3750 (k=5)
+Fold 2: test accuracy = 0.3750 (k=5)
+Fold 3: test accuracy = 0.5000 (k=5)
+Fold 4: test accuracy = 0.5000 (k=5)
+Fold 5: test accuracy = 0.5000 (k=5)
+Fold 6: test accuracy = 0.5000 (k=5)
+Fold 7: test accuracy = 0.5000 (k=5)
+Fold 8: test accuracy = 0.7500 (k=5)
+Fold 9: test accuracy = 0.3750 (k=5)
+
+Mean test accuracy: 0.4750
+Std test accuracy:  0.1090
+Silhouette Score: -0.110 ± 0.021
+Davies-Bouldin Score: 12.209 ± 10.076
+Calinski-Harabasz Score: 0.900 ± 0.607
+Fold 0: test accuracy = 0.6250 (k=5)
+Fold 1: test accuracy = 0.2500 (k=5)
+Fold 2: test accuracy = 0.3750 (k=5)
+Fold 3: test accuracy = 0.5000 (k=5)
+Fold 4: test accuracy = 0.2500 (k=5)
+Fold 5: test accuracy = 0.2500 (k=5)
+Fold 6: test accuracy = 0.3750 (k=5)
+Fold 7: test accuracy = 0.3750 (k=5)
+Fold 8: test accuracy = 0.7500 (k=5)
+Fold 9: test accuracy = 0.5000 (k=5)
+
+Mean test accuracy: 0.4250
+Std test accuracy:  0.1601
+Silhouette Score: 0.111 ± 0.053
+Fold 0: test accuracy = 0.5000 (k=5)
+Fold 1: test accuracy = 0.3750 (k=5)
+Fold 2: test accuracy = 0.6250 (k=5)
+Fold 3: test accuracy = 0.7500 (k=5)
+Fold 4: test accuracy = 0.7500 (k=5)
+Fold 5: test accuracy = 0.7500 (k=5)
+Fold 6: test accuracy = 0.7500 (k=5)
+Fold 7: test accuracy = 0.7500 (k=5)
+Fold 8: test accuracy = 0.6250 (k=5)
+Fold 9: test accuracy = 0.7500 (k=5)
+
+Mean test accuracy: 0.6625
+Std test accuracy:  0.1256
+Silhouette Score: 0.108 ± 0.066
+Davies-Bouldin Score: 5.905 ± 3.988
+Calinski-Harabasz Score: 4.135 ± 2.097
+Fold 0: test accuracy = 0.5000 (k=5)
+Fold 1: test accuracy = 0.5000 (k=5)
+Fold 2: test accuracy = 0.6250 (k=5)
+Fold 3: test accuracy = 0.8750 (k=5)
+Fold 4: test accuracy = 0.5000 (k=5)
+Fold 5: test accuracy = 0.6250 (k=5)
+Fold 6: test accuracy = 0.7500 (k=5)
+Fold 7: test accuracy = 0.6250 (k=5)
+Fold 8: test accuracy = 0.8750 (k=5)
+Fold 9: test accuracy = 0.7500 (k=5)
+
+Mean test accuracy: 0.6625
+Std test accuracy:  0.1375
+Silhouette Score: 0.225 ± 0.054
+Fold 0: test accuracy = 0.5000 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 0.8750 (k=5)
+Fold 3: test accuracy = 0.8750 (k=5)
+Fold 4: test accuracy = 0.8750 (k=5)
+Fold 5: test accuracy = 0.8750 (k=5)
+Fold 6: test accuracy = 0.7500 (k=5)
+Fold 7: test accuracy = 0.8750 (k=5)
+Fold 8: test accuracy = 0.8750 (k=5)
+Fold 9: test accuracy = 0.6250 (k=5)
+
+Mean test accuracy: 0.7875
+Std test accuracy:  0.1256
+Silhouette Score: 0.232 ± 0.053
+Davies-Bouldin Score: 1.912 ± 0.951
+Calinski-Harabasz Score: 23.874 ± 7.477
+Fold 0: test accuracy = 0.7500 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 0.6250 (k=5)
+Fold 3: test accuracy = 0.6250 (k=5)
+Fold 4: test accuracy = 0.7500 (k=5)
+Fold 5: test accuracy = 0.7500 (k=5)
+Fold 6: test accuracy = 0.7500 (k=5)
+Fold 7: test accuracy = 0.7500 (k=5)
+Fold 8: test accuracy = 0.7500 (k=5)
+Fold 9: test accuracy = 0.8750 (k=5)
+
+Mean test accuracy: 0.7375
+Std test accuracy:  0.0673
+Silhouette Score: 0.036 ± 0.012
+Fold 0: test accuracy = 0.7500 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 0.7500 (k=5)
+Fold 3: test accuracy = 0.8750 (k=5)
+Fold 4: test accuracy = 0.7500 (k=5)
+Fold 5: test accuracy = 0.8750 (k=5)
+Fold 6: test accuracy = 0.7500 (k=5)
+Fold 7: test accuracy = 1.0000 (k=5)
+Fold 8: test accuracy = 0.8750 (k=5)
+Fold 9: test accuracy = 1.0000 (k=5)
+
+Mean test accuracy: 0.8375
+Std test accuracy:  0.0976
+Silhouette Score: 0.171 ± 0.044
+Davies-Bouldin Score: 1.881 ± 0.400
+Calinski-Harabasz Score: 15.982 ± 3.371
+Fold 0: test accuracy = 0.5000 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 1.0000 (k=5)
+Fold 3: test accuracy = 0.8750 (k=5)
+Fold 4: test accuracy = 1.0000 (k=5)
+Fold 5: test accuracy = 1.0000 (k=5)
+Fold 6: test accuracy = 0.8750 (k=5)
+Fold 7: test accuracy = 0.6250 (k=5)
+Fold 8: test accuracy = 0.8750 (k=5)
+Fold 9: test accuracy = 0.6250 (k=5)
+
+Mean test accuracy: 0.8125
+Std test accuracy:  0.1700
+done_thresh_degree
+[Runtime] Degree: 0.172 sec
+shape of the toper arrays: (80, 2), (80, 4), (80, 2)
+Silhouette Score: -0.035 ± 0.038
+Davies-Bouldin Score: 3.359 ± 1.069
+Calinski-Harabasz Score: 15.138 ± 4.660
+Fold 0: test accuracy = 0.7500 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 0.8750 (k=5)
+Fold 3: test accuracy = 1.0000 (k=5)
+Fold 4: test accuracy = 0.7500 (k=5)
+Fold 5: test accuracy = 0.7500 (k=5)
+Fold 6: test accuracy = 0.8750 (k=5)
+Fold 7: test accuracy = 0.3750 (k=5)
+Fold 8: test accuracy = 0.6250 (k=5)
+Fold 9: test accuracy = 0.7500 (k=5)
+
+Mean test accuracy: 0.7500
+Std test accuracy:  0.1581
+done_thresh_popularity
+[Runtime] Popularity: 0.263 sec
+shape of the toper arrays: (80, 2), (80, 4), (80, 2)
+Silhouette Score: -0.015 ± 0.039
+Davies-Bouldin Score: 3.332 ± 1.204
+Calinski-Harabasz Score: 22.896 ± 6.272
+Fold 0: test accuracy = 0.2500 (k=5)
+Fold 1: test accuracy = 0.5000 (k=5)
+Fold 2: test accuracy = 1.0000 (k=5)
+Fold 3: test accuracy = 0.7500 (k=5)
+Fold 4: test accuracy = 0.7500 (k=5)
+Fold 5: test accuracy = 0.7500 (k=5)
+Fold 6: test accuracy = 0.7500 (k=5)
+Fold 7: test accuracy = 0.5000 (k=5)
+Fold 8: test accuracy = 1.0000 (k=5)
+Fold 9: test accuracy = 0.6250 (k=5)
+
+Mean test accuracy: 0.6875
+Std test accuracy:  0.2183
+done_thresh_fricci
+[Runtime] Forman–Ricci: 0.294 sec
+shape of the toper arrays: (80, 2), (80, 4), (80, 2)
+Silhouette Score: -0.038 ± 0.056
+Davies-Bouldin Score: 3.118 ± 3.234
+Calinski-Harabasz Score: 15.323 ± 6.114
+Fold 0: test accuracy = 0.6250 (k=5)
+Fold 1: test accuracy = 1.0000 (k=5)
+Fold 2: test accuracy = 0.6250 (k=5)
+Fold 3: test accuracy = 0.7500 (k=5)
+Fold 4: test accuracy = 0.6250 (k=5)
+Fold 5: test accuracy = 0.5000 (k=5)
+Fold 6: test accuracy = 0.6250 (k=5)
+Fold 7: test accuracy = 0.3750 (k=5)
+Fold 8: test accuracy = 0.8750 (k=5)
+Fold 9: test accuracy = 0.6250 (k=5)
+
+Mean test accuracy: 0.6625
+Std test accuracy:  0.1682
+done_thresh_oricci
+[Runtime] Ollivier–Ricci: 30.445 sec
+shape of the toper arrays: (80, 2), (80, 4), (80, 2)
+Silhouette Score: -0.069 ± 0.049
+Davies-Bouldin Score: 5.157 ± 5.812
+Calinski-Harabasz Score: 11.948 ± 4.252
+Fold 0: test accuracy = 0.5000 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 0.5000 (k=5)
+Fold 3: test accuracy = 0.7500 (k=5)
+Fold 4: test accuracy = 0.6250 (k=5)
+Fold 5: test accuracy = 0.6250 (k=5)
+Fold 6: test accuracy = 0.3750 (k=5)
+Fold 7: test accuracy = 0.5000 (k=5)
+Fold 8: test accuracy = 0.8750 (k=5)
+Fold 9: test accuracy = 0.5000 (k=5)
+
+Mean test accuracy: 0.6000
+Std test accuracy:  0.1458
+done_thresh_closeness
+[Runtime] Closeness: 0.241 sec
+shape of the toper arrays: (80, 2), (80, 4), (80, 2)
+Silhouette Score: -0.094 ± 0.033
+Davies-Bouldin Score: 4.544 ± 2.151
+Calinski-Harabasz Score: 10.155 ± 3.555
+Fold 0: test accuracy = 0.5000 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 1.0000 (k=5)
+Fold 3: test accuracy = 0.8750 (k=5)
+Fold 4: test accuracy = 0.3750 (k=5)
+Fold 5: test accuracy = 0.6250 (k=5)
+Fold 6: test accuracy = 0.5000 (k=5)
+Fold 7: test accuracy = 0.3750 (k=5)
+Fold 8: test accuracy = 0.6250 (k=5)
+Fold 9: test accuracy = 0.5000 (k=5)
+
+Mean test accuracy: 0.6125
+Std test accuracy:  0.1972
+Silhouette Score: -0.017 ± 0.035
+Davies-Bouldin Score: 2.571 ± 0.671
+Calinski-Harabasz Score: 15.264 ± 4.338
+Fold 0: test accuracy = 0.7500 (k=5)
+Fold 1: test accuracy = 0.6250 (k=5)
+Fold 2: test accuracy = 0.8750 (k=5)
+Fold 3: test accuracy = 0.7500 (k=5)
+Fold 4: test accuracy = 0.3750 (k=5)
+Fold 5: test accuracy = 0.6250 (k=5)
+Fold 6: test accuracy = 0.6250 (k=5)
+Fold 7: test accuracy = 0.5000 (k=5)
+Fold 8: test accuracy = 1.0000 (k=5)
+Fold 9: test accuracy = 0.6250 (k=5)
+
+Mean test accuracy: 0.6750
+Std test accuracy:  0.1696
+Silhouette Score: 0.148 ± 0.058
+Davies-Bouldin Score: 3.519 ± 2.349
+Calinski-Harabasz Score: 18.179 ± 4.381
+Fold 0: test accuracy = 0.5000 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 0.7500 (k=5)
+Fold 3: test accuracy = 0.8750 (k=5)
+Fold 4: test accuracy = 0.7500 (k=5)
+Fold 5: test accuracy = 0.8750 (k=5)
+Fold 6: test accuracy = 0.8750 (k=5)
+Fold 7: test accuracy = 0.8750 (k=5)
+Fold 8: test accuracy = 0.8750 (k=5)
+Fold 9: test accuracy = 0.6250 (k=5)
+
+Mean test accuracy: 0.7750
+Std test accuracy:  0.1225
+computing persistent homology with degree filtration.
+Silhouette Score: -0.101 ± 0.031
+Davies-Bouldin Score: 2.381 ± 0.225
+Calinski-Harabasz Score: 4.120 ± 1.347
+Fold 0: test accuracy = 0.7500 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 0.8750 (k=5)
+Fold 3: test accuracy = 0.8750 (k=5)
+Fold 4: test accuracy = 0.7500 (k=5)
+Fold 5: test accuracy = 0.7500 (k=5)
+Fold 6: test accuracy = 0.7500 (k=5)
+Fold 7: test accuracy = 0.6250 (k=5)
+Fold 8: test accuracy = 0.8750 (k=5)
+Fold 9: test accuracy = 0.7500 (k=5)
+
+Mean test accuracy: 0.7750
+Std test accuracy:  0.0750
+computing persistent homology with ollivier_ricci_curvature filtration.
+Silhouette Score: -0.079 ± 0.031
+Davies-Bouldin Score: 2.101 ± 0.207
+Calinski-Harabasz Score: 13.318 ± 3.733
+Fold 0: test accuracy = 0.3750 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 0.7500 (k=5)
+Fold 3: test accuracy = 0.8750 (k=5)
+Fold 4: test accuracy = 0.8750 (k=5)
+Fold 5: test accuracy = 0.8750 (k=5)
+Fold 6: test accuracy = 0.7500 (k=5)
+Fold 7: test accuracy = 0.6250 (k=5)
+Fold 8: test accuracy = 0.8750 (k=5)
+Fold 9: test accuracy = 0.7500 (k=5)
+
+Mean test accuracy: 0.7500
+Std test accuracy:  0.1479
+computing persistent homology with forman_ricci_curvature filtration.
+Silhouette Score: -0.067 ± 0.029
+Davies-Bouldin Score: 2.126 ± 0.197
+Calinski-Harabasz Score: 7.708 ± 1.818
+Fold 0: test accuracy = 0.6250 (k=5)
+Fold 1: test accuracy = 0.5000 (k=5)
+Fold 2: test accuracy = 0.5000 (k=5)
+Fold 3: test accuracy = 0.8750 (k=5)
+Fold 4: test accuracy = 0.8750 (k=5)
+Fold 5: test accuracy = 0.8750 (k=5)
+Fold 6: test accuracy = 0.6250 (k=5)
+Fold 7: test accuracy = 0.8750 (k=5)
+Fold 8: test accuracy = 0.7500 (k=5)
+Fold 9: test accuracy = 0.6250 (k=5)
+
+Mean test accuracy: 0.7125
+Std test accuracy:  0.1484
+computing persistent homology with laplacian filtration.
+Silhouette Score: -0.070 ± 0.034
+Davies-Bouldin Score: 2.265 ± 0.232
+Calinski-Harabasz Score: 4.164 ± 1.257
+Fold 0: test accuracy = 0.7500 (k=5)
+Fold 1: test accuracy = 0.6250 (k=5)
+Fold 2: test accuracy = 0.6250 (k=5)
+Fold 3: test accuracy = 0.8750 (k=5)
+Fold 4: test accuracy = 0.6250 (k=5)
+Fold 5: test accuracy = 0.6250 (k=5)
+Fold 6: test accuracy = 0.7500 (k=5)
+Fold 7: test accuracy = 0.5000 (k=5)
+Fold 8: test accuracy = 1.0000 (k=5)
+Fold 9: test accuracy = 0.6250 (k=5)
+
+Mean test accuracy: 0.7000
+Std test accuracy:  0.1392
+computing persistent homology with vietoris_rips filtration.
+Silhouette Score: 0.037 ± 0.066
+Davies-Bouldin Score: 1.890 ± 0.348
+Calinski-Harabasz Score: 9.160 ± 2.087
+Fold 0: test accuracy = 0.5000 (k=5)
+Fold 1: test accuracy = 0.5000 (k=5)
+Fold 2: test accuracy = 1.0000 (k=5)
+Fold 3: test accuracy = 0.8750 (k=5)
+Fold 4: test accuracy = 0.7500 (k=5)
+Fold 5: test accuracy = 0.7500 (k=5)
+Fold 6: test accuracy = 0.7500 (k=5)
+Fold 7: test accuracy = 0.7500 (k=5)
+Fold 8: test accuracy = 1.0000 (k=5)
+Fold 9: test accuracy = 0.7500 (k=5)
+
+Mean test accuracy: 0.7625
+Std test accuracy:  0.1625
+computing persistent homology with alpha_complex filtration.
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+Silhouette Score: 0.007 ± 0.036
+Davies-Bouldin Score: 2.269 ± 0.508
+Calinski-Harabasz Score: 16.080 ± 4.389
+Fold 0: test accuracy = 0.3750 (k=5)
+Fold 1: test accuracy = 0.3750 (k=5)
+Fold 2: test accuracy = 0.7500 (k=5)
+Fold 3: test accuracy = 1.0000 (k=5)
+Fold 4: test accuracy = 0.5000 (k=5)
+Fold 5: test accuracy = 0.8750 (k=5)
+Fold 6: test accuracy = 0.7500 (k=5)
+Fold 7: test accuracy = 0.8750 (k=5)
+Fold 8: test accuracy = 0.7500 (k=5)
+Fold 9: test accuracy = 0.8750 (k=5)
+
+Mean test accuracy: 0.7125
+Std test accuracy:  0.2095
+Upstream sim_distributions exited with code 0 in 76.80s
+
+# exit_code: 0
+# elapsed_seconds: 82.346

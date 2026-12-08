@@ -1,0 +1,41 @@
+# Pinned Python 3.10 environment for Diversity Curves Table 1 & Table S.1 (arXiv:2605.06466v2)
+# Core scientific stack (paper Appendix D.2.1 specifies scikit-learn==1.5.2; magnipy pins scipy==1.13.0)
+numpy==1.26.4
+scipy==1.13.0
+scikit-learn==1.5.2
+networkx==3.4.2
+pandas==2.2.3
+matplotlib==3.9.2
+seaborn==0.13.2
+joblib==1.4.2
+numba==0.60.0
+numexpr==2.10.1
+krypy==2.2.0
+cython==3.0.11
+
+# Graph kernels & topological baselines
+grakel==0.1.11
+toper==1.0.3
+GraphRicciCurvature==0.5.3.2
+POT==0.9.5
+networkit==11.2.1
+gudhi==3.11.0
+giotto-tda==0.6.0
+giotto-ph==0.2.2
+pyflagser==0.4.7
+igraph==0.11.8
+plotly==5.24.1
+ipywidgets==8.1.5
+
+# Runtime dependencies for karateclub (installed with --no-deps to bypass outdated networkx<2.7 / numpy<1.23 metadata)
+pygsp==0.6.1
+gensim==4.3.3
+python-louvain==0.16
+python-Levenshtein==0.26.1
+decorator==5.1.1
+tqdm==4.67.1
+six==1.17.0
+pytest-runner==6.0.1
+
+# Testing
+pytest==8.3.4

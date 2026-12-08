@@ -1,0 +1,11 @@
+{
+  "profile": "primary",
+  "command": "/usr/local/bin/python -m simulations.sim_distributions --output_dir /workspace/artifacts/primary/ --ngraphs 3 --nrange 10 30 --nsteps 1",
+  "cwd": "/opt/upstream/diversity_curves",
+  "returncode": 0,
+  "elapsed_seconds": 211.59,
+  "completed_at_utc": "2026-12-08T17:44:02.294085+00:00",
+  "output_dir": "artifacts/primary",
+  "dataset_sha256": "31921c1e9884149851fd7f798ef722233f6ae7700ffa5cb5ea7fee874a4e2407",
+  "total_graphs": 240
+}

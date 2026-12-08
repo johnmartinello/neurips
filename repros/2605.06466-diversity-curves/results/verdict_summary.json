@@ -1,0 +1,58 @@
+{
+  "arxiv_id": "2605.06466",
+  "version": "v2",
+  "generated_at_utc": "2026-12-08T18:14:10.418176+00:00",
+  "verdict": "verified",
+  "reason": "Primary unmodified run reproduces Diversity Curves silhouette 0.423 \u00b1 0.034 (paper: 0.423 \u00b1 0.034; Table 1: 0.42 \u00b1 0.03), exceeding best baseline Kernel Shortest Path (0.284 \u00b1 0.044, paper: 0.284 \u00b1 0.044) by +0.139 (> resample std). Across all 10/10 independently regenerated 240-graph datasets, Diversity Curves silhouette stays in [0.436, 0.492] (mean 0.462 \u00b1 0.019, all >= 0.35) and exceeds the best baseline by +0.129 to +0.165.",
+  "primary_table1_check": {
+    "div_silh_mean": 0.4232505672906033,
+    "div_silh_std": 0.0342220125993203,
+    "best_baseline_name": "Kernel Shortest Path",
+    "best_baseline_silh_mean": 0.2841922027230054,
+    "best_baseline_silh_std": 0.0436851922687437,
+    "margin": 0.1390583645675979,
+    "min_silhouette_threshold": 0.35,
+    "passes_min_silhouette": true,
+    "passes_margin_gt_div_std": true,
+    "passes_margin_gt_baseline_std": true,
+    "passes_margin_gt_max_std": true,
+    "passes_margin_gt_combined_std": true,
+    "passes_claim": true
+  },
+  "primary_tableS1_check": {
+    "div_silh_mean": 0.4232505672906033,
+    "div_silh_std": 0.0342220125993203,
+    "best_baseline_name": "Kernel Shortest Path",
+    "best_baseline_silh_mean": 0.2841922027230054,
+    "best_baseline_silh_std": 0.0436851922687437,
+    "margin": 0.1390583645675979,
+    "min_silhouette_threshold": 0.35,
+    "passes_min_silhouette": true,
+    "passes_margin_gt_div_std": true,
+    "passes_margin_gt_baseline_std": true,
+    "passes_margin_gt_max_std": true,
+    "passes_margin_gt_combined_std": true,
+    "passes_claim": true
+  },
+  "multiseed_sensitivity": {
+    "n_seeds": 10,
+    "n_pass_all_criteria": 10,
+    "n_above_035": 10,
+    "n_margin_gt_max_std": 10,
+    "n_margin_gt_combined_std": 10,
+    "divcurves_silh_across_seeds_mean": 0.4620257420734915,
+    "divcurves_silh_across_seeds_std": 0.01868416920630384,
+    "divcurves_silh_across_seeds_min": 0.4364677780108043,
+    "divcurves_silh_across_seeds_max": 0.491901050536721,
+    "best_baseline_silh_across_seeds_mean": 0.30765566966069946,
+    "best_baseline_silh_across_seeds_std": 0.018894152906262326,
+    "margin_across_seeds_mean": 0.154370072412792,
+    "margin_across_seeds_min": 0.1287364375082869,
+    "margin_across_seeds_max": 0.1649441006535252
+  },
+  "make_splits_leakage": {
+    "upstream_total_leaked_test_instances_across_10_folds": 189,
+    "upstream_mean_test_fraction_leaked": 0.7875,
+    "fixed_total_leaked_test_instances_across_10_folds": 0
+  }
+}

@@ -1,0 +1,780 @@
+# step: primary
+# started_utc: 2026-12-08T17:40:24.835541+00:00
+# command: docker run --rm -v <REPRO_DIR>:/workspace -w /workspace diversity-curves-repro:2605.06466 python scripts/run_table1.py --profile primary
+
+Captured hardware manifest: Python 3.10.22, upstream SHA 636b834ac5a70b923472600153cb5d863e83c512
+Dataset summary (primary): 240 graphs, SHA-256=31921c1e98841498...
+Executing unmodified upstream command: /usr/local/bin/python -m simulations.sim_distributions --output_dir /workspace/artifacts/primary/ --ngraphs 3 --nrange 10 30 --nsteps 1
+model ER kwargs {'ER_probs': [0.75], 'ER_nps': None}
+model RPG kwargs {'RPG_probs': [[0.9, 0.1]], 'RPG_props': [0.3333333333333333, 0.3333333333333333]}
+model SBM kwargs {'SBM_probs': [0.8, 0.05], 'SBM_blocks': [[0.25, 0.25, 0.25]]}
+model RG kwargs {'RG_probs': [0.25]}
+Computing MAG with metric: shortest_path_distance
+Silhouette Score: 0.423 ± 0.034
+Davies-Bouldin Score: 0.753 ± 0.060
+Calinski-Harabasz Score: 191.237 ± 33.144
+Fold 0: test accuracy = 0.8750 (k=5)
+Fold 1: test accuracy = 0.8750 (k=5)
+Fold 2: test accuracy = 0.9167 (k=5)
+Fold 3: test accuracy = 0.8333 (k=5)
+Fold 4: test accuracy = 0.8750 (k=5)
+Fold 5: test accuracy = 1.0000 (k=5)
+Fold 6: test accuracy = 1.0000 (k=5)
+Fold 7: test accuracy = 0.9583 (k=5)
+Fold 8: test accuracy = 0.8750 (k=5)
+Fold 9: test accuracy = 0.8333 (k=5)
+
+Mean test accuracy: 0.9042
+Std test accuracy:  0.0591
+Fold 0: test accuracy = 0.8333 (k=5)
+Fold 1: test accuracy = 0.8333 (k=5)
+Fold 2: test accuracy = 0.9167 (k=5)
+Fold 3: test accuracy = 0.7917 (k=5)
+Fold 4: test accuracy = 0.9167 (k=5)
+Fold 5: test accuracy = 0.9583 (k=5)
+Fold 6: test accuracy = 1.0000 (k=5)
+Fold 7: test accuracy = 0.9583 (k=5)
+Fold 8: test accuracy = 0.8750 (k=5)
+Fold 9: test accuracy = 0.8333 (k=5)
+
+Mean test accuracy: 0.8917
+Std test accuracy:  0.0651
+Silhouette Score: 0.432 ± 0.035
+Davies-Bouldin Score: 0.737 ± 0.060
+Calinski-Harabasz Score: 194.064 ± 34.006
+Fold 0: test accuracy = 0.7917 (k=5)
+Fold 1: test accuracy = 0.7917 (k=5)
+Fold 2: test accuracy = 0.8333 (k=5)
+Fold 3: test accuracy = 0.8333 (k=5)
+Fold 4: test accuracy = 0.8333 (k=5)
+Fold 5: test accuracy = 0.8750 (k=5)
+Fold 6: test accuracy = 0.7917 (k=5)
+Fold 7: test accuracy = 0.8750 (k=5)
+Fold 8: test accuracy = 0.8333 (k=5)
+Fold 9: test accuracy = 0.8333 (k=5)
+
+Mean test accuracy: 0.8292
+Std test accuracy:  0.0292
+Silhouette Score: 0.033 ± 0.019
+Davies-Bouldin Score: 3.949 ± 0.390
+Calinski-Harabasz Score: 12.517 ± 2.420
+Silhouette Score: 0.055 ± 0.038
+Davies-Bouldin Score: 1.332 ± 0.112
+Calinski-Harabasz Score: 38.799 ± 7.908
+Fold 0: test accuracy = 0.8333 (k=5)
+Fold 1: test accuracy = 0.9167 (k=5)
+Fold 2: test accuracy = 0.9167 (k=5)
+Fold 3: test accuracy = 0.9167 (k=5)
+Fold 4: test accuracy = 0.8750 (k=5)
+Fold 5: test accuracy = 0.9167 (k=5)
+Fold 6: test accuracy = 0.9583 (k=5)
+Fold 7: test accuracy = 0.9167 (k=5)
+Fold 8: test accuracy = 0.8750 (k=5)
+Fold 9: test accuracy = 0.8750 (k=5)
+
+Mean test accuracy: 0.9000
+Std test accuracy:  0.0333
+Silhouette Score: -0.005 ± 0.001
+Davies-Bouldin Score: 7.403 ± 0.301
+Calinski-Harabasz Score: 1.345 ± 0.101
+Fold 0: test accuracy = 0.6250 (k=5)
+Fold 1: test accuracy = 0.4583 (k=5)
+Fold 2: test accuracy = 0.3750 (k=5)
+Fold 3: test accuracy = 0.5833 (k=5)
+Fold 4: test accuracy = 0.4167 (k=5)
+Fold 5: test accuracy = 0.4583 (k=5)
+Fold 6: test accuracy = 0.5833 (k=5)
+Fold 7: test accuracy = 0.5417 (k=5)
+Fold 8: test accuracy = 0.4583 (k=5)
+Fold 9: test accuracy = 0.3333 (k=5)
+
+Mean test accuracy: 0.4833
+Std test accuracy:  0.0917
+Silhouette Score: 0.108 ± 0.023
+Davies-Bouldin Score: 1.914 ± 0.287
+Calinski-Harabasz Score: 74.719 ± 8.443
+Fold 0: test accuracy = 0.6667 (k=5)
+Fold 1: test accuracy = 0.9167 (k=5)
+Fold 2: test accuracy = 0.7083 (k=5)
+Fold 3: test accuracy = 0.7500 (k=5)
+Fold 4: test accuracy = 0.7917 (k=5)
+Fold 5: test accuracy = 0.7917 (k=5)
+Fold 6: test accuracy = 0.6667 (k=5)
+Fold 7: test accuracy = 0.8333 (k=5)
+Fold 8: test accuracy = 0.5833 (k=5)
+Fold 9: test accuracy = 0.7917 (k=5)
+
+Mean test accuracy: 0.7500
+Std test accuracy:  0.0913
+Silhouette Score: 0.284 ± 0.044
+Fold 0: test accuracy = 0.7083 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 0.7500 (k=5)
+Fold 3: test accuracy = 0.8750 (k=5)
+Fold 4: test accuracy = 0.7083 (k=5)
+Fold 5: test accuracy = 0.7917 (k=5)
+Fold 6: test accuracy = 0.8333 (k=5)
+Fold 7: test accuracy = 0.8333 (k=5)
+Fold 8: test accuracy = 0.6250 (k=5)
+Fold 9: test accuracy = 0.8333 (k=5)
+
+Mean test accuracy: 0.7708
+Std test accuracy:  0.0728
+Silhouette Score: 0.274 ± 0.038
+Davies-Bouldin Score: 1.597 ± 0.169
+Calinski-Harabasz Score: 57.105 ± 11.254
+Fold 0: test accuracy = 0.6667 (k=5)
+Fold 1: test accuracy = 0.7083 (k=5)
+Fold 2: test accuracy = 0.7500 (k=5)
+Fold 3: test accuracy = 0.8333 (k=5)
+Fold 4: test accuracy = 0.7917 (k=5)
+Fold 5: test accuracy = 0.7917 (k=5)
+Fold 6: test accuracy = 0.7917 (k=5)
+Fold 7: test accuracy = 0.7917 (k=5)
+Fold 8: test accuracy = 0.7500 (k=5)
+Fold 9: test accuracy = 0.7917 (k=5)
+
+Mean test accuracy: 0.7667
+Std test accuracy:  0.0464
+Silhouette Score: 0.002 ± 0.009
+Fold 0: test accuracy = 0.7083 (k=5)
+Fold 1: test accuracy = 0.6667 (k=5)
+Fold 2: test accuracy = 0.6667 (k=5)
+Fold 3: test accuracy = 0.7083 (k=5)
+Fold 4: test accuracy = 0.6667 (k=5)
+Fold 5: test accuracy = 0.6667 (k=5)
+Fold 6: test accuracy = 0.7083 (k=5)
+Fold 7: test accuracy = 0.5833 (k=5)
+Fold 8: test accuracy = 0.6250 (k=5)
+Fold 9: test accuracy = 0.7083 (k=5)
+
+Mean test accuracy: 0.6708
+Std test accuracy:  0.0393
+Silhouette Score: -0.009 ± 0.012
+Davies-Bouldin Score: 7.657 ± 3.929
+Calinski-Harabasz Score: 7.242 ± 1.145
+Fold 0: test accuracy = 0.5833 (k=5)
+Fold 1: test accuracy = 0.5417 (k=5)
+Fold 2: test accuracy = 0.6250 (k=5)
+Fold 3: test accuracy = 0.6250 (k=5)
+Fold 4: test accuracy = 0.5833 (k=5)
+Fold 5: test accuracy = 0.5833 (k=5)
+Fold 6: test accuracy = 0.7083 (k=5)
+Fold 7: test accuracy = 0.5417 (k=5)
+Fold 8: test accuracy = 0.5417 (k=5)
+Fold 9: test accuracy = 0.5417 (k=5)
+
+Mean test accuracy: 0.5875
+Std test accuracy:  0.0509
+Silhouette Score: -0.032 ± 0.006
+Fold 0: test accuracy = 0.5417 (k=5)
+Fold 1: test accuracy = 0.5000 (k=5)
+Fold 2: test accuracy = 0.3750 (k=5)
+Fold 3: test accuracy = 0.5417 (k=5)
+Fold 4: test accuracy = 0.5417 (k=5)
+Fold 5: test accuracy = 0.5000 (k=5)
+Fold 6: test accuracy = 0.4583 (k=5)
+Fold 7: test accuracy = 0.4167 (k=5)
+Fold 8: test accuracy = 0.5417 (k=5)
+Fold 9: test accuracy = 0.5833 (k=5)
+
+Mean test accuracy: 0.5000
+Std test accuracy:  0.0618
+Silhouette Score: -0.066 ± 0.008
+Davies-Bouldin Score: 20.290 ± 10.776
+Calinski-Harabasz Score: 0.683 ± 0.411
+Fold 0: test accuracy = 0.3750 (k=5)
+Fold 1: test accuracy = 0.4583 (k=5)
+Fold 2: test accuracy = 0.4583 (k=5)
+Fold 3: test accuracy = 0.4167 (k=5)
+Fold 4: test accuracy = 0.4167 (k=5)
+Fold 5: test accuracy = 0.3750 (k=5)
+Fold 6: test accuracy = 0.4167 (k=5)
+Fold 7: test accuracy = 0.3750 (k=5)
+Fold 8: test accuracy = 0.5833 (k=5)
+Fold 9: test accuracy = 0.3333 (k=5)
+
+Mean test accuracy: 0.4208
+Std test accuracy:  0.0657
+Silhouette Score: 0.213 ± 0.029
+Fold 0: test accuracy = 0.6250 (k=5)
+Fold 1: test accuracy = 0.5417 (k=5)
+Fold 2: test accuracy = 0.7500 (k=5)
+Fold 3: test accuracy = 0.7917 (k=5)
+Fold 4: test accuracy = 0.7917 (k=5)
+Fold 5: test accuracy = 0.7500 (k=5)
+Fold 6: test accuracy = 0.8333 (k=5)
+Fold 7: test accuracy = 0.8750 (k=5)
+Fold 8: test accuracy = 0.7917 (k=5)
+Fold 9: test accuracy = 0.7083 (k=5)
+
+Mean test accuracy: 0.7458
+Std test accuracy:  0.0940
+Silhouette Score: 0.239 ± 0.034
+Davies-Bouldin Score: 2.531 ± 0.443
+Calinski-Harabasz Score: 21.090 ± 4.602
+Fold 0: test accuracy = 0.7500 (k=5)
+Fold 1: test accuracy = 0.6250 (k=5)
+Fold 2: test accuracy = 0.8333 (k=5)
+Fold 3: test accuracy = 0.8750 (k=5)
+Fold 4: test accuracy = 0.8333 (k=5)
+Fold 5: test accuracy = 0.7500 (k=5)
+Fold 6: test accuracy = 0.8333 (k=5)
+Fold 7: test accuracy = 0.8333 (k=5)
+Fold 8: test accuracy = 0.7500 (k=5)
+Fold 9: test accuracy = 0.7083 (k=5)
+
+Mean test accuracy: 0.7792
+Std test accuracy:  0.0723
+Silhouette Score: 0.249 ± 0.026
+Fold 0: test accuracy = 0.7083 (k=5)
+Fold 1: test accuracy = 0.7917 (k=5)
+Fold 2: test accuracy = 0.8333 (k=5)
+Fold 3: test accuracy = 0.8750 (k=5)
+Fold 4: test accuracy = 0.8750 (k=5)
+Fold 5: test accuracy = 0.9583 (k=5)
+Fold 6: test accuracy = 0.8750 (k=5)
+Fold 7: test accuracy = 0.8750 (k=5)
+Fold 8: test accuracy = 0.7917 (k=5)
+Fold 9: test accuracy = 0.8333 (k=5)
+
+Mean test accuracy: 0.8417
+Std test accuracy:  0.0640
+Silhouette Score: 0.266 ± 0.026
+Davies-Bouldin Score: 1.414 ± 0.178
+Calinski-Harabasz Score: 91.392 ± 11.984
+Fold 0: test accuracy = 0.8333 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 0.8333 (k=5)
+Fold 3: test accuracy = 0.8750 (k=5)
+Fold 4: test accuracy = 0.8333 (k=5)
+Fold 5: test accuracy = 0.8750 (k=5)
+Fold 6: test accuracy = 0.8333 (k=5)
+Fold 7: test accuracy = 0.7917 (k=5)
+Fold 8: test accuracy = 0.7917 (k=5)
+Fold 9: test accuracy = 0.7917 (k=5)
+
+Mean test accuracy: 0.8208
+Std test accuracy:  0.0375
+Silhouette Score: 0.019 ± 0.004
+Fold 0: test accuracy = 0.9167 (k=5)
+Fold 1: test accuracy = 0.9167 (k=5)
+Fold 2: test accuracy = 0.9167 (k=5)
+Fold 3: test accuracy = 0.8333 (k=5)
+Fold 4: test accuracy = 0.9167 (k=5)
+Fold 5: test accuracy = 0.9583 (k=5)
+Fold 6: test accuracy = 0.9583 (k=5)
+Fold 7: test accuracy = 0.9167 (k=5)
+Fold 8: test accuracy = 0.8333 (k=5)
+Fold 9: test accuracy = 0.8333 (k=5)
+
+Mean test accuracy: 0.9000
+Std test accuracy:  0.0464
+Silhouette Score: 0.045 ± 0.020
+Davies-Bouldin Score: 3.491 ± 0.551
+Calinski-Harabasz Score: 13.624 ± 2.199
+Fold 0: test accuracy = 0.8750 (k=5)
+Fold 1: test accuracy = 0.8750 (k=5)
+Fold 2: test accuracy = 0.8750 (k=5)
+Fold 3: test accuracy = 0.6667 (k=5)
+Fold 4: test accuracy = 0.7500 (k=5)
+Fold 5: test accuracy = 0.9167 (k=5)
+Fold 6: test accuracy = 0.8333 (k=5)
+Fold 7: test accuracy = 0.8333 (k=5)
+Fold 8: test accuracy = 0.7500 (k=5)
+Fold 9: test accuracy = 0.5833 (k=5)
+
+Mean test accuracy: 0.7958
+Std test accuracy:  0.1011
+done_thresh_degree
+[Runtime] Degree: 0.495 sec
+shape of the toper arrays: (240, 2), (240, 4), (240, 2)
+Silhouette Score: -0.064 ± 0.021
+Davies-Bouldin Score: 5.288 ± 1.902
+Calinski-Harabasz Score: 31.191 ± 6.050
+Fold 0: test accuracy = 0.7083 (k=5)
+Fold 1: test accuracy = 0.8333 (k=5)
+Fold 2: test accuracy = 0.7083 (k=5)
+Fold 3: test accuracy = 0.7500 (k=5)
+Fold 4: test accuracy = 0.8333 (k=5)
+Fold 5: test accuracy = 0.9167 (k=5)
+Fold 6: test accuracy = 0.7917 (k=5)
+Fold 7: test accuracy = 0.7917 (k=5)
+Fold 8: test accuracy = 0.6667 (k=5)
+Fold 9: test accuracy = 0.5833 (k=5)
+
+Mean test accuracy: 0.7583
+Std test accuracy:  0.0909
+done_thresh_popularity
+[Runtime] Popularity: 1.915 sec
+shape of the toper arrays: (240, 2), (240, 4), (240, 2)
+Silhouette Score: -0.022 ± 0.037
+Davies-Bouldin Score: 1.344 ± 0.129
+Calinski-Harabasz Score: 29.667 ± 7.188
+Fold 0: test accuracy = 0.7083 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 0.5417 (k=5)
+Fold 3: test accuracy = 0.7083 (k=5)
+Fold 4: test accuracy = 0.7500 (k=5)
+Fold 5: test accuracy = 0.8750 (k=5)
+Fold 6: test accuracy = 0.6667 (k=5)
+Fold 7: test accuracy = 0.7083 (k=5)
+Fold 8: test accuracy = 0.5417 (k=5)
+Fold 9: test accuracy = 0.7083 (k=5)
+
+Mean test accuracy: 0.6958
+Std test accuracy:  0.0933
+done_thresh_fricci
+[Runtime] Forman–Ricci: 1.200 sec
+shape of the toper arrays: (240, 2), (240, 4), (240, 2)
+Silhouette Score: -0.067 ± 0.022
+Davies-Bouldin Score: 2.950 ± 1.701
+Calinski-Harabasz Score: 31.450 ± 5.224
+Fold 0: test accuracy = 0.5417 (k=5)
+Fold 1: test accuracy = 0.8333 (k=5)
+Fold 2: test accuracy = 0.6250 (k=5)
+Fold 3: test accuracy = 0.6250 (k=5)
+Fold 4: test accuracy = 0.6250 (k=5)
+Fold 5: test accuracy = 0.7500 (k=5)
+Fold 6: test accuracy = 0.5833 (k=5)
+Fold 7: test accuracy = 0.6250 (k=5)
+Fold 8: test accuracy = 0.7083 (k=5)
+Fold 9: test accuracy = 0.5417 (k=5)
+
+Mean test accuracy: 0.6458
+Std test accuracy:  0.0879
+done_thresh_oricci
+[Runtime] Ollivier–Ricci: 104.874 sec
+shape of the toper arrays: (240, 2), (240, 4), (240, 2)
+Silhouette Score: -0.099 ± 0.015
+Davies-Bouldin Score: 10.200 ± 9.354
+Calinski-Harabasz Score: 13.488 ± 3.575
+Fold 0: test accuracy = 0.5000 (k=5)
+Fold 1: test accuracy = 0.6667 (k=5)
+Fold 2: test accuracy = 0.5417 (k=5)
+Fold 3: test accuracy = 0.5833 (k=5)
+Fold 4: test accuracy = 0.6667 (k=5)
+Fold 5: test accuracy = 0.7083 (k=5)
+Fold 6: test accuracy = 0.5417 (k=5)
+Fold 7: test accuracy = 0.5000 (k=5)
+Fold 8: test accuracy = 0.6250 (k=5)
+Fold 9: test accuracy = 0.5833 (k=5)
+
+Mean test accuracy: 0.5917
+Std test accuracy:  0.0692
+done_thresh_closeness
+[Runtime] Closeness: 0.981 sec
+shape of the toper arrays: (240, 2), (240, 4), (240, 2)
+Silhouette Score: -0.093 ± 0.019
+Davies-Bouldin Score: 8.445 ± 7.621
+Calinski-Harabasz Score: 25.482 ± 5.115
+Fold 0: test accuracy = 0.7083 (k=5)
+Fold 1: test accuracy = 0.6667 (k=5)
+Fold 2: test accuracy = 0.7917 (k=5)
+Fold 3: test accuracy = 0.7500 (k=5)
+Fold 4: test accuracy = 0.8333 (k=5)
+Fold 5: test accuracy = 0.7917 (k=5)
+Fold 6: test accuracy = 0.8333 (k=5)
+Fold 7: test accuracy = 0.7500 (k=5)
+Fold 8: test accuracy = 0.6250 (k=5)
+Fold 9: test accuracy = 0.7083 (k=5)
+
+Mean test accuracy: 0.7458
+Std test accuracy:  0.0657
+Silhouette Score: -0.055 ± 0.020
+Davies-Bouldin Score: 3.255 ± 0.499
+Calinski-Harabasz Score: 27.544 ± 5.505
+Fold 0: test accuracy = 0.6250 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 0.6667 (k=5)
+Fold 3: test accuracy = 0.6250 (k=5)
+Fold 4: test accuracy = 0.6667 (k=5)
+Fold 5: test accuracy = 0.9167 (k=5)
+Fold 6: test accuracy = 0.6250 (k=5)
+Fold 7: test accuracy = 0.6667 (k=5)
+Fold 8: test accuracy = 0.8333 (k=5)
+Fold 9: test accuracy = 0.6250 (k=5)
+
+Mean test accuracy: 0.7000
+Std test accuracy:  0.0965
+Silhouette Score: 0.050 ± 0.031
+Davies-Bouldin Score: 2.875 ± 2.025
+Calinski-Harabasz Score: 33.794 ± 4.979
+Fold 0: test accuracy = 0.7083 (k=5)
+Fold 1: test accuracy = 0.6667 (k=5)
+Fold 2: test accuracy = 0.7500 (k=5)
+Fold 3: test accuracy = 0.6667 (k=5)
+Fold 4: test accuracy = 0.6667 (k=5)
+Fold 5: test accuracy = 0.7917 (k=5)
+Fold 6: test accuracy = 0.8750 (k=5)
+Fold 7: test accuracy = 0.7917 (k=5)
+Fold 8: test accuracy = 0.5417 (k=5)
+Fold 9: test accuracy = 0.7500 (k=5)
+
+Mean test accuracy: 0.7208
+Std test accuracy:  0.0875
+computing persistent homology with degree filtration.
+Silhouette Score: -0.160 ± 0.019
+Davies-Bouldin Score: 3.016 ± 0.353
+Calinski-Harabasz Score: 8.580 ± 1.651
+Fold 0: test accuracy = 0.7917 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 0.6250 (k=5)
+Fold 3: test accuracy = 0.6250 (k=5)
+Fold 4: test accuracy = 0.7500 (k=5)
+Fold 5: test accuracy = 0.7917 (k=5)
+Fold 6: test accuracy = 0.6667 (k=5)
+Fold 7: test accuracy = 0.7500 (k=5)
+Fold 8: test accuracy = 0.7917 (k=5)
+Fold 9: test accuracy = 0.7083 (k=5)
+
+Mean test accuracy: 0.7250
+Std test accuracy:  0.0624
+computing persistent homology with ollivier_ricci_curvature filtration.
+Silhouette Score: -0.125 ± 0.023
+Davies-Bouldin Score: 2.945 ± 0.473
+Calinski-Harabasz Score: 34.161 ± 5.567
+Fold 0: test accuracy = 0.5833 (k=5)
+Fold 1: test accuracy = 0.7500 (k=5)
+Fold 2: test accuracy = 0.7083 (k=5)
+Fold 3: test accuracy = 0.6667 (k=5)
+Fold 4: test accuracy = 0.7083 (k=5)
+Fold 5: test accuracy = 0.8333 (k=5)
+Fold 6: test accuracy = 0.5833 (k=5)
+Fold 7: test accuracy = 0.6250 (k=5)
+Fold 8: test accuracy = 0.8333 (k=5)
+Fold 9: test accuracy = 0.6667 (k=5)
+
+Mean test accuracy: 0.6958
+Std test accuracy:  0.0855
+computing persistent homology with forman_ricci_curvature filtration.
+Silhouette Score: -0.099 ± 0.020
+Davies-Bouldin Score: 2.498 ± 0.220
+Calinski-Harabasz Score: 30.874 ± 4.917
+Fold 0: test accuracy = 0.6667 (k=5)
+Fold 1: test accuracy = 0.8750 (k=5)
+Fold 2: test accuracy = 0.7083 (k=5)
+Fold 3: test accuracy = 0.7083 (k=5)
+Fold 4: test accuracy = 0.8333 (k=5)
+Fold 5: test accuracy = 0.7917 (k=5)
+Fold 6: test accuracy = 0.7083 (k=5)
+Fold 7: test accuracy = 0.6667 (k=5)
+Fold 8: test accuracy = 0.7500 (k=5)
+Fold 9: test accuracy = 0.7083 (k=5)
+
+Mean test accuracy: 0.7417
+Std test accuracy:  0.0667
+computing persistent homology with laplacian filtration.
+Silhouette Score: -0.132 ± 0.018
+Davies-Bouldin Score: 2.668 ± 0.247
+Calinski-Harabasz Score: 11.701 ± 2.184
+Fold 0: test accuracy = 0.7500 (k=5)
+Fold 1: test accuracy = 0.9167 (k=5)
+Fold 2: test accuracy = 0.7500 (k=5)
+Fold 3: test accuracy = 0.7500 (k=5)
+Fold 4: test accuracy = 0.7500 (k=5)
+Fold 5: test accuracy = 0.8333 (k=5)
+Fold 6: test accuracy = 0.8333 (k=5)
+Fold 7: test accuracy = 0.7083 (k=5)
+Fold 8: test accuracy = 0.8750 (k=5)
+Fold 9: test accuracy = 0.6667 (k=5)
+
+Mean test accuracy: 0.7833
+Std test accuracy:  0.0741
+computing persistent homology with vietoris_rips filtration.
+Silhouette Score: -0.010 ± 0.031
+Davies-Bouldin Score: 2.227 ± 0.175
+Calinski-Harabasz Score: 16.156 ± 2.031
+Fold 0: test accuracy = 0.7083 (k=5)
+Fold 1: test accuracy = 0.6250 (k=5)
+Fold 2: test accuracy = 0.7917 (k=5)
+Fold 3: test accuracy = 0.8333 (k=5)
+Fold 4: test accuracy = 0.7917 (k=5)
+Fold 5: test accuracy = 0.8333 (k=5)
+Fold 6: test accuracy = 0.7917 (k=5)
+Fold 7: test accuracy = 0.8750 (k=5)
+Fold 8: test accuracy = 0.7917 (k=5)
+Fold 9: test accuracy = 0.7917 (k=5)
+
+Mean test accuracy: 0.7833
+Std test accuracy:  0.0667
+computing persistent homology with alpha_complex filtration.
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 21 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 21 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 21 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 22 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 22 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 22 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 23 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 23 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 23 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 24 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 24 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 24 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 21 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 21 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 21 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 22 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 22 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 22 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 23 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 23 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 23 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 24 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 24 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 24 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 21 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 21 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 21 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 22 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 22 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 22 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 23 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 23 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 23 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 24 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 24 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 24 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 21 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 21 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 21 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 22 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 22 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 22 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 23 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 23 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 23 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 24 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 24 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: The problem size 24 minus the constraints size 0 is too small relative to the block size 5. Using a dense eigensolver instead of LOBPCG iterations.No output of the history of the iterations.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: Exited at iteration 11 with accuracies 
+[2.16041074e-10 9.97457394e-08 3.54928454e-07 3.41453296e-07
+ 9.75877679e-03]
+not reaching the requested tolerance 3.8743019104003906e-07.
+Use iteration 11 instead with accuracy 
+0.0019519146275183918.
+
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:455: UserWarning: Exited postprocessing with accuracies 
+[8.56576603e-11 9.97459366e-08 3.54928454e-07 3.41453296e-07
+ 9.75877679e-03]
+not reaching the requested tolerance 3.8743019104003906e-07.
+  _, diffusion_map = lobpcg(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+/usr/local/lib/python3.10/site-packages/sklearn/manifold/_spectral_embedding.py:329: UserWarning: Graph is not fully connected, spectral embedding may not work as expected.
+  warnings.warn(
+Silhouette Score: 0.014 ± 0.021
+Davies-Bouldin Score: 1.994 ± 0.184
+Calinski-Harabasz Score: 43.682 ± 6.739
+Fold 0: test accuracy = 0.6250 (k=5)
+Fold 1: test accuracy = 0.8333 (k=5)
+Fold 2: test accuracy = 0.7500 (k=5)
+Fold 3: test accuracy = 0.5833 (k=5)
+Fold 4: test accuracy = 0.8333 (k=5)
+Fold 5: test accuracy = 0.8750 (k=5)
+Fold 6: test accuracy = 0.7083 (k=5)
+Fold 7: test accuracy = 0.6250 (k=5)
+Fold 8: test accuracy = 0.7083 (k=5)
+Fold 9: test accuracy = 0.8750 (k=5)
+
+Mean test accuracy: 0.7417
+Std test accuracy:  0.1034
+Upstream sim_distributions exited with code 0 in 211.59s
+
+# exit_code: 0
+# elapsed_seconds: 218.096

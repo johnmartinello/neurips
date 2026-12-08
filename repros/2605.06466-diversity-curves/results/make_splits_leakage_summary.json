@@ -1,0 +1,88 @@
+{
+  "upstream_mean_overlap_per_fold": 18.9,
+  "upstream_mean_test_fraction_leaked": 0.7875,
+  "upstream_total_leaked_test_instances_across_10_folds": 189,
+  "fixed_total_leaked_test_instances_across_10_folds": 0,
+  "per_fold": [
+    {
+      "fold": 0,
+      "n_train": 192,
+      "n_test": 24,
+      "train_test_overlap_count": 18,
+      "test_fraction_leaked_into_train": 0.75,
+      "indices_216_to_239_absent_from_train_val": 24
+    },
+    {
+      "fold": 1,
+      "n_train": 192,
+      "n_test": 24,
+      "train_test_overlap_count": 18,
+      "test_fraction_leaked_into_train": 0.75,
+      "indices_216_to_239_absent_from_train_val": 24
+    },
+    {
+      "fold": 2,
+      "n_train": 192,
+      "n_test": 24,
+      "train_test_overlap_count": 15,
+      "test_fraction_leaked_into_train": 0.625,
+      "indices_216_to_239_absent_from_train_val": 24
+    },
+    {
+      "fold": 3,
+      "n_train": 192,
+      "n_test": 24,
+      "train_test_overlap_count": 18,
+      "test_fraction_leaked_into_train": 0.75,
+      "indices_216_to_239_absent_from_train_val": 24
+    },
+    {
+      "fold": 4,
+      "n_train": 192,
+      "n_test": 24,
+      "train_test_overlap_count": 21,
+      "test_fraction_leaked_into_train": 0.875,
+      "indices_216_to_239_absent_from_train_val": 24
+    },
+    {
+      "fold": 5,
+      "n_train": 192,
+      "n_test": 24,
+      "train_test_overlap_count": 21,
+      "test_fraction_leaked_into_train": 0.875,
+      "indices_216_to_239_absent_from_train_val": 24
+    },
+    {
+      "fold": 6,
+      "n_train": 192,
+      "n_test": 24,
+      "train_test_overlap_count": 21,
+      "test_fraction_leaked_into_train": 0.875,
+      "indices_216_to_239_absent_from_train_val": 24
+    },
+    {
+      "fold": 7,
+      "n_train": 192,
+      "n_test": 24,
+      "train_test_overlap_count": 18,
+      "test_fraction_leaked_into_train": 0.75,
+      "indices_216_to_239_absent_from_train_val": 24
+    },
+    {
+      "fold": 8,
+      "n_train": 192,
+      "n_test": 24,
+      "train_test_overlap_count": 18,
+      "test_fraction_leaked_into_train": 0.75,
+      "indices_216_to_239_absent_from_train_val": 24
+    },
+    {
+      "fold": 9,
+      "n_train": 192,
+      "n_test": 24,
+      "train_test_overlap_count": 21,
+      "test_fraction_leaked_into_train": 0.875,
+      "indices_216_to_239_absent_from_train_val": 24
+    }
+  ]
+}
