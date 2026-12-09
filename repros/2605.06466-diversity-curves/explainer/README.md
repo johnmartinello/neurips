@@ -18,6 +18,7 @@ tags:
 
 A single-screen interactive explainer for **[Diversity Curves for Graph Representation Learning](https://arxiv.org/abs/2605.06466v2)** (NeurIPS 2026, Katharina Limbeck, Nadja Häusermann, Martin Carrasco, Guy Wolf, and Bastian Rieck), created for the [NeurIPS 2026 ML Intern Reproductions](https://huggingface.co/Neurips-2026-MLIntern-Repro) hackathon's *Best Explainer* category.
 
+- **Live Interactive Explainer Space:** [johnlmao/neurips26-explainer-2605-06466](https://huggingface.co/spaces/johnlmao/neurips26-explainer-2605-06466)
 - **Full Reproduction Space (`verified`):** [johnlmao/neurips26-repro-2605-06466](https://huggingface.co/spaces/johnlmao/neurips26-repro-2605-06466)
 - **Agent Trace Dataset:** [johnlmao/neurips26-trace-2605-06466](https://huggingface.co/datasets/johnlmao/neurips26-trace-2605-06466)
 

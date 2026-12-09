@@ -61,6 +61,8 @@ See [PROTOCOL.md](./PROTOCOL.md) and [results/summary_report.md](./results/summa
 
 ## Interactive Explainer (`explainer/` — Best Explainer Entry)
 
+**Live Space:** [https://huggingface.co/spaces/johnlmao/neurips26-explainer-2605-06466](https://huggingface.co/spaces/johnlmao/neurips26-explainer-2605-06466)
+
 A zero-dependency, single-screen static web explainer (`sdk: static`) accompanies this reproduction under [`explainer/`](./explainer/README.md). All graph generation, shortest-path spread (Eq. 1), non-adjacent edge contraction, balanced node upsampling, $R = 3$ diversity curves, and Appendix C.5 expressivity counterexamples run live in the browser (`explainer/math.js`), cross-checked to `< 1e-12` against NumPy/NetworkX.
 
 ### Previews
@@ -95,7 +97,7 @@ Run the automated JS math verification tests (requires Node.js 18+):
 node explainer\test_math.mjs
 ```
 
-To deploy as a public Hugging Face Static Space, upload the contents of `explainer/` directly (its [`README.md`](./explainer/README.md) already carries `sdk: static` YAML frontmatter; fill in the human-authored `Why I chose this concept` section before publishing).
+Live on Hugging Face Static Spaces at [johnlmao/neurips26-explainer-2605-06466](https://huggingface.co/spaces/johnlmao/neurips26-explainer-2605-06466) (alongside the full reproduction Space [johnlmao/neurips26-repro-2605-06466](https://huggingface.co/spaces/johnlmao/neurips26-repro-2605-06466)).
 
 ## Quickstart (Docker)
 
