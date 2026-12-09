@@ -2,21 +2,20 @@
 
 Candidate and selected papers found through the official NeurIPS 2026 ML Intern Reproductions site. Verify the latest claim card and paper details against the live official list before starting experiments.
 
-## Reproduced papers (1/5 — no existing selected slots swapped yet)
+## Reproduced papers (1/5)
 
 1. **`2605.06466`** — *Diversity Curves for Graph Representation Learning* — **Verdict: `verified`** ([`repros/2605.06466-diversity-curves/`](./repros/2605.06466-diversity-curves/README.md); local Docker Linux Python 3.10.22; exact 3-decimal match on all 8 Table 1 rows + 10/10 regenerated-dataset seeds passing official falsification criteria).
 
-## Selected papers (5/5 — all slots filled; not yet swapped)
+## Selected papers (4/5 — 1 slot open)
 
-1. **`2611.10858`** — *Beyond Bit Matching: Orthogonal Watermarks for Collusion-Resistant Image Fingerprinting* (VectorMark)
+1. **`2605.06466`** — *Diversity Curves for Graph Representation Learning* (**Verdict: `verified`**)
 2. **`2603.05228`** — *The Geometric Inductive Bias of Grokking: Bypassing Phase Transitions via Architectural Topology*
-3. **`2609.17376`** — *Large Language Models Develop Belief State Geometry In-Context*
-4. **`2602.08616`** — *Breaking the Grid: Distance-Guided Reinforcement Learning in Large Discrete Action Spaces*
-5. **`2602.13483`** — *Finding Interpretable Prompt-Specific Circuits in Language Models* (ACC++)
+3. **`2602.08616`** — *Breaking the Grid: Distance-Guided Reinforcement Learning in Large Discrete Action Spaces*
+4. **`2602.13483`** — *Finding Interpretable Prompt-Specific Circuits in Language Models* (ACC++)
 
 ## Finding Interpretable Prompt-Specific Circuits in Language Models (ACC++)
 
-- **Status:** Selected (5/5).
+- **Status:** Selected (4/5).
 - **Paper:** Version 3 (camera-ready NeurIPS 2026; claim card references v2 — Table 1 and core algorithm verified identical between v2 and v3), arXiv:2602.13483.
 - **Authors:** Gabriel Franco, Lucas M. Tassis, Azalea Rohr, Mark Crovella.
 - **Paper:** https://arxiv.org/abs/2602.13483v3 (claim card link: https://arxiv.org/abs/2602.13483v2)
@@ -28,7 +27,7 @@ Candidate and selected papers found through the official NeurIPS 2026 ML Intern 
 
 ## The Geometric Inductive Bias of Grokking: Bypassing Phase Transitions via Architectural Topology
 
-- **Status:** Selected (5/5).
+- **Status:** Selected (4/5).
 - **Paper:** Version 3, arXiv:2603.05228.
 - **Author:** Alper YILDIRIM.
 - **Paper:** https://arxiv.org/abs/2603.05228v3
@@ -63,7 +62,7 @@ Candidate and selected papers found through the official NeurIPS 2026 ML Intern 
 
 ## Breaking the Grid: Distance-Guided Reinforcement Learning in Large Discrete Action Spaces
 
-- **Status:** Selected (5/5).
+- **Status:** Selected (4/5).
 - **Paper:** Version 3, arXiv:2602.08616.
 - **Authors:** Heiko Hoppe, Fabian Akkerman, Wouter van Heeswijk, Maximilian Schiffer.
 - **Paper:** https://arxiv.org/abs/2602.08616v3
@@ -97,7 +96,7 @@ Candidate and selected papers found through the official NeurIPS 2026 ML Intern 
 
 ## Large Language Models Develop Belief State Geometry In-Context
 
-- **Status:** Selected (5/5).
+- **Status:** Option to consider; removed from selected slots.
 - **Paper:** Version 2, arXiv:2609.17376.
 - **Authors:** Daniel Balcells, Andrew Jun Lee, Chirag Rastogi, Paul Riechers, Adam Shai, Xavier Poncini.
 - **Paper:** https://arxiv.org/abs/2609.17376v2
@@ -132,7 +131,7 @@ Candidate and selected papers found through the official NeurIPS 2026 ML Intern 
 
 ## Beyond Bit Matching: Orthogonal Watermarks for Collusion-Resistant Image Fingerprinting
 
-- **Status:** Selected (5/5).
+- **Status:** Option to consider; removed from selected slots (blocked on unreleased author code/weights).
 - **Paper:** Version 1, arXiv:2611.10858.
 - **Authors:** Zhakshylyk Nurlanov, Tobias Weißberg, Florian Bernard.
 - **Paper:** https://arxiv.org/abs/2611.10858v1
@@ -231,7 +230,7 @@ Candidate and selected papers found through the official NeurIPS 2026 ML Intern 
 
 ## Diversity Curves for Graph Representation Learning
 
-- **Status:** **Reproduced (1/5) — Verdict: `verified`** (no existing selected slot swapped yet).
+- **Status:** **Selected (4/5) — Reproduced, Verdict: `verified`**.
 - **Paper:** Version 2 (camera-ready NeurIPS 2026, OpenReview `CrzgnsQq7F`), arXiv:2605.06466.
 - **Authors:** Katharina Limbeck, Nadja Häusermann, Martin Carrasco, Guy Wolf, Bastian Rieck.
 - **Paper:** https://arxiv.org/abs/2605.06466v2 · [Event claim, index position 335](https://huggingface.co/datasets/Neurips-2026-MLIntern-Repro/papers/blob/main/site/p/2605.06466.json) · [Live Spaces claim card](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/resolve/main/data/p/2605.06466.json)

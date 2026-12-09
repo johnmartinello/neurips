@@ -1,8 +1,29 @@
+---
+title: Diversity Curves (2605.06466) Reproduction
+emoji: 📊
+colorFrom: gray
+colorTo: green
+sdk: static
+pinned: false
+license: mit
+short_description: Verified Diversity Curves Table 1 repro (arXiv:2605.06466)
+tags:
+  - neurips-2026
+  - reproducibility
+  - graph-ml
+  - arxiv:2605.06466
+---
+
 # Reproduction: *Diversity Curves for Graph Representation Learning* (`arXiv:2605.06466`)
 
 **Event:** [NeurIPS 2026 ML Intern Reproductions](https://huggingface.co/Neurips-2026-MLIntern-Repro)  
 **Verdict:** `verified` (primary unmodified Table 1/S.1 matches all 8 Table 1 rows to 3 decimal places; 10/10 independently regenerated 240-graph datasets pass the official falsification criterion)  
 **Execution Platform:** Local Docker (`python:3.10-slim` / Python 3.10.22, Linux x86_64, CPU-only)
+
+### Published Hugging Face Artifacts
+- **Reproduction Space:** [johnlmao/neurips26-repro-2605-06466](https://huggingface.co/spaces/johnlmao/neurips26-repro-2605-06466)
+- **Interactive Explainer Space (Best Explainer entry):** [johnlmao/neurips26-explainer-2605-06466](https://huggingface.co/spaces/johnlmao/neurips26-explainer-2605-06466)
+- **Agent Trace Dataset (`format:agent-traces`):** [johnlmao/neurips26-trace-2605-06466](https://huggingface.co/datasets/johnlmao/neurips26-trace-2605-06466)
 
 ## Official Claim & Verdict Summary
 - **Claim Card:** [`2605.06466.json`](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/resolve/main/data/p/2605.06466.json)
@@ -93,7 +114,9 @@ python scripts\run_all.py --profile sensitivity
 python scripts\run_all.py --profile summarize
 ```
 
-## Directory Layout (Provisional)
+## Directory Layout
+- `index.html` — Static Space landing page summarizing Table 1 results, figures, and quickstart links
+- `results.json` — Machine-readable summary of paper vs. observed Table 1 and 10-seed results
 - `PROTOCOL.md` — Pre-registered claim, paper targets, pinned SHAs, deviations, and comparison criteria
 - `configs/experiments.json` — Structured Table 1 / Table S.1 targets and run profiles
 - `env/` — Pinned `Dockerfile`, `requirements-table1.txt`, and captured container `hardware_manifest.json`
@@ -102,5 +125,5 @@ python scripts\run_all.py --profile summarize
 - `logs/` — Complete immutable stdout/stderr logs (including any failed runs) and `runs_manifest.jsonl`
 - `results/` — Paper-vs-observed CSV/Markdown tables, figures, and `verdict_summary.json`
 - `artifacts/` — Raw upstream outputs (`res_df.csv`, `n_nodes.csv`, PCA plots) and dataset fingerprint
-- `traces/` — Separate folder for PII-scrubbed agent trace export
-- `explainer/` — Self-contained static HTML/SVG/JS **Best Explainer** Space (`sdk: static`); see [explainer/README.md](./explainer/README.md)
+- `traces/` — Agent trace documentation and link to public Hub trace dataset (`johnlmao/neurips26-trace-2605-06466`)
+- `explainer/` — Self-contained static HTML/SVG/JS **Best Explainer** Space (`sdk: static`); live at [johnlmao/neurips26-explainer-2605-06466](https://huggingface.co/spaces/johnlmao/neurips26-explainer-2605-06466) and documented in [explainer/README.md](./explainer/README.md)

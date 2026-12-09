@@ -1,0 +1,59 @@
+{
+  "claim_id": "2605.06466/table-1",
+  "arxiv_id": "2605.06466",
+  "paper_version": "v2",
+  "paper_title": "Diversity Curves for Graph Representation Learning",
+  "verdict": "verified",
+  "metric": "Silhouette Score (100 random 50% resamples over 240 synthetic graphs, n in 10..29, 4 families)",
+  "reported": 0.423,
+  "reported_std": 0.034,
+  "reported_table1_rounded": 0.42,
+  "reported_table1_std_rounded": 0.03,
+  "measured": 0.423251,
+  "measured_std": 0.034222,
+  "tolerance": 0.034,
+  "best_baseline_name": "Kernel Shortest Path",
+  "best_baseline_reported": 0.284,
+  "best_baseline_reported_std": 0.044,
+  "best_baseline_measured": 0.284192,
+  "best_baseline_measured_std": 0.043685,
+  "margin_measured": 0.139058,
+  "multiseed_regenerated": {
+    "n_seeds": 10,
+    "n_pass_falsification_criterion": 10,
+    "measured_mean": 0.462026,
+    "measured_std": 0.018684,
+    "measured_min": 0.436468,
+    "measured_max": 0.491901,
+    "best_baseline_measured_mean": 0.307656,
+    "margin_min": 0.128736,
+    "margin_max": 0.164944
+  },
+  "table1_methods": [
+    {"method": "Diversity Curves (ours)", "paper_silh": 0.423, "paper_silh_std": 0.034, "measured_silh": 0.423, "measured_silh_std": 0.034, "paper_acc": 0.904, "measured_acc": 0.904},
+    {"method": "Kernel Shortest Path", "paper_silh": 0.284, "paper_silh_std": 0.044, "measured_silh": 0.284, "measured_silh_std": 0.044, "paper_acc": 0.771, "measured_acc": 0.771},
+    {"method": "FEATHER", "paper_silh": 0.108, "paper_silh_std": 0.023, "measured_silh": 0.108, "measured_silh_std": 0.023, "paper_acc": 0.750, "measured_acc": 0.750},
+    {"method": "NetLSD", "paper_silh": 0.055, "paper_silh_std": 0.038, "measured_silh": 0.055, "measured_silh_std": 0.038, "paper_acc": 0.900, "measured_acc": 0.900},
+    {"method": "SpectralZoo", "paper_silh": 0.050, "paper_silh_std": 0.031, "measured_silh": 0.050, "measured_silh_std": 0.031, "paper_acc": 0.721, "measured_acc": 0.721},
+    {"method": "Kernel WL Opt. Assig.", "paper_silh": 0.019, "paper_silh_std": 0.004, "measured_silh": 0.019, "measured_silh_std": 0.004, "paper_acc": 0.900, "measured_acc": 0.900},
+    {"method": "PH Vietoris-Rips", "paper_silh": -0.010, "paper_silh_std": 0.031, "measured_silh": -0.010, "measured_silh_std": 0.031, "paper_acc": 0.783, "measured_acc": 0.783},
+    {"method": "TopER (TopER All)", "paper_silh": -0.055, "paper_silh_std": 0.020, "measured_silh": -0.055, "measured_silh_std": 0.020, "paper_acc": 0.700, "measured_acc": 0.700}
+  ],
+  "entrypoint": "python scripts/run_all.py --profile full",
+  "primary_entrypoint": "python scripts/run_all.py --profile primary",
+  "docker_image": "diversity-curves-repro:2605.06466",
+  "dockerfile": "env/Dockerfile",
+  "hardware": "CPU-only Docker (python:3.10-slim, Linux x86_64, Intel Core i7-13850HX, 16 GB RAM)",
+  "runtime_min": 3.6,
+  "full_suite_runtime_min": 32.5,
+  "upstream_code": {
+    "diversity_curves": "https://github.com/aidos-lab/diversity_curves@636b834ac5a70b923472600153cb5d863e83c512",
+    "magnipy": "https://github.com/aidos-lab/magnipy@006af508f706a1bb1fdbb74c67ce691ea0772f03",
+    "third_party_patch": "patches/toper-1.0.3-threshold-reduction.patch"
+  },
+  "links": {
+    "reproduction_space": "https://huggingface.co/spaces/johnlmao/neurips26-repro-2605-06466",
+    "explainer_space": "https://huggingface.co/spaces/johnlmao/neurips26-explainer-2605-06466",
+    "agent_trace_dataset": "https://huggingface.co/datasets/johnlmao/neurips26-trace-2605-06466"
+  }
+}

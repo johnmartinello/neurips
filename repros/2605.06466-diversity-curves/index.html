@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reproduction: Diversity Curves for Graph Representation Learning (arXiv:2605.06466)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0d0e10;
+      --surface: #141518;
+      --surface-2: #191b1f;
+      --border: #25272d;
+      --border-hi: #343741;
+      --text: #e6e7ea;
+      --muted: #989ca6;
+      --faint: #6c707a;
+      --sage: #6ea8a1;
+      --sage-bg: rgba(110, 168, 161, 0.12);
+      --sage-bd: rgba(110, 168, 161, 0.35);
+      --ochre: #c9a66b;
+      --terra: #c78374;
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 14px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--sage); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 28px 22px 56px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .kicker {
+      font-family: var(--mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 12px;
+      border-radius: 4px;
+      background: var(--sage-bg);
+      border: 1px solid var(--sage-bd);
+      color: var(--sage);
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--sage);
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 18px 0 24px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 14px;
+      border-radius: 4px;
+      font-size: 13px;
+      font-weight: 500;
+      border: 1px solid var(--border-hi);
+      background: var(--surface);
+      color: var(--text);
+      transition: border-color 120ms ease, background 120ms ease;
+    }
+    .btn:hover {
+      border-color: var(--sage);
+      background: var(--surface-2);
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: #e6e7ea;
+      color: #0d0e10;
+      border-color: #e6e7ea;
+      font-weight: 600;
+    }
+    .btn-primary:hover {
+      background: #ffffff;
+      border-color: #ffffff;
+      color: #0d0e10;
+    }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 13px 14px;
+    }
+    .kpi-label {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .kpi-val {
+      margin-top: 4px;
+      font-family: var(--mono);
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .kpi-val.accent { color: var(--sage); }
+    .kpi-sub {
+      margin-top: 3px;
+      font-size: 12px;
+      color: var(--faint);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 16px 18px;
+      margin-bottom: 16px;
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    .card p { margin: 0 0 10px; color: var(--muted); }
+    .card p:last-child { margin-bottom: 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    th, td {
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+    th {
+      font-family: var(--mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    th:first-child, td:first-child { text-align: left; }
+    tr.highlight td {
+      background: var(--sage-bg);
+      color: var(--text);
+      font-weight: 600;
+    }
+    tr.highlight td:first-child { color: var(--sage); }
+    .fig-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    figure {
+      margin: 0;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 10px;
+    }
+    figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 2px;
+      background: #ffffff;
+    }
+    figcaption {
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    pre {
+      margin: 8px 0 0;
+      padding: 12px 14px;
+      background: #0a0b0d;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      overflow-x: auto;
+      font-family: var(--mono);
+      font-size: 12px;
+      color: #d4d7de;
+    }
+    code {
+      font-family: var(--mono);
+      font-size: 12px;
+      background: var(--surface-2);
+      padding: 1px 5px;
+      border-radius: 3px;
+    }
+    pre code { background: none; padding: 0; }
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .note-tag {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 11px;
+      padding: 2px 6px;
+      border-radius: 3px;
+      margin-bottom: 6px;
+      background: rgba(201, 166, 107, 0.14);
+      color: var(--ochre);
+      border: 1px solid rgba(201, 166, 107, 0.3);
+    }
+    @media (max-width: 820px) {
+      .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .fig-grid, .two-col { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="topbar">
+      <div>
+        <div class="kicker">NeurIPS 2026 ML Intern Reproductions · arXiv:2605.06466v2</div>
+        <h1>Diversity Curves for Graph Representation Learning</h1>
+        <p class="subtitle">Limbeck, Häusermann, Carrasco, Wolf &amp; Rieck (NeurIPS 2026) · Table 1 &amp; Table S.1 Docker Reproduction</p>
+      </div>
+      <div class="badge"><span class="dot"></span>Verdict: Verified</div>
+    </header>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://huggingface.co/spaces/johnlmao/neurips26-explainer-2605-06466" target="_blank" rel="noopener">
+        Open Interactive Explainer Space &rarr;
+      </a>
+      <a class="btn" href="https://huggingface.co/datasets/johnlmao/neurips26-trace-2605-06466" target="_blank" rel="noopener">
+        Agent Trace Dataset (format:agent-traces)
+      </a>
+      <a class="btn" href="./explainer/index.html">
+        Local Explainer Mirror
+      </a>
+      <a class="btn" href="https://arxiv.org/abs/2605.06466v2" target="_blank" rel="noopener">
+        Paper (arXiv:2605.06466v2)
+      </a>
+      <a class="btn" href="./results.json">
+        results.json
+      </a>
+    </div>
+
+    <section class="kpis" aria-label="Headline metrics">
+      <div class="kpi">
+        <div class="kpi-label">Diversity Curves Silh.</div>
+        <div class="kpi-val accent">0.423 &plusmn; 0.034</div>
+        <div class="kpi-sub">Paper: 0.42 &plusmn; 0.03 (S.1: 0.423)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Best Baseline (SP Kernel)</div>
+        <div class="kpi-val">0.284 &plusmn; 0.044</div>
+        <div class="kpi-sub">Margin: +0.139 (&gt; resample std)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">10-Seed Regenerated</div>
+        <div class="kpi-val accent">10 / 10 pass</div>
+        <div class="kpi-sub">Mean 0.462 &plusmn; 0.019 (min 0.436)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Primary Runtime</div>
+        <div class="kpi-val">3.6 min</div>
+        <div class="kpi-sub">CPU-only Docker (Python 3.10.22)</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Table 1: Paper vs. Observed (Primary Unmodified Upstream Run, 240 Graphs)</h2>
+      <p>
+        Unmodified <code>aidos-lab/diversity_curves@636b834</code> + <code>aidos-lab/magnipy@006af508</code> across 240 synthetic graphs
+        (<em>n</em> &isin; {10, &hellip;, 29}, 4 families: ER, RP, SBM, RG; 100 random 50% resamples). All 8 Table 1 methods match Table S.1 to 3 decimal places.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Method</th>
+            <th>Paper Table 1 Silh.</th>
+            <th>Paper Table S.1 Silh.</th>
+            <th>Observed Silh.</th>
+            <th>Paper S.1 Acc.</th>
+            <th>Observed Acc.</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="highlight">
+            <td>Diversity Curves (ours)</td>
+            <td>0.42 &plusmn; 0.03</td>
+            <td>0.423 &plusmn; 0.034</td>
+            <td>0.423 &plusmn; 0.034</td>
+            <td>0.904 &plusmn; 0.059</td>
+            <td>0.904 &plusmn; 0.059</td>
+          </tr>
+          <tr>
+            <td>Kernel Shortest Path</td>
+            <td>0.28 &plusmn; 0.04</td>
+            <td>0.284 &plusmn; 0.044</td>
+            <td>0.284 &plusmn; 0.044</td>
+            <td>0.771 &plusmn; 0.073</td>
+            <td>0.771 &plusmn; 0.073</td>
+          </tr>
+          <tr>
+            <td>FEATHER</td>
+            <td>0.11 &plusmn; 0.02</td>
+            <td>0.108 &plusmn; 0.023</td>
+            <td>0.108 &plusmn; 0.023</td>
+            <td>0.750 &plusmn; 0.091</td>
+            <td>0.750 &plusmn; 0.091</td>
+          </tr>
+          <tr>
+            <td>NetLSD</td>
+            <td>0.06 &plusmn; 0.04</td>
+            <td>0.055 &plusmn; 0.038</td>
+            <td>0.055 &plusmn; 0.038</td>
+            <td>0.900 &plusmn; 0.033</td>
+            <td>0.900 &plusmn; 0.033</td>
+          </tr>
+          <tr>
+            <td>SpectralZoo</td>
+            <td>0.05 &plusmn; 0.03</td>
+            <td>0.050 &plusmn; 0.031</td>
+            <td>0.050 &plusmn; 0.031</td>
+            <td>0.721 &plusmn; 0.088</td>
+            <td>0.721 &plusmn; 0.087</td>
+          </tr>
+          <tr>
+            <td>Kernel WL Opt. Assig.</td>
+            <td>0.02 &plusmn; 0.00</td>
+            <td>0.019 &plusmn; 0.004</td>
+            <td>0.019 &plusmn; 0.004</td>
+            <td>0.900 &plusmn; 0.046</td>
+            <td>0.900 &plusmn; 0.046</td>
+          </tr>
+          <tr>
+            <td>PH Vietoris&ndash;Rips</td>
+            <td>-0.01 &plusmn; 0.03</td>
+            <td>-0.010 &plusmn; 0.031</td>
+            <td>-0.010 &plusmn; 0.031</td>
+            <td>0.783 &plusmn; 0.067</td>
+            <td>0.783 &plusmn; 0.067</td>
+          </tr>
+          <tr>
+            <td>TopER (TopER All)</td>
+            <td>-0.06 &plusmn; 0.02</td>
+            <td>-0.055 &plusmn; 0.020</td>
+            <td>-0.055 &plusmn; 0.020</td>
+            <td>0.700 &plusmn; 0.096</td>
+            <td>0.700 &plusmn; 0.096</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Reproduced Figures</h2>
+      <div class="fig-grid">
+        <figure>
+          <img src="./results/figures/table1_silhouette_comparison.png" alt="Table 1 Silhouette Score comparison: paper vs observed" />
+          <figcaption>Table 1 Silhouette Score: paper vs. primary unmodified reproduction across all 8 methods.</figcaption>
+        </figure>
+        <figure>
+          <img src="./results/figures/multiseed_robustness.png" alt="10-seed regenerated dataset robustness check" />
+          <figcaption>Official falsification test: 10/10 independently regenerated 240-graph datasets pass (&ge; 0.35 and margin &gt; resample std).</figcaption>
+        </figure>
+        <figure>
+          <img src="./results/figures/pca_diversity_curves.png" alt="PCA projection of Diversity Curves" />
+          <figcaption>PCA embedding of shortest-path Diversity Curves separating the 4 size-varying graph families.</figcaption>
+        </figure>
+        <figure>
+          <img src="./results/figures/make_splits_leakage_diagnostic.png" alt="Upstream make_splits CV leakage diagnostic" />
+          <figcaption>Secondary audit: upstream <code>make_splits</code> CV index leakage affects kNN Accuracy only (zero effect on Silhouette Score).</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="two-col">
+      <div class="card">
+        <span class="note-tag">Third-party patch (toper==1.0.3)</span>
+        <h2>Preserved Failure &amp; 1-Line Fix</h2>
+        <p>
+          The first 240-graph run crashed inside third-party <code>toper==1.0.3</code>
+          (<code>toper/threshold_reduction.py:20</code> missing <code>max_len</code> when thresholds &gt; 501; failed run preserved in
+          <code>logs/20261208T173700Z_primary.log</code>). Applying <code>patches/toper-1.0.3-threshold-reduction.patch</code> fixed
+          the crash while leaving <code>aidos-lab/diversity_curves</code> 100% unmodified.
+        </p>
+      </div>
+      <div class="card">
+        <span class="note-tag">Upstream code audit (Accuracy only)</span>
+        <h2>CV Index Leakage Diagnostic</h2>
+        <p>
+          Unmodified <code>diversity_curves/utils.py</code> (<code>make_splits</code>) passes raw <code>GroupShuffleSplit</code> indices
+          without remapping through <code>train_ok_split</code>, leaking 189/240 test evaluations in kNN Accuracy.
+          <strong>Silhouette Score is completely unaffected.</strong> Under clean 10-fold CV, Diversity Curves still leads at
+          <strong>0.896 &plusmn; 0.043</strong>.
+        </p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Re-run Locally in Docker</h2>
+      <p>Everything is pinned in <code>env/Dockerfile</code> and orchestrated by a single entry point (<code>scripts/run_all.py</code>):</p>
+      <pre><code>docker build -f env/Dockerfile -t diversity-curves-repro:2605.06466 .
+python scripts/run_all.py --profile full</code></pre>
+    </section>
+  </main>
+</body>
+</html>
