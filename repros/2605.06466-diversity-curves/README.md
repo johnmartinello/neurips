@@ -38,6 +38,44 @@
 
 See [PROTOCOL.md](./PROTOCOL.md) and [results/summary_report.md](./results/summary_report.md) for complete protocol details, all 31 Table S.1 rows, and generated figures.
 
+## Interactive Explainer (`explainer/` — Best Explainer Entry)
+
+A zero-dependency, single-screen static web explainer (`sdk: static`) accompanies this reproduction under [`explainer/`](./explainer/README.md). All graph generation, shortest-path spread (Eq. 1), non-adjacent edge contraction, balanced node upsampling, $R = 3$ diversity curves, and Appendix C.5 expressivity counterexamples run live in the browser (`explainer/math.js`), cross-checked to `< 1e-12` against NumPy/NetworkX.
+
+### Previews
+
+| Overview — Premise, Table 1 Results & Verdict | 1 · Size Trap — Uncoarsened Spread Function Drift |
+|---|---|
+| ![Overview](./explainer/screenshots/overview.png) | ![Size Trap](./explainer/screenshots/size-trap.png) |
+
+| 2 · Spread — Editable Graph & Effective Node Weights | 3 · Diversity Curve — Live Coarsening / Upsampling |
+|---|---|
+| ![Spread](./explainer/screenshots/spread.png) | ![Diversity Curve](./explainer/screenshots/diversity-curve.png) |
+
+| 4 · Expressivity — Theorem 3 & Proposition 3 Decks | Glossary — Searchable Terms, Acronyms & Baselines |
+|---|---|
+| ![Expressivity](./explainer/screenshots/expressivity.png) | ![Glossary](./explainer/screenshots/glossary.png) |
+
+### Running the Explainer Locally
+
+No build step or backend server is required—serve `explainer/` over any static HTTP server (needed so ES modules load cleanly):
+
+```powershell
+# Start a local static server from inside the explainer directory
+cd explainer
+python -m http.server 8765 --bind 127.0.0.1
+# Open http://127.0.0.1:8765/ in your browser
+# Use keyboard shortcuts 0–5 or Left/Right arrows to switch tabs
+```
+
+Run the automated JS math verification tests (requires Node.js 18+):
+
+```powershell
+node explainer\test_math.mjs
+```
+
+To deploy as a public Hugging Face Static Space, upload the contents of `explainer/` directly (its [`README.md`](./explainer/README.md) already carries `sdk: static` YAML frontmatter; fill in the human-authored `Why I chose this concept` section before publishing).
+
 ## Quickstart (Docker)
 
 ```powershell
@@ -65,3 +103,4 @@ python scripts\run_all.py --profile summarize
 - `results/` — Paper-vs-observed CSV/Markdown tables, figures, and `verdict_summary.json`
 - `artifacts/` — Raw upstream outputs (`res_df.csv`, `n_nodes.csv`, PCA plots) and dataset fingerprint
 - `traces/` — Separate folder for PII-scrubbed agent trace export
+- `explainer/` — Self-contained static HTML/SVG/JS **Best Explainer** Space (`sdk: static`); see [explainer/README.md](./explainer/README.md)
