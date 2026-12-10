@@ -1,0 +1,21 @@
+# step: test
+# started_utc: 2026-12-09T19:43:57+00:00
+# command: docker run --rm --init --name gg-test-20261209t194357z -e GG_IMAGE=grokking-repro:2603.05228 -e GG_IMAGE_ID=sha256:c5cc743be4fb862176f2a73e2b46e171384e33942d11d2ed1c15b3cb94017363 -v <REPRO_DIR>:/workspace -w /workspace grokking-repro:2603.05228 python -u scripts/run_profile.py --profile test
+# image: grokking-repro:2603.05228 sha256:c5cc743be4fb862176f2a73e2b46e171384e33942d11d2ed1c15b3cb94017363
+
+[2026-12-09T19:43:58+00:00] $ /usr/local/bin/python -m pytest -q -p no:cacheprovider tests
+......................................................                   [100%]
+54 passed in 17.34s
+[2026-12-09T19:44:17+00:00] exit 0: /usr/local/bin/python -m pytest -q
+[2026-12-09T19:44:17+00:00] $ /usr/local/bin/python /workspace/scripts/check_equivalence.py --steps 200 --seed 1 --out results/equivalence_report.json
+[2026-12-09T19:44:43+00:00] equivalence ln_wd1: passed=True init_identical=True max_rel_loss_diff=0 final_weights_bitwise=True
+[2026-12-09T19:45:08+00:00] equivalence sphere_rawhead_wd1: passed=True init_identical=True max_rel_loss_diff=0 final_weights_bitwise=True
+[2026-12-09T19:45:33+00:00] equivalence sphere_bounded_wd0: passed=True init_identical=True max_rel_loss_diff=0 final_weights_bitwise=True
+[2026-12-09T19:45:58+00:00] equivalence sphere_bounded_wd1: passed=True init_identical=True max_rel_loss_diff=0 final_weights_bitwise=True
+[2026-12-09T19:46:24+00:00] equivalence sphere_rawhead_wd0: passed=True init_identical=True max_rel_loss_diff=0 final_weights_bitwise=True
+[2026-12-09T19:46:48+00:00] equivalence nonorm_wd1: passed=True init_identical=True max_rel_loss_diff=0 final_weights_bitwise=True
+[2026-12-09T19:46:48+00:00] equivalence all_passed=True -> results/equivalence_report.json
+[2026-12-09T19:46:48+00:00] exit 0: /usr/local/bin/python /workspace/scripts/check_equivalence.py --steps 200
+
+# exit_code: 0
+# elapsed_seconds: 171.4

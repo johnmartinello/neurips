@@ -1,0 +1,17 @@
+condition,feature,paper_visual_read,ours_p2_seed2
+ln_wd1,train_ge_0.99_epoch,2000,3000
+ln_wd1,test_at_1000,0.06,0.056
+ln_wd1,test_at_2000,0.31,0.295
+ln_wd1,test_at_5000,0.82,0.9406
+ln_wd1,test_ge_0.99_epoch,8000,6000
+ln_wd1,test_1.0_epoch,9000,9000
+sphere_rawhead_wd1,train_at_5000,0.83,0.7687
+sphere_rawhead_wd1,test_at_5000,0.44,0.3485
+sphere_rawhead_wd1,test_at_10000,0.925,0.7056
+sphere_rawhead_wd1,test_first_ge_0.99_epoch,13000,14000
+sphere_rawhead_wd1,test_1.0_epochs,"[17000, 19000]","[19000, 19999]"
+sphere_rawhead_wd1,test_final,0.955,1.0
+sphere_rawhead_wd1,oscillates_after_15000,true,false
+sphere_bounded_wd0,train_at_2000,0.99,0.9945
+sphere_bounded_wd0,test_at_2000,0.73,0.7287
+sphere_bounded_wd0,test_1.0_epoch,3000,5000

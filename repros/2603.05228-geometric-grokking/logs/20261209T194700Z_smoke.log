@@ -1,0 +1,163 @@
+# step: smoke
+# started_utc: 2026-12-09T19:47:00+00:00
+# command: docker run --rm --init --name gg-smoke-20261209t194700z -e GG_IMAGE=grokking-repro:2603.05228 -e GG_IMAGE_ID=sha256:c5cc743be4fb862176f2a73e2b46e171384e33942d11d2ed1c15b3cb94017363 -v <REPRO_DIR>:/workspace -w /workspace grokking-repro:2603.05228 python -u scripts/run_profile.py --profile smoke
+# image: grokking-repro:2603.05228 sha256:c5cc743be4fb862176f2a73e2b46e171384e33942d11d2ed1c15b3cb94017363
+
+[2026-12-09T19:47:01+00:00] $ /usr/local/bin/python /workspace/scripts/capture_env.py
+[2026-12-09T19:47:04+00:00] wrote env/hardware_manifest.json (gpu=None, torch=2.15.0+cu132, cuda=13.2)
+[2026-12-09T19:47:04+00:00] exit 0: /usr/local/bin/python /workspace/scripts/capture_env.py
+[2026-12-09T19:47:04+00:00] profile smoke: 12 runs planned, 0 already complete, 12 to run with 1 worker(s)
+[2026-12-09T19:47:08+00:00] failed: upstream__ln_wd1__uniform__s01__e2000 (n1) attempt 1 in 4 s
+[2026-12-09T19:47:12+00:00] failed: upstream__ln_wd1__uniform__s01__e2000 (n1) attempt 2 in 4 s
+[2026-12-09T19:47:12+00:00] progress smoke: 1/12 finished
+[2026-12-09T19:47:16+00:00] failed: upstream__ln_wd1__uniform__s02__e2000 (n1) attempt 1 in 4 s
+[2026-12-09T19:47:20+00:00] failed: upstream__ln_wd1__uniform__s02__e2000 (n1) attempt 2 in 4 s
+[2026-12-09T19:47:20+00:00] progress smoke: 2/12 finished
+[2026-12-09T19:47:24+00:00] failed: upstream__sphere_rawhead_wd1__uniform__s01__e2000 (n1) attempt 1 in 4 s
+[2026-12-09T19:47:28+00:00] failed: upstream__sphere_rawhead_wd1__uniform__s01__e2000 (n1) attempt 2 in 4 s
+[2026-12-09T19:47:28+00:00] progress smoke: 3/12 finished
+[2026-12-09T19:47:32+00:00] failed: upstream__sphere_rawhead_wd1__uniform__s02__e2000 (n1) attempt 1 in 4 s
+[2026-12-09T19:47:35+00:00] failed: upstream__sphere_rawhead_wd1__uniform__s02__e2000 (n1) attempt 2 in 4 s
+[2026-12-09T19:47:35+00:00] progress smoke: 4/12 finished
+[2026-12-09T19:47:39+00:00] failed: upstream__sphere_bounded_wd0__uniform__s01__e2000 (n1) attempt 1 in 4 s
+[2026-12-09T19:47:43+00:00] failed: upstream__sphere_bounded_wd0__uniform__s01__e2000 (n1) attempt 2 in 4 s
+[2026-12-09T19:47:43+00:00] progress smoke: 5/12 finished
+[2026-12-09T19:47:47+00:00] failed: upstream__sphere_bounded_wd0__uniform__s02__e2000 (n1) attempt 1 in 4 s
+[2026-12-09T19:47:51+00:00] failed: upstream__sphere_bounded_wd0__uniform__s02__e2000 (n1) attempt 2 in 4 s
+[2026-12-09T19:47:51+00:00] progress smoke: 6/12 finished
+[2026-12-09T19:47:55+00:00] failed: ours__ln_wd1__uniform__s01__e2000 (n1) attempt 1 in 4 s
+[2026-12-09T19:47:59+00:00] failed: ours__ln_wd1__uniform__s01__e2000 (n1) attempt 2 in 4 s
+[2026-12-09T19:47:59+00:00] progress smoke: 7/12 finished
+[2026-12-09T19:48:02+00:00] failed: ours__ln_wd1__uniform__s02__e2000 (n1) attempt 1 in 4 s
+[2026-12-09T19:48:06+00:00] failed: ours__ln_wd1__uniform__s02__e2000 (n1) attempt 2 in 4 s
+[2026-12-09T19:48:06+00:00] progress smoke: 8/12 finished
+[2026-12-09T19:48:10+00:00] failed: ours__sphere_rawhead_wd1__uniform__s01__e2000 (n1) attempt 1 in 4 s
+[2026-12-09T19:48:14+00:00] failed: ours__sphere_rawhead_wd1__uniform__s01__e2000 (n1) attempt 2 in 4 s
+[2026-12-09T19:48:14+00:00] progress smoke: 9/12 finished
+[2026-12-09T19:48:18+00:00] failed: ours__sphere_rawhead_wd1__uniform__s02__e2000 (n1) attempt 1 in 4 s
+[2026-12-09T19:48:22+00:00] failed: ours__sphere_rawhead_wd1__uniform__s02__e2000 (n1) attempt 2 in 4 s
+[2026-12-09T19:48:22+00:00] progress smoke: 10/12 finished
+[2026-12-09T19:48:26+00:00] failed: ours__sphere_bounded_wd0__uniform__s01__e2000 (n1) attempt 1 in 4 s
+[2026-12-09T19:48:29+00:00] failed: ours__sphere_bounded_wd0__uniform__s01__e2000 (n1) attempt 2 in 4 s
+[2026-12-09T19:48:29+00:00] progress smoke: 11/12 finished
+[2026-12-09T19:48:34+00:00] failed: ours__sphere_bounded_wd0__uniform__s02__e2000 (n1) attempt 1 in 4 s
+[2026-12-09T19:48:38+00:00] failed: ours__sphere_bounded_wd0__uniform__s02__e2000 (n1) attempt 2 in 4 s
+[2026-12-09T19:48:38+00:00] progress smoke: 12/12 finished
+[2026-12-09T19:48:38+00:00] profile smoke: 12 runs planned, 0 already complete, 12 to run with 2 worker(s)
+[2026-12-09T19:48:41+00:00] failed: upstream__ln_wd1__uniform__s02__e2000 (n2) attempt 1 in 4 s
+[2026-12-09T19:48:41+00:00] failed: upstream__ln_wd1__uniform__s01__e2000 (n2) attempt 1 in 4 s
+[2026-12-09T19:48:46+00:00] failed: upstream__ln_wd1__uniform__s01__e2000 (n2) attempt 2 in 4 s
+[2026-12-09T19:48:46+00:00] progress smoke: 1/12 finished
+[2026-12-09T19:48:46+00:00] failed: upstream__ln_wd1__uniform__s02__e2000 (n2) attempt 2 in 4 s
+[2026-12-09T19:48:46+00:00] progress smoke: 2/12 finished
+[2026-12-09T19:48:50+00:00] failed: upstream__sphere_rawhead_wd1__uniform__s01__e2000 (n2) attempt 1 in 4 s
+[2026-12-09T19:48:50+00:00] failed: upstream__sphere_rawhead_wd1__uniform__s02__e2000 (n2) attempt 1 in 4 s
+[2026-12-09T19:48:54+00:00] failed: upstream__sphere_rawhead_wd1__uniform__s01__e2000 (n2) attempt 2 in 4 s
+[2026-12-09T19:48:54+00:00] progress smoke: 3/12 finished
+[2026-12-09T19:48:54+00:00] failed: upstream__sphere_rawhead_wd1__uniform__s02__e2000 (n2) attempt 2 in 4 s
+[2026-12-09T19:48:54+00:00] progress smoke: 4/12 finished
+[2026-12-09T19:48:58+00:00] failed: upstream__sphere_bounded_wd0__uniform__s01__e2000 (n2) attempt 1 in 4 s
+[2026-12-09T19:48:58+00:00] failed: upstream__sphere_bounded_wd0__uniform__s02__e2000 (n2) attempt 1 in 4 s
+[2026-12-09T19:49:03+00:00] failed: upstream__sphere_bounded_wd0__uniform__s01__e2000 (n2) attempt 2 in 4 s
+[2026-12-09T19:49:03+00:00] progress smoke: 5/12 finished
+[2026-12-09T19:49:03+00:00] failed: upstream__sphere_bounded_wd0__uniform__s02__e2000 (n2) attempt 2 in 4 s
+[2026-12-09T19:49:03+00:00] progress smoke: 6/12 finished
+[2026-12-09T19:49:07+00:00] failed: ours__ln_wd1__uniform__s02__e2000 (n2) attempt 1 in 4 s
+[2026-12-09T19:49:07+00:00] failed: ours__ln_wd1__uniform__s01__e2000 (n2) attempt 1 in 4 s
+[2026-12-09T19:49:11+00:00] failed: ours__ln_wd1__uniform__s01__e2000 (n2) attempt 2 in 4 s
+[2026-12-09T19:49:11+00:00] progress smoke: 7/12 finished
+[2026-12-09T19:49:11+00:00] failed: ours__ln_wd1__uniform__s02__e2000 (n2) attempt 2 in 4 s
+[2026-12-09T19:49:11+00:00] progress smoke: 8/12 finished
+[2026-12-09T19:49:15+00:00] failed: ours__sphere_rawhead_wd1__uniform__s01__e2000 (n2) attempt 1 in 4 s
+[2026-12-09T19:49:15+00:00] failed: ours__sphere_rawhead_wd1__uniform__s02__e2000 (n2) attempt 1 in 4 s
+[2026-12-09T19:49:19+00:00] failed: ours__sphere_rawhead_wd1__uniform__s01__e2000 (n2) attempt 2 in 4 s
+[2026-12-09T19:49:19+00:00] progress smoke: 9/12 finished
+[2026-12-09T19:49:19+00:00] failed: ours__sphere_rawhead_wd1__uniform__s02__e2000 (n2) attempt 2 in 4 s
+[2026-12-09T19:49:19+00:00] progress smoke: 10/12 finished
+[2026-12-09T19:49:23+00:00] failed: ours__sphere_bounded_wd0__uniform__s02__e2000 (n2) attempt 1 in 4 s
+[2026-12-09T19:49:23+00:00] failed: ours__sphere_bounded_wd0__uniform__s01__e2000 (n2) attempt 1 in 4 s
+[2026-12-09T19:49:27+00:00] failed: ours__sphere_bounded_wd0__uniform__s02__e2000 (n2) attempt 2 in 4 s
+[2026-12-09T19:49:27+00:00] progress smoke: 11/12 finished
+[2026-12-09T19:49:27+00:00] failed: ours__sphere_bounded_wd0__uniform__s01__e2000 (n2) attempt 2 in 4 s
+[2026-12-09T19:49:27+00:00] progress smoke: 12/12 finished
+[2026-12-09T19:49:27+00:00] profile smoke: 12 runs planned, 0 already complete, 12 to run with 3 worker(s)
+[2026-12-09T19:49:31+00:00] failed: upstream__ln_wd1__uniform__s01__e2000 (n3) attempt 1 in 4 s
+[2026-12-09T19:49:31+00:00] failed: upstream__sphere_rawhead_wd1__uniform__s01__e2000 (n3) attempt 1 in 4 s
+[2026-12-09T19:49:31+00:00] failed: upstream__ln_wd1__uniform__s02__e2000 (n3) attempt 1 in 4 s
+[2026-12-09T19:49:36+00:00] failed: upstream__ln_wd1__uniform__s01__e2000 (n3) attempt 2 in 4 s
+[2026-12-09T19:49:36+00:00] progress smoke: 1/12 finished
+[2026-12-09T19:49:36+00:00] failed: upstream__sphere_rawhead_wd1__uniform__s01__e2000 (n3) attempt 2 in 4 s
+[2026-12-09T19:49:36+00:00] progress smoke: 2/12 finished
+[2026-12-09T19:49:36+00:00] failed: upstream__ln_wd1__uniform__s02__e2000 (n3) attempt 2 in 5 s
+[2026-12-09T19:49:36+00:00] progress smoke: 3/12 finished
+[2026-12-09T19:49:40+00:00] failed: upstream__sphere_rawhead_wd1__uniform__s02__e2000 (n3) attempt 1 in 5 s
+[2026-12-09T19:49:40+00:00] failed: upstream__sphere_bounded_wd0__uniform__s01__e2000 (n3) attempt 1 in 5 s
+[2026-12-09T19:49:40+00:00] failed: upstream__sphere_bounded_wd0__uniform__s02__e2000 (n3) attempt 1 in 5 s
+[2026-12-09T19:49:45+00:00] failed: upstream__sphere_rawhead_wd1__uniform__s02__e2000 (n3) attempt 2 in 5 s
+[2026-12-09T19:49:45+00:00] progress smoke: 4/12 finished
+[2026-12-09T19:49:45+00:00] failed: upstream__sphere_bounded_wd0__uniform__s01__e2000 (n3) attempt 2 in 5 s
+[2026-12-09T19:49:45+00:00] progress smoke: 5/12 finished
+[2026-12-09T19:49:45+00:00] failed: upstream__sphere_bounded_wd0__uniform__s02__e2000 (n3) attempt 2 in 5 s
+[2026-12-09T19:49:45+00:00] progress smoke: 6/12 finished
+[2026-12-09T19:49:49+00:00] failed: ours__ln_wd1__uniform__s02__e2000 (n3) attempt 1 in 4 s
+[2026-12-09T19:49:49+00:00] failed: ours__ln_wd1__uniform__s01__e2000 (n3) attempt 1 in 4 s
+[2026-12-09T19:49:50+00:00] failed: ours__sphere_rawhead_wd1__uniform__s01__e2000 (n3) attempt 1 in 4 s
+[2026-12-09T19:49:54+00:00] failed: ours__ln_wd1__uniform__s02__e2000 (n3) attempt 2 in 4 s
+[2026-12-09T19:49:54+00:00] progress smoke: 7/12 finished
+[2026-12-09T19:49:54+00:00] failed: ours__ln_wd1__uniform__s01__e2000 (n3) attempt 2 in 4 s
+[2026-12-09T19:49:54+00:00] progress smoke: 8/12 finished
+[2026-12-09T19:49:54+00:00] failed: ours__sphere_rawhead_wd1__uniform__s01__e2000 (n3) attempt 2 in 4 s
+[2026-12-09T19:49:54+00:00] progress smoke: 9/12 finished
+[2026-12-09T19:49:58+00:00] failed: ours__sphere_bounded_wd0__uniform__s01__e2000 (n3) attempt 1 in 4 s
+[2026-12-09T19:49:58+00:00] failed: ours__sphere_rawhead_wd1__uniform__s02__e2000 (n3) attempt 1 in 4 s
+[2026-12-09T19:49:59+00:00] failed: ours__sphere_bounded_wd0__uniform__s02__e2000 (n3) attempt 1 in 4 s
+[2026-12-09T19:50:03+00:00] failed: ours__sphere_bounded_wd0__uniform__s01__e2000 (n3) attempt 2 in 5 s
+[2026-12-09T19:50:03+00:00] progress smoke: 10/12 finished
+[2026-12-09T19:50:03+00:00] failed: ours__sphere_rawhead_wd1__uniform__s02__e2000 (n3) attempt 2 in 5 s
+[2026-12-09T19:50:03+00:00] progress smoke: 11/12 finished
+[2026-12-09T19:50:04+00:00] failed: ours__sphere_bounded_wd0__uniform__s02__e2000 (n3) attempt 2 in 5 s
+[2026-12-09T19:50:04+00:00] progress smoke: 12/12 finished
+[2026-12-09T19:50:04+00:00] profile smoke: 12 runs planned, 0 already complete, 12 to run with 4 worker(s)
+[2026-12-09T19:50:09+00:00] failed: upstream__sphere_rawhead_wd1__uniform__s02__e2000 (n4) attempt 1 in 5 s
+[2026-12-09T19:50:09+00:00] failed: upstream__sphere_rawhead_wd1__uniform__s01__e2000 (n4) attempt 1 in 5 s
+[2026-12-09T19:50:09+00:00] failed: upstream__ln_wd1__uniform__s01__e2000 (n4) attempt 1 in 5 s
+[2026-12-09T19:50:09+00:00] failed: upstream__ln_wd1__uniform__s02__e2000 (n4) attempt 1 in 5 s
+[2026-12-09T19:50:13+00:00] failed: upstream__sphere_rawhead_wd1__uniform__s02__e2000 (n4) attempt 2 in 5 s
+[2026-12-09T19:50:13+00:00] progress smoke: 1/12 finished
+[2026-12-09T19:50:13+00:00] failed: upstream__ln_wd1__uniform__s01__e2000 (n4) attempt 2 in 5 s
+[2026-12-09T19:50:13+00:00] progress smoke: 2/12 finished
+[2026-12-09T19:50:13+00:00] failed: upstream__sphere_rawhead_wd1__uniform__s01__e2000 (n4) attempt 2 in 5 s
+[2026-12-09T19:50:13+00:00] progress smoke: 3/12 finished
+[2026-12-09T19:50:13+00:00] failed: upstream__ln_wd1__uniform__s02__e2000 (n4) attempt 2 in 5 s
+[2026-12-09T19:50:13+00:00] progress smoke: 4/12 finished
+[2026-12-09T19:50:18+00:00] failed: upstream__sphere_bounded_wd0__uniform__s02__e2000 (n4) attempt 1 in 4 s
+[2026-12-09T19:50:18+00:00] failed: upstream__sphere_bounded_wd0__uniform__s01__e2000 (n4) attempt 1 in 5 s
+[2026-12-09T19:50:18+00:00] failed: ours__ln_wd1__uniform__s01__e2000 (n4) attempt 1 in 5 s
+[2026-12-09T19:50:18+00:00] failed: ours__ln_wd1__uniform__s02__e2000 (n4) attempt 1 in 5 s
+[2026-12-09T19:50:22+00:00] failed: upstream__sphere_bounded_wd0__uniform__s02__e2000 (n4) attempt 2 in 4 s
+[2026-12-09T19:50:22+00:00] progress smoke: 5/12 finished
+[2026-12-09T19:50:22+00:00] failed: ours__ln_wd1__uniform__s01__e2000 (n4) attempt 2 in 4 s
+[2026-12-09T19:50:22+00:00] progress smoke: 6/12 finished
+[2026-12-09T19:50:22+00:00] failed: upstream__sphere_bounded_wd0__uniform__s01__e2000 (n4) attempt 2 in 5 s
+[2026-12-09T19:50:22+00:00] progress smoke: 7/12 finished
+[2026-12-09T19:50:23+00:00] failed: ours__ln_wd1__uniform__s02__e2000 (n4) attempt 2 in 5 s
+[2026-12-09T19:50:23+00:00] progress smoke: 8/12 finished
+[2026-12-09T19:50:28+00:00] failed: ours__sphere_rawhead_wd1__uniform__s01__e2000 (n4) attempt 1 in 5 s
+[2026-12-09T19:50:28+00:00] failed: ours__sphere_rawhead_wd1__uniform__s02__e2000 (n4) attempt 1 in 5 s
+[2026-12-09T19:50:28+00:00] failed: ours__sphere_bounded_wd0__uniform__s01__e2000 (n4) attempt 1 in 5 s
+[2026-12-09T19:50:28+00:00] failed: ours__sphere_bounded_wd0__uniform__s02__e2000 (n4) attempt 1 in 5 s
+[2026-12-09T19:50:32+00:00] failed: ours__sphere_rawhead_wd1__uniform__s02__e2000 (n4) attempt 2 in 5 s
+[2026-12-09T19:50:32+00:00] progress smoke: 9/12 finished
+[2026-12-09T19:50:32+00:00] failed: ours__sphere_rawhead_wd1__uniform__s01__e2000 (n4) attempt 2 in 5 s
+[2026-12-09T19:50:32+00:00] progress smoke: 10/12 finished
+[2026-12-09T19:50:32+00:00] failed: ours__sphere_bounded_wd0__uniform__s01__e2000 (n4) attempt 2 in 5 s
+[2026-12-09T19:50:32+00:00] progress smoke: 11/12 finished
+[2026-12-09T19:50:33+00:00] failed: ours__sphere_bounded_wd0__uniform__s02__e2000 (n4) attempt 2 in 5 s
+[2026-12-09T19:50:33+00:00] progress smoke: 12/12 finished
+[2026-12-09T19:50:33+00:00] profile smoke: 1 runs planned, 0 already complete, 1 to run with 1 worker(s)
+[2026-12-09T19:51:11+00:00] complete: upstream__sphere_rawhead_wd1__uniform__s01__e500 (cpu) attempt 1 in 38 s
+[2026-12-09T19:51:11+00:00] progress smoke: 1/1 finished
+[2026-12-09T19:51:11+00:00] smoke: chosen_workers=1 checks_all_identical=True cpu_est_20k_run_min=22.2
+
+# exit_code: 1
+# elapsed_seconds: 251.2

@@ -1,0 +1,33 @@
+# run: upstream__ln_wd1__uniform__s02__e2000
+# profile: smoke/n1
+# attempt: 1
+# started_utc: 2026-12-09T19:52:02+00:00
+# spec: {"attention": "uniform", "betas": [0.9, 0.98], "condition": "ln_wd1", "dense_every": 5, "determinism": "full", "device": "cuda", "epochs": 2000, "grid": "faithful", "head": "raw", "impl": "upstream", "lr": 0.0001, "norm": "layernorm", "out": "results/raw/smoke/n1/upstream__ln_wd1__uniform__s02__e2000.json", "profile": "smoke", "run_id": "upstream__ln_wd1__uniform__s02__e2000", "seed": 2, "sub": "n1", "upstream_log_every": 100, "weight_decay": 1.0, "weights_out": "artifacts/weights/smoke/n1/upstream__ln_wd1__uniform__s02__e2000.safetensors"}
+
+[2026-12-09T19:52:06+00:00] upstream: ln_wd1 (model_type=layernorm, weight_decay=1.0) seed=2 epochs=2000 LOG_EVERY=100 device=cuda
+[2026-12-09T19:52:21+00:00] epoch=0 train_acc(pre-update)=0.009399 test_acc=0.008950
+[2026-12-09T19:52:21+00:00] epoch=100 train_acc(pre-update)=0.019060 test_acc=0.006824
+[2026-12-09T19:52:21+00:00] epoch=200 train_acc(pre-update)=0.089817 test_acc=0.004475
+[2026-12-09T19:52:21+00:00] epoch=300 train_acc(pre-update)=0.138642 test_acc=0.003020
+[2026-12-09T19:52:21+00:00] epoch=400 train_acc(pre-update)=0.184073 test_acc=0.002237
+[2026-12-09T19:52:21+00:00] epoch=500 train_acc(pre-update)=0.225587 test_acc=0.001902
+[2026-12-09T19:52:21+00:00] epoch=600 train_acc(pre-update)=0.260313 test_acc=0.003804
+[2026-12-09T19:52:21+00:00] epoch=700 train_acc(pre-update)=0.297911 test_acc=0.010292
+[2026-12-09T19:52:21+00:00] epoch=800 train_acc(pre-update)=0.340470 test_acc=0.021143
+[2026-12-09T19:52:21+00:00] epoch=900 train_acc(pre-update)=0.396084 test_acc=0.038371
+[2026-12-09T19:52:21+00:00] epoch=1000 train_acc(pre-update)=0.453786 test_acc=0.056047
+[2026-12-09T19:52:21+00:00] epoch=1100 train_acc(pre-update)=0.510183 test_acc=0.077414
+[2026-12-09T19:52:21+00:00] epoch=1200 train_acc(pre-update)=0.573368 test_acc=0.100459
+[2026-12-09T19:52:21+00:00] epoch=1300 train_acc(pre-update)=0.639687 test_acc=0.122721
+[2026-12-09T19:52:21+00:00] epoch=1400 train_acc(pre-update)=0.694517 test_acc=0.149681
+[2026-12-09T19:52:21+00:00] epoch=1500 train_acc(pre-update)=0.762402 test_acc=0.175411
+[2026-12-09T19:52:21+00:00] epoch=1600 train_acc(pre-update)=0.832376 test_acc=0.203043
+[2026-12-09T19:52:21+00:00] epoch=1700 train_acc(pre-update)=0.886945 test_acc=0.227654
+[2026-12-09T19:52:21+00:00] epoch=1800 train_acc(pre-update)=0.928721 test_acc=0.249804
+[2026-12-09T19:52:21+00:00] epoch=1900 train_acc(pre-update)=0.967102 test_acc=0.276765
+[2026-12-09T19:52:21+00:00] epoch=1999 train_acc(pre-update)=0.984073 test_acc=0.294664
+[2026-12-09T19:52:21+00:00] peak_test_acc=0.294664 runtime_s=15.2
+[2026-12-09T19:52:21+00:00] complete: upstream__ln_wd1__uniform__s02__e2000 -> results/raw/smoke/n1/upstream__ln_wd1__uniform__s02__e2000.json (15.2 s)
+
+# exit_code: 0
+# elapsed_seconds: 20.4

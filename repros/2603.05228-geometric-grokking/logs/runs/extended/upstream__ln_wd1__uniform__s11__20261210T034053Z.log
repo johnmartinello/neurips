@@ -1,0 +1,33 @@
+# run: upstream__ln_wd1__uniform__s11
+# profile: extended
+# attempt: 1
+# started_utc: 2026-12-10T03:40:53+00:00
+# spec: {"attention": "uniform", "betas": [0.9, 0.98], "condition": "ln_wd1", "dense_every": 5, "determinism": "full", "device": "cuda", "epochs": 20000, "grid": "faithful", "head": "raw", "impl": "upstream", "lr": 0.0001, "norm": "layernorm", "out": "results/raw/extended/upstream__ln_wd1__uniform__s11.json", "profile": "extended", "run_id": "upstream__ln_wd1__uniform__s11", "seed": 11, "sub": null, "weight_decay": 1.0, "weights_out": "artifacts/weights/extended/upstream__ln_wd1__uniform__s11.safetensors"}
+
+[2026-12-10T03:40:58+00:00] upstream: ln_wd1 (model_type=layernorm, weight_decay=1.0) seed=11 epochs=20000 LOG_EVERY=1000 device=cuda
+[2026-12-10T03:43:12+00:00] epoch=0 train_acc(pre-update)=0.006789 test_acc=0.009733
+[2026-12-10T03:43:12+00:00] epoch=1000 train_acc(pre-update)=0.473890 test_acc=0.068688
+[2026-12-10T03:43:12+00:00] epoch=2000 train_acc(pre-update)=0.891123 test_acc=0.224410
+[2026-12-10T03:43:12+00:00] epoch=3000 train_acc(pre-update)=0.999478 test_acc=0.296566
+[2026-12-10T03:43:12+00:00] epoch=4000 train_acc(pre-update)=1.000000 test_acc=0.307864
+[2026-12-10T03:43:12+00:00] epoch=5000 train_acc(pre-update)=1.000000 test_acc=0.314129
+[2026-12-10T03:43:12+00:00] epoch=6000 train_acc(pre-update)=1.000000 test_acc=0.321848
+[2026-12-10T03:43:12+00:00] epoch=7000 train_acc(pre-update)=1.000000 test_acc=0.334713
+[2026-12-10T03:43:12+00:00] epoch=8000 train_acc(pre-update)=1.000000 test_acc=0.356080
+[2026-12-10T03:43:12+00:00] epoch=9000 train_acc(pre-update)=1.000000 test_acc=0.392773
+[2026-12-10T03:43:12+00:00] epoch=10000 train_acc(pre-update)=1.000000 test_acc=0.511243
+[2026-12-10T03:43:12+00:00] epoch=11000 train_acc(pre-update)=1.000000 test_acc=0.794832
+[2026-12-10T03:43:12+00:00] epoch=12000 train_acc(pre-update)=1.000000 test_acc=0.946750
+[2026-12-10T03:43:12+00:00] epoch=13000 train_acc(pre-update)=1.000000 test_acc=0.999888
+[2026-12-10T03:43:12+00:00] epoch=14000 train_acc(pre-update)=1.000000 test_acc=0.999776
+[2026-12-10T03:43:12+00:00] epoch=15000 train_acc(pre-update)=1.000000 test_acc=1.000000
+[2026-12-10T03:43:12+00:00] epoch=16000 train_acc(pre-update)=1.000000 test_acc=1.000000
+[2026-12-10T03:43:12+00:00] epoch=17000 train_acc(pre-update)=1.000000 test_acc=1.000000
+[2026-12-10T03:43:12+00:00] epoch=18000 train_acc(pre-update)=1.000000 test_acc=1.000000
+[2026-12-10T03:43:12+00:00] epoch=19000 train_acc(pre-update)=1.000000 test_acc=1.000000
+[2026-12-10T03:43:12+00:00] epoch=19999 train_acc(pre-update)=1.000000 test_acc=1.000000
+[2026-12-10T03:43:12+00:00] peak_test_acc=1.000000 runtime_s=133.8
+[2026-12-10T03:43:12+00:00] complete: upstream__ln_wd1__uniform__s11 -> results/raw/extended/upstream__ln_wd1__uniform__s11.json (133.8 s)
+
+# exit_code: 0
+# elapsed_seconds: 140.1

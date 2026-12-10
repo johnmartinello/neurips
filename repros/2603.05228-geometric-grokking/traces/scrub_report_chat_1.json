@@ -1,0 +1,37 @@
+{
+  "format": "vscode_chat_json",
+  "requests": 2,
+  "policy_counts": {
+    "removed_reasoning": 38,
+    "removed_image_bytes": 11
+  },
+  "string_redactions": {
+    "token": 0,
+    "home_uri": 2,
+    "home_windows": 15,
+    "home_unix": 0,
+    "onedrive_org": 0,
+    "term_cli_arg": 5,
+    "term": 0,
+    "path:<WORKSPACE>": 905
+  },
+  "extra_terms": 1,
+  "public_files": [],
+  "verification": {
+    "removed_text_lines_checked": 0,
+    "removed_text_lines_exempt_public_file": 0,
+    "removed_text_lines_still_present": 0,
+    "removed_text_line_hashes_present": [],
+    "remaining_matches": {
+      "tokens": 0,
+      "home_windows": 0,
+      "home_uri": 0,
+      "home_unix": 0,
+      "onedrive_org": 0,
+      "emails": 0,
+      "terms": 0
+    },
+    "clean": true
+  },
+  "output_bytes": 952057
+}

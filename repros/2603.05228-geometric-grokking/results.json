@@ -1,0 +1,168 @@
+{
+  "schema": "neurips26-repro/results-v1",
+  "claim_id": "2603.05228/table-3",
+  "paper": {
+    "arxiv": "2603.05228v3",
+    "title": "The Geometric Inductive Bias of Grokking: Bypassing Phase Transitions via Architectural Topology",
+    "claim_card": "https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/resolve/main/data/p/2603.05228.json"
+  },
+  "verdict": "verified",
+  "verdict_reasons": [
+    "LayerNorm, lambda=1 (code-faithful head) and lambda=0 rows are C1-consistent; C2 equivalence passed; C4 supported for LayerNorm; lambda=1 row not nondeterminism-sensitive (P7)"
+  ],
+  "complete": true,
+  "reported": {
+    "ln_wd1": {
+      "label": "LayerNorm Baseline (WD=1.0)",
+      "mean_peak_pct": 100.0,
+      "max_peak_pct": 100.0,
+      "success_100": "10/10"
+    },
+    "sphere_rawhead_wd1": {
+      "label": "Bounded Sphere (lambda=1.0)",
+      "mean_peak_pct": 97.65,
+      "max_peak_pct": 100.0,
+      "success_100": "6/10"
+    },
+    "sphere_bounded_wd0": {
+      "label": "Bounded Sphere (lambda=0.0)",
+      "mean_peak_pct": 100.0,
+      "max_peak_pct": 100.0,
+      "success_100": "10/10"
+    }
+  },
+  "measured": {
+    "ln_wd1": {
+      "mean_peak_pct": 99.99888130663385,
+      "max_peak_pct": 100.0,
+      "success_100": "9/10",
+      "bootstrap_ci95_pct": [
+        99.99664391990154,
+        100.0
+      ],
+      "fisher_p_vs_paper": 1.0,
+      "consistent_C1": true,
+      "exact_match": false,
+      "per_seed_peak_pct": [
+        100.0,
+        100.0,
+        100.0,
+        99.98881306633851,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ],
+      "extended_seeds_11_40": {
+        "n": 30,
+        "success": 28,
+        "rate": 0.9333333333333333,
+        "clopper_pearson_95": [
+          0.7792645984770381,
+          0.9918218655393437
+        ],
+        "mean_peak_pct": 99.99440653316925
+      }
+    },
+    "sphere_rawhead_wd1": {
+      "mean_peak_pct": 98.72580825595705,
+      "max_peak_pct": 100.0,
+      "success_100": "3/10",
+      "bootstrap_ci95_pct": [
+        97.32741358093746,
+        99.76062758697842
+      ],
+      "fisher_p_vs_paper": 0.3698499642772088,
+      "consistent_C1": true,
+      "exact_match": false,
+      "per_seed_peak_pct": [
+        99.84338292873923,
+        100.0,
+        93.22071820114107,
+        99.78744826043182,
+        99.57489652086363,
+        100.0,
+        96.80053697281575,
+        100.0,
+        99.4630271842488,
+        98.56807249133013
+      ],
+      "extended_seeds_11_40": {
+        "n": 30,
+        "success": 7,
+        "rate": 0.23333333333333334,
+        "clopper_pearson_95": [
+          0.09933786495801979,
+          0.4228365229782194
+        ],
+        "mean_peak_pct": 97.41208934631017
+      }
+    },
+    "sphere_bounded_wd0": {
+      "mean_peak_pct": 100.0,
+      "max_peak_pct": 100.0,
+      "success_100": "10/10",
+      "bootstrap_ci95_pct": [
+        100.0,
+        100.0
+      ],
+      "fisher_p_vs_paper": 1.0,
+      "consistent_C1": true,
+      "exact_match": true,
+      "per_seed_peak_pct": [
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ],
+      "extended_seeds_11_40": {
+        "n": 30,
+        "success": 30,
+        "rate": 1.0,
+        "clopper_pearson_95": [
+          0.8842966917779722,
+          1.0
+        ],
+        "mean_peak_pct": 100.0
+      }
+    }
+  },
+  "metric": "per-seed peak held-out test accuracy over the authors' 21-checkpoint grid (epoch % 1000 == 0 or 19999), 20,000 epochs; success = exactly 8939/8939 at some checkpoint",
+  "tolerance": "pre-registered criteria C1-C5 (PROTOCOL.md \u00a77 and Amendment A1 \u00a710)",
+  "criteria": {
+    "C3_head_attribution": "paper_attribution_stands",
+    "C4_uniform_earlier_than_learned": {
+      "ln_wd1": "10/10",
+      "sphere_rawhead_wd1": "6/10",
+      "sphere_bounded_wd0": "6/10"
+    },
+    "C5_onset_before_train99": {
+      "ln_wd1": "0/10",
+      "sphere_rawhead_wd1": "10/10",
+      "sphere_bounded_wd0": "10/10"
+    }
+  },
+  "entrypoint": "python scripts/run_all.py --profile full",
+  "hardware": "1x NVIDIA RTX 1000 Ada Generation Laptop GPU (sm_89) via Docker Desktop/WSL2; torch 2.15.0+cu132 CUDA 13.2",
+  "runtime_min": 1039.7,
+  "runtime_min_by_profile": {
+    "P2": 107.8,
+    "P5": 98.7,
+    "P3": 65.5,
+    "P4": 119.4,
+    "P7a": 21.2,
+    "P7b": 23.4,
+    "P6": 206.4,
+    "ext100k": 143.6,
+    "P8": 253.7
+  },
+  "time_utc": "2026-12-10T16:13:51+00:00"
+}

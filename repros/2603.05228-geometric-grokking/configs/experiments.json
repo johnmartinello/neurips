@@ -1,0 +1,560 @@
+{
+  "status": "pre-registered 2026-12-09; amended (A1) 2026-12-09 before any run",
+  "paper": {
+    "arxiv_id": "2603.05228",
+    "version": "v3",
+    "version_date": "2026-05-04",
+    "title": "The Geometric Inductive Bias of Grokking: Bypassing Phase Transitions via Architectural Topology",
+    "authors": [
+      "Alper Yildirim"
+    ],
+    "url": "https://arxiv.org/abs/2603.05228v3",
+    "license": "CC BY 4.0",
+    "pdf_sha256": "d01d1eb59942e9c2ec27c23bb50ed8ca72780465ce63a4ef5d8ce36bde8279cf",
+    "tex_source_sha256": "53ce5c3fb53237cf3b4fbeb15379181ca86abe72c0044f7ebb13a41f4c107dd5",
+    "locations": {
+      "table3": "Section 4.2, p. 11 (label tab:zero_attention_results)",
+      "figure2": "p. 12 (seed 2)",
+      "method": "Section 3.3, Eq. (6), p. 7",
+      "hyperparameters": "Appendix A.1-A.2, p. 21"
+    }
+  },
+  "claim_card": {
+    "url": "https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/resolve/main/data/p/2603.05228.json",
+    "claim_list_revision": "7f8d16cd29c94c37103bc2b27519541e60d62792",
+    "source": "Table 3",
+    "claim": "Reproduce whether removing data-dependent attention routing permits direct modular-addition generalization, retaining the spherical-with-decay failure and timing limitations.",
+    "task": "Validate a faithful routing ablation with transparent peak and learning-curve evidence.",
+    "counts_as_reproduced_if": "Blocked pending historical head/configuration provenance and matched-control/learning-curve protocol. Future acceptance requires independently reproduced peak/success evidence and separately justified timing observations, not a screenshot or a generic uniform-softmax unit test."
+  },
+  "upstream": {
+    "repo": "https://github.com/AlperYildirim1/geometric-grokking",
+    "commit": "a73f13ec9c5b5af6b8abee796956b0a52927e76a",
+    "clone_flags": [
+      "-c",
+      "core.autocrlf=false"
+    ],
+    "license_file": null,
+    "redistribute": false,
+    "table3_source": {
+      "path": "Final_No_attention_all_models.ipynb",
+      "git_blob": "db80608799537b5ceb07c6b0cbc82e61496a5231",
+      "raw_blob_sha256": "c02ff7995e7532012a1b144041cad96c904ce582588406ad1c99f5cd0bcc6605",
+      "last_changed_commit": "d7d7588f946b4fb0cc1f68fd0114beeeba4e1035",
+      "colab_gpu_type": "L4",
+      "upstream_model_types": {
+        "ln_wd1": "layernorm",
+        "sphere_rawhead_wd1": "spherical_wd",
+        "sphere_bounded_wd0": "spherical_nowd",
+        "nonorm_wd1": "no_norm"
+      }
+    }
+  },
+  "common": {
+    "task": "modular_addition",
+    "p": 113,
+    "n_pairs": 12769,
+    "frac_train": 0.3,
+    "n_train": 3830,
+    "n_test": 8939,
+    "split": "per-seed: random.Random(seed).shuffle(all pairs); first int(0.3 * 12769) pairs are train",
+    "sequence": "[a, b, 113]",
+    "vocab_size": 114,
+    "d_model": 128,
+    "n_heads": 4,
+    "d_head": 32,
+    "d_mlp": 512,
+    "activation": "relu",
+    "n_layers": 1,
+    "positional_embedding": "learned (3 positions)",
+    "readout_position": 2,
+    "optimizer": {
+      "name": "AdamW",
+      "lr": 0.0001,
+      "betas": [
+        0.9,
+        0.98
+      ],
+      "eps": 1e-08,
+      "batch": "full",
+      "grad_clip": null,
+      "schedule": null
+    },
+    "epochs": 20000,
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "tau": 10.0,
+    "sphere_eps": 1e-12,
+    "faithful_eval_grid": "epoch % 1000 == 0 or epoch == 19999 (21 checkpoints)",
+    "dense_eval_grid": "every 5 epochs (0, 5, ..., 19995) plus the final epoch 19999 (4,001 checkpoints); train and test evaluated after the same update (Amendment A1.3)",
+    "dense_every": 5
+  },
+  "conditions": {
+    "ln_wd1": {
+      "norm": "layernorm",
+      "head": "raw",
+      "weight_decay": 1.0,
+      "role": "Table 3 row 1"
+    },
+    "sphere_rawhead_wd1": {
+      "norm": "sphere",
+      "head": "raw",
+      "weight_decay": 1.0,
+      "role": "Table 3 row 2 (code-faithful head)"
+    },
+    "sphere_bounded_wd0": {
+      "norm": "sphere",
+      "head": "bounded",
+      "weight_decay": 0.0,
+      "role": "Table 3 row 3"
+    },
+    "sphere_bounded_wd1": {
+      "norm": "sphere",
+      "head": "bounded",
+      "weight_decay": 1.0,
+      "role": "Table 3 row 2 as described in paper text"
+    },
+    "sphere_rawhead_wd0": {
+      "norm": "sphere",
+      "head": "raw",
+      "weight_decay": 0.0,
+      "role": "head x WD factorial completion"
+    },
+    "nonorm_wd1": {
+      "norm": "none",
+      "head": "raw",
+      "weight_decay": 1.0,
+      "role": "upstream extra; not in claim"
+    }
+  },
+  "targets": {
+    "table3": [
+      {
+        "condition": "ln_wd1",
+        "paper_label": "LayerNorm Baseline (WD=1.0)",
+        "mean_peak_pct": 100.0,
+        "max_peak_pct": 100.0,
+        "success": 10,
+        "n_seeds": 10
+      },
+      {
+        "condition": "sphere_rawhead_wd1",
+        "paper_label": "Bounded Sphere (lambda=1.0)",
+        "mean_peak_pct": 97.65,
+        "max_peak_pct": 100.0,
+        "success": 6,
+        "n_seeds": 10
+      },
+      {
+        "condition": "sphere_bounded_wd0",
+        "paper_label": "Bounded Sphere (lambda=0.0)",
+        "mean_peak_pct": 100.0,
+        "max_peak_pct": 100.0,
+        "success": 10,
+        "n_seeds": 10
+      }
+    ],
+    "figure2_seed2_approx": {
+      "note": "Visual reads of the published PNGs (1,000-epoch grid), approximately +/-0.03; qualitative comparison only.",
+      "ln_wd1": {
+        "train_ge_0.99_epoch": 2000,
+        "test_at_1000": 0.06,
+        "test_at_2000": 0.31,
+        "test_at_5000": 0.82,
+        "test_ge_0.99_epoch": 8000,
+        "test_1.0_epoch": 9000
+      },
+      "sphere_rawhead_wd1": {
+        "train_at_5000": 0.83,
+        "test_at_5000": 0.44,
+        "test_at_10000": 0.925,
+        "test_first_ge_0.99_epoch": 13000,
+        "test_1.0_epochs": [
+          17000,
+          19000
+        ],
+        "test_final": 0.955,
+        "oscillates_after_15000": true
+      },
+      "sphere_bounded_wd0": {
+        "train_at_2000": 0.99,
+        "test_at_2000": 0.73,
+        "test_1.0_epoch": 3000
+      }
+    }
+  },
+  "profiles": {
+    "test": {
+      "kind": "test",
+      "device": "cpu",
+      "equivalence_steps": 200,
+      "equivalence_seed": 1
+    },
+    "smoke": {
+      "kind": "smoke",
+      "device": "cuda",
+      "evidence": false,
+      "gpu": {
+        "impls": [
+          "upstream",
+          "ours"
+        ],
+        "conditions": [
+          "ln_wd1",
+          "sphere_rawhead_wd1",
+          "sphere_bounded_wd0"
+        ],
+        "attention": "uniform",
+        "seeds": [
+          1
+        ],
+        "epochs": 2000,
+        "upstream_log_every": 100,
+        "workers_to_try": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "min_free_gpu_mib": 1024
+      },
+      "cpu": {
+        "impl": "upstream",
+        "conditions": [
+          "sphere_rawhead_wd1"
+        ],
+        "attention": "uniform",
+        "seeds": [
+          1
+        ],
+        "epochs": 500,
+        "threads": 8
+      }
+    },
+    "faithful": {
+      "kind": "train",
+      "label": "P2",
+      "device": "cuda",
+      "primary": true,
+      "runs": [
+        {
+          "impl": "upstream",
+          "conditions": [
+            "ln_wd1",
+            "sphere_rawhead_wd1",
+            "sphere_bounded_wd0",
+            "nonorm_wd1"
+          ],
+          "attention": "uniform",
+          "seed_range": [
+            1,
+            10
+          ],
+          "grid": "faithful",
+          "determinism": "full"
+        }
+      ]
+    },
+    "timing": {
+      "kind": "train",
+      "label": "P5",
+      "device": "cuda",
+      "runs": [
+        {
+          "impl": "ours",
+          "conditions": [
+            "ln_wd1",
+            "sphere_rawhead_wd1",
+            "sphere_bounded_wd0"
+          ],
+          "attention": "uniform",
+          "seed_range": [
+            1,
+            10
+          ],
+          "grid": "dense",
+          "determinism": "full"
+        }
+      ]
+    },
+    "heads": {
+      "kind": "train",
+      "label": "P3",
+      "device": "cuda",
+      "runs": [
+        {
+          "impl": "ours",
+          "conditions": [
+            "sphere_bounded_wd1",
+            "sphere_rawhead_wd0"
+          ],
+          "attention": "uniform",
+          "seed_range": [
+            1,
+            10
+          ],
+          "grid": "dense",
+          "determinism": "full"
+        }
+      ]
+    },
+    "matched": {
+      "kind": "train",
+      "label": "P4",
+      "device": "cuda",
+      "runs": [
+        {
+          "impl": "ours",
+          "conditions": [
+            "ln_wd1",
+            "sphere_rawhead_wd1",
+            "sphere_bounded_wd0"
+          ],
+          "attention": "learned",
+          "seed_range": [
+            1,
+            10
+          ],
+          "grid": "dense",
+          "determinism": "full"
+        }
+      ]
+    },
+    "repeat": {
+      "kind": "train",
+      "label": "P7",
+      "device": "cuda",
+      "runs": [
+        {
+          "sub": "det",
+          "impl": "upstream",
+          "conditions": [
+            "ln_wd1",
+            "sphere_rawhead_wd1",
+            "sphere_bounded_wd0"
+          ],
+          "attention": "uniform",
+          "seed_range": [
+            1,
+            3
+          ],
+          "grid": "faithful",
+          "determinism": "full"
+        },
+        {
+          "sub": "upstream_flags",
+          "impl": "upstream",
+          "conditions": [
+            "sphere_rawhead_wd1"
+          ],
+          "attention": "uniform",
+          "seed_range": [
+            1,
+            10
+          ],
+          "grid": "faithful",
+          "determinism": "upstream_flags_only"
+        }
+      ]
+    },
+    "extended": {
+      "kind": "train",
+      "label": "P6",
+      "device": "cuda",
+      "runs": [
+        {
+          "impl": "upstream",
+          "conditions": [
+            "ln_wd1",
+            "sphere_rawhead_wd1",
+            "sphere_bounded_wd0"
+          ],
+          "attention": "uniform",
+          "seed_range": [
+            11,
+            40
+          ],
+          "grid": "faithful",
+          "determinism": "full"
+        }
+      ]
+    },
+    "ext100k": {
+      "kind": "train",
+      "label": "ext100k",
+      "device": "cuda",
+      "descriptive_only": true,
+      "select_censored_from": {
+        "profile": "matched",
+        "condition": "ln_wd1",
+        "attention": "learned",
+        "metric": "test_99"
+      },
+      "runs": [
+        {
+          "impl": "ours",
+          "conditions": [
+            "ln_wd1"
+          ],
+          "attention": "learned",
+          "seeds": "censored",
+          "epochs": 100000,
+          "grid": "dense",
+          "determinism": "full",
+          "early_stop": {
+            "threshold": 0.99,
+            "window_epochs": 2000,
+            "check_every": 1000
+          }
+        }
+      ]
+    },
+    "cpu_path": {
+      "kind": "train",
+      "label": "P8",
+      "device": "cpu",
+      "descriptive_only": true,
+      "default_workers": 1,
+      "threads": 8,
+      "runs": [
+        {
+          "impl": "upstream",
+          "conditions": [
+            "sphere_rawhead_wd1"
+          ],
+          "attention": "uniform",
+          "seed_range": [
+            1,
+            10
+          ],
+          "grid": "faithful",
+          "determinism": "full"
+        }
+      ],
+      "note": "1 worker x 8 threads (set from the P1 CPU timing run, A1.7): leaves cores for the GPU queue's kernel-launch process"
+    },
+    "analyze": {
+      "kind": "analyze",
+      "device": "cpu"
+    },
+    "package": {
+      "kind": "package",
+      "device": "cpu"
+    }
+  },
+  "sequences": {
+    "core": [
+      "test",
+      "smoke",
+      "faithful",
+      "timing",
+      "heads",
+      "matched",
+      "repeat",
+      "analyze"
+    ],
+    "full": [
+      "test",
+      "smoke",
+      "faithful",
+      "timing",
+      "heads",
+      "matched",
+      "repeat",
+      "extended",
+      "ext100k",
+      "cpu_path",
+      "analyze",
+      "package"
+    ]
+  },
+  "platform": {
+    "image": "grokking-repro:2603.05228",
+    "dockerfile": "env/Dockerfile",
+    "gpu": "NVIDIA RTX 1000 Ada Generation Laptop GPU (6 GB, sm_89) via Docker Desktop (WSL2) --gpus all",
+    "authors_gpu": "Colab NVIDIA L4 (from notebook metadata)",
+    "deviation": "same Ada architecture, smaller 35 W laptop chip; authors' torch/CUDA versions unknown"
+  },
+  "amendments": [
+    {
+      "id": "A1",
+      "date": "2026-12-09",
+      "before_any_run": true,
+      "summary": "Local Docker platform; dense grid every 5 epochs + final; harness details; P8 cpu_path and ext100k (descriptive); worker calibration; operational definitions 8(a)-(h); build entries; no publishing",
+      "see": "PROTOCOL.md §10"
+    }
+  ],
+  "metrics": {
+    "accuracy": "n_correct / 8939 from integer counts; 100% iff n_correct == 8939",
+    "peak": "max test accuracy over the faithful 21-checkpoint grid",
+    "success": "seeds whose peak is exactly 100%",
+    "separate_reports": [
+      "final accuracy at epoch 19999",
+      "accuracy at epochs 5000, 10000, 15000, 19999",
+      "dense-grid peak"
+    ],
+    "timing": [
+      "train_99",
+      "test_99",
+      "train_100",
+      "test_100",
+      "test_rise_onset (first logged test acc >= 0.10 that gains >= 0.05 within the next 100 epochs)",
+      "gap_99 = test_99 - train_99",
+      "onset_minus_train_99",
+      "test_acc_at_train_99"
+    ],
+    "instability": [
+      "drops >= 1 point after test_99",
+      "max drawdown after test_99",
+      "fraction of post-test_99 checkpoints at 100%"
+    ]
+  },
+  "criteria": {
+    "C1_rows": {
+      "fisher_two_sided_alpha": 0.05,
+      "bootstrap_resamples": 10000,
+      "bootstrap_ci": 0.95,
+      "min_peak_all_seeds_for_ln_and_wd0": 0.99
+    },
+    "C2_equivalence": {
+      "device": "cpu",
+      "init_identical": true,
+      "steps": 200,
+      "max_rel_loss_diff": 1e-06
+    },
+    "C3_heads": "descriptive attribution of the lambda=1 failure to head vs weight decay",
+    "C4_matched": {
+      "metric": "test_99 censored at 20000",
+      "paired_by_seed": true,
+      "supported_if_uniform_earlier_in_at_least": 9,
+      "contradicted_if_learned_not_later_in_at_least": 9
+    },
+    "C5_concurrent_rise": {
+      "supported_if_onset_le_train_99_in_at_least": 9
+    },
+    "falsify_lambda1_requires": "inconsistent on seeds 1-10 AND P6 Clopper-Pearson 95% CI excludes 0.6",
+    "operational_definitions_A1": {
+      "C1b_inside_ci": "paper value p (in %) inside if ci_lo - 0.005 <= p <= ci_hi + 0.005; bootstrap 10,000 resamples of per-seed peaks, numpy default_rng(20261209), percentile interval",
+      "exact_match": "success count equal and round(mean_peak_pct, 2) equals the paper value",
+      "C3_stable": "every seed reaches test_99, final test acc >= 0.99, max drawdown after test_99 < 0.05 (dense grid)",
+      "C3_reproduces_failures": "sphere_rawhead_wd1 grid success < 10/10 on seeds 1-10",
+      "C3_data": "P5 + P3 (our implementation, dense grid; success judged on the faithful subset of the grid)",
+      "C4_censoring": "missing test_99 counts as later than any reached value; both censored counts as learned-not-later, not uniform-earlier; decision on >= 9/10 counts; sign-test p reported over all 10 pairs and with ties removed",
+      "C5_scope": "ln_wd1 and sphere_bounded_wd0; sphere_rawhead_wd1 descriptive; missing onset or train_99 counts as not supporting",
+      "P7_rule": "P7(a) must equal P2 bitwise or no falsified verdict; if lambda=1 C1 consistency differs between P2 and P7(b) the row is nondeterminism-sensitive: no verified verdict and no falsification route (iii)",
+      "route_iii_ci": "Clopper-Pearson 95% on P6 seeds 11-40 only; seeds 1-40 reported descriptively",
+      "success": "test correct count == 8939 at some faithful-grid checkpoint"
+    },
+    "bootstrap_seed": 20261209
+  }
+}

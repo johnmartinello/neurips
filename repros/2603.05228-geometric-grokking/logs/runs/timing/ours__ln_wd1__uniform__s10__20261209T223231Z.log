@@ -1,0 +1,32 @@
+# run: ours__ln_wd1__uniform__s10
+# profile: timing
+# attempt: 1
+# started_utc: 2026-12-09T22:32:31+00:00
+# spec: {"attention": "uniform", "betas": [0.9, 0.98], "condition": "ln_wd1", "dense_every": 5, "determinism": "full", "device": "cuda", "epochs": 20000, "grid": "dense", "head": "raw", "impl": "ours", "lr": 0.0001, "norm": "layernorm", "out": "results/raw/timing/ours__ln_wd1__uniform__s10.json", "profile": "timing", "run_id": "ours__ln_wd1__uniform__s10", "seed": 10, "sub": null, "weight_decay": 1.0, "weights_out": "artifacts/weights/timing/ours__ln_wd1__uniform__s10.safetensors"}
+
+[2026-12-09T22:32:36+00:00] ours: ln_wd1 attention=uniform seed=10 epochs=20000 grid=dense (4001 evaluations) device=cuda
+[2026-12-09T22:32:36+00:00] epoch=0 train_pre=0.0097 train=0.0089 test=0.0095 train_loss=4.895 test_loss=4.892 elapsed_s=0.4
+[2026-12-09T22:32:46+00:00] epoch=1000 train_pre=0.4655 train=0.4666 test=0.0641 train_loss=2.425 test_loss=5.828 elapsed_s=9.8
+[2026-12-09T22:32:55+00:00] epoch=2000 train_pre=0.9674 train=0.9666 test=0.2763 train_loss=0.6102 test_loss=4.566 elapsed_s=19.0
+[2026-12-09T22:33:04+00:00] epoch=3000 train_pre=1.0000 train=1.0000 test=0.3566 train_loss=0.08414 test_loss=3.108 elapsed_s=28.2
+[2026-12-09T22:33:13+00:00] epoch=4000 train_pre=1.0000 train=1.0000 test=0.4562 train_loss=0.03258 test_loss=2.151 elapsed_s=37.3
+[2026-12-09T22:33:22+00:00] epoch=5000 train_pre=1.0000 train=0.9974 test=0.5457 train_loss=0.07005 test_loss=1.654 elapsed_s=46.5
+[2026-12-09T22:33:31+00:00] epoch=6000 train_pre=1.0000 train=1.0000 test=0.7269 train_loss=0.0184 test_loss=0.8651 elapsed_s=55.5
+[2026-12-09T22:33:41+00:00] epoch=7000 train_pre=1.0000 train=1.0000 test=0.8584 train_loss=0.02355 test_loss=0.4838 elapsed_s=64.6
+[2026-12-09T22:33:50+00:00] epoch=8000 train_pre=1.0000 train=1.0000 test=0.9476 train_loss=0.01304 test_loss=0.2452 elapsed_s=73.9
+[2026-12-09T22:33:59+00:00] epoch=9000 train_pre=1.0000 train=1.0000 test=0.9758 train_loss=0.01167 test_loss=0.1567 elapsed_s=83.0
+[2026-12-09T22:34:08+00:00] epoch=10000 train_pre=1.0000 train=1.0000 test=0.9868 train_loss=0.009727 test_loss=0.1049 elapsed_s=92.1
+[2026-12-09T22:34:17+00:00] epoch=11000 train_pre=0.9984 train=0.9765 test=0.8790 train_loss=0.1036 test_loss=0.3699 elapsed_s=101.1
+[2026-12-09T22:34:26+00:00] epoch=12000 train_pre=1.0000 train=1.0000 test=0.9962 train_loss=0.005021 test_loss=0.0408 elapsed_s=110.1
+[2026-12-09T22:34:35+00:00] epoch=13000 train_pre=1.0000 train=1.0000 test=0.9980 train_loss=0.003348 test_loss=0.02274 elapsed_s=119.3
+[2026-12-09T22:34:44+00:00] epoch=14000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.0001223 test_loss=0.0007459 elapsed_s=128.4
+[2026-12-09T22:34:54+00:00] epoch=15000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=7.575e-06 test_loss=2.594e-05 elapsed_s=137.6
+[2026-12-09T22:35:03+00:00] epoch=16000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=7.927e-06 test_loss=2.348e-05 elapsed_s=147.3
+[2026-12-09T22:35:12+00:00] epoch=17000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=2.042e-05 test_loss=5.125e-05 elapsed_s=156.5
+[2026-12-09T22:35:21+00:00] epoch=18000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=5.823e-05 test_loss=0.0001325 elapsed_s=165.6
+[2026-12-09T22:35:31+00:00] epoch=19000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.000117 test_loss=0.0002525 elapsed_s=174.8
+[2026-12-09T22:35:40+00:00] epoch=19999 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.0002778 test_loss=0.0005161 elapsed_s=183.8
+[2026-12-09T22:35:40+00:00] complete: ours__ln_wd1__uniform__s10 -> results/raw/timing/ours__ln_wd1__uniform__s10.json (183.8 s)
+
+# exit_code: 0
+# elapsed_seconds: 190.0

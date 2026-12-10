@@ -1,0 +1,31 @@
+# step: package
+# started_utc: 2026-12-10T14:00:43+00:00
+# command: docker run --rm --init --name gg-package-20261210t140042z -e GG_IMAGE=grokking-repro:2603.05228 -e GG_IMAGE_ID=sha256:c5cc743be4fb862176f2a73e2b46e171384e33942d11d2ed1c15b3cb94017363 -v <REPRO_DIR>:/workspace -w /workspace grokking-repro:2603.05228 python -u scripts/run_profile.py --profile package
+# image: grokking-repro:2603.05228 sha256:c5cc743be4fb862176f2a73e2b46e171384e33942d11d2ed1c15b3cb94017363
+
+[2026-12-10T14:00:43+00:00] $ /usr/local/bin/python /workspace/scripts/export_artifact.py
+[2026-12-10T14:01:30+00:00] open artifact: 249 runs exported to open_artifact/ (501 files) at 2026-12-10T14:01:30+00:00
+[2026-12-10T14:01:30+00:00] exit 0: /usr/local/bin/python /workspace/scripts/export_artifact.py
+[2026-12-10T14:01:30+00:00] $ /usr/local/bin/python /workspace/scripts/build_space.py
+[2026-12-10T14:01:30+00:00] wrote index.html (verdict verified, 3 rows, 8 figures)
+[2026-12-10T14:01:30+00:00] exit 0: /usr/local/bin/python /workspace/scripts/build_space.py
+[2026-12-10T14:01:30+00:00] $ /usr/local/bin/python /workspace/scripts/precheck_space.py
+[PASS] README.md present: README.md
+[PASS] README names the paper (2603.05228): arXiv ID in README
+[PASS] Code: 24 code files
+[PASS] Environment file: env/Dockerfile, env/requirements.txt
+[PASS] Environment pinned (==): 49 packages, 0 unpinned
+[PASS] Exact environment (Dockerfile or lockfile): env/Dockerfile
+[PASS] Results table in README: markdown table with paper vs ours
+[PASS] Logs: 433 log files
+[PASS] Verdict stated in README: verified
+[PASS] results.json with reported + measured: results.json
+[PASS] No keys/tokens, emails or home folders: 0 findings
+upload set: 893 files, 43.4 MiB
+[2026-12-10T14:01:50+00:00] exit 0: /usr/local/bin/python /workspace/scripts/precheck_space.py
+[2026-12-10T14:01:50+00:00] $ /usr/local/bin/python /workspace/scripts/scrub_pii.py
+scrub_pii: 1145 text files scanned under workspace, 0 finding(s)
+[2026-12-10T14:02:14+00:00] exit 0: /usr/local/bin/python /workspace/scripts/scrub_pii.py
+
+# exit_code: 0
+# elapsed_seconds: 91.0

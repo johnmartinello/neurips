@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#faf9f5">
+  <title>Does Removing Attention Remove Grokking? — arXiv:2603.05228</title>
+  <meta name="description" content="An interactive single-screen explainer of The Geometric Inductive Bias of Grokking (NeurIPS 2026, arXiv:2603.05228), driven by 249 complete training runs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="scene">
+    <header class="top">
+      <div class="brand">
+        <span class="brand-title">Geometric Grokking</span>
+        <span class="brand-sep">/</span>
+        <span><a href="https://arxiv.org/abs/2603.05228v3" target="_blank" rel="noopener">arXiv:2603.05228</a> · NeurIPS 2026</span>
+      </div>
+
+      <nav class="tabs" role="radiogroup" aria-label="Explainer sections">
+        <button type="button" role="radio" aria-checked="true" data-step="0">Overview</button>
+        <button type="button" role="radio" aria-checked="false" data-step="1">1 · Routing</button>
+        <button type="button" role="radio" aria-checked="false" data-step="2">2 · The Delay</button>
+        <button type="button" role="radio" aria-checked="false" data-step="3">3 · Head × Decay</button>
+        <button type="button" role="radio" aria-checked="false" data-step="4">4 · Scale</button>
+        <button type="button" role="radio" aria-checked="false" data-step="5">Glossary</button>
+      </nav>
+    </header>
+
+    <section class="story" aria-live="polite">
+      <h1 id="story-title"></h1>
+      <p class="story-text" id="story-text"></p>
+    </section>
+
+    <section class="stage" aria-label="Interactive visualization stage">
+      <div id="overview-stage" class="overview-grid"></div>
+      <div id="glossary-stage" class="glossary-stage is-hidden"></div>
+      <svg id="stage-svg" class="is-hidden" viewBox="0 0 1200 470" role="img" aria-label="Interactive grokking visualization"></svg>
+    </section>
+
+    <footer class="readout" id="controls-bar" aria-label="Interactive controls and live readout"></footer>
+  </main>
+
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>

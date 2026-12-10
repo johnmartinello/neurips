@@ -1,0 +1,11 @@
+seed,history_identical,success_gpu,success_cpu,peak_gpu_pct,peak_cpu_pct
+1,False,False,False,99.84338292873923,94.83163664839468
+2,False,True,True,100.0,100.0
+3,False,False,False,93.22071820114107,94.10448596039825
+4,False,False,False,99.78744826043182,99.0602975724354
+5,False,False,False,99.57489652086363,99.41827944960286
+6,False,True,True,100.0,100.0
+7,False,False,False,96.80053697281575,99.6643919901555
+8,False,True,True,100.0,100.0
+9,False,False,True,99.4630271842488,100.0
+10,False,False,False,98.56807249133013,99.9328783980311

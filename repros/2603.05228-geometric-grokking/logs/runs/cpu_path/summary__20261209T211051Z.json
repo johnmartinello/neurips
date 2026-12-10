@@ -1,0 +1,12 @@
+{
+ "planned": 10,
+ "skipped_complete": 2,
+ "ran": 8,
+ "completed": 8,
+ "failed": [],
+ "wall_s": 12163.2,
+ "profile": "cpu_path",
+ "workers": 1,
+ "time_utc": "2026-12-10T00:33:33+00:00",
+ "gpu": null
+}

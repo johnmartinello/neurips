@@ -1,0 +1,41 @@
+{
+ "schema": "gg-run/v1",
+ "status": "failed",
+ "run_id": "ours__sphere_bounded_wd0__uniform__s02__e2000",
+ "profile": "smoke",
+ "spec": {
+  "profile": "smoke",
+  "sub": "n4",
+  "run_id": "ours__sphere_bounded_wd0__uniform__s02__e2000",
+  "impl": "ours",
+  "condition": "sphere_bounded_wd0",
+  "norm": "sphere",
+  "head": "bounded",
+  "weight_decay": 0.0,
+  "attention": "uniform",
+  "seed": 2,
+  "epochs": 2000,
+  "lr": 0.0001,
+  "betas": [
+   0.9,
+   0.98
+  ],
+  "grid": "dense",
+  "dense_every": 5,
+  "determinism": "full",
+  "device": "cuda",
+  "out": "results/raw/smoke/n4/ours__sphere_bounded_wd0__uniform__s02__e2000.json",
+  "weights_out": "artifacts/weights/smoke/n4/ours__sphere_bounded_wd0__uniform__s02__e2000.safetensors"
+ },
+ "spec_sha256": "9f628e2fe0a69964adecc38363b121061ce3d218ba9386bc48e7ac71a6931cdd",
+ "started_utc": "2026-12-09T19:50:23+00:00",
+ "code_sha256": {
+  "common.py": "3bfb28dd9b1bdc860a3867858955bc63dd34b9f4dd02bdeb391da9b5b2f8c116",
+  "grokking.py": "3f544aa61c25b4c316ab94e638c96f69be624486da314424e9e4d961addf06bb",
+  "upstream_harness.py": "e70dc64d35f228b362af98f1bcb2838a224dbafa9144bbcc9173cd8a05906e9c",
+  "train_one.py": "5bbd8b9dbd4db7aed4de391a32038f5857e8f0d1d788630045c8324b90f3b3e2"
+ },
+ "determinism_requested": "full",
+ "ended_utc": "2026-12-09T19:50:27+00:00",
+ "error": "Traceback (most recent call last):\n  File \"/workspace/scripts/train_one.py\", line 49, in main\n    raise RuntimeError(\"spec requests CUDA but no GPU is visible (run the container with --gpus all)\")\nRuntimeError: spec requests CUDA but no GPU is visible (run the container with --gpus all)\n"
+}

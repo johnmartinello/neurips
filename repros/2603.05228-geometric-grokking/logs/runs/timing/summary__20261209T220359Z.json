@@ -1,0 +1,20 @@
+{
+ "planned": 30,
+ "skipped_complete": 0,
+ "ran": 30,
+ "completed": 30,
+ "failed": [],
+ "wall_s": 6117.4,
+ "profile": "timing",
+ "workers": 1,
+ "time_utc": "2026-12-09T23:45:56+00:00",
+ "gpu": {
+  "available": true,
+  "samples": 2961,
+  "max_memory_used_mib": 1304.0,
+  "memory_total_mib": 6141.0,
+  "mean_utilization_pct": 90.2,
+  "max_temperature_c": 61.0,
+  "median_sm_clock_mhz": 2010.0
+ }
+}

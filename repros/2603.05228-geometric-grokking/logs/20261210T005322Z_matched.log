@@ -1,0 +1,70 @@
+# step: matched
+# started_utc: 2026-12-10T00:53:22+00:00
+# command: python -u scripts/run_profile.py --profile matched
+# image: grokking-repro:2603.05228 sha256:c5cc743be4fb862176f2a73e2b46e171384e33942d11d2ed1c15b3cb94017363
+
+[2026-12-10T00:53:22+00:00] profile matched: 30 runs planned, 0 already complete, 30 to run with 1 worker(s)
+[2026-12-10T00:57:18+00:00] complete: ours__ln_wd1__learned__s01 attempt 1 in 236 s
+[2026-12-10T00:57:18+00:00] progress matched: 1/30 finished
+[2026-12-10T01:01:13+00:00] complete: ours__ln_wd1__learned__s02 attempt 1 in 236 s
+[2026-12-10T01:01:13+00:00] progress matched: 2/30 finished
+[2026-12-10T01:05:09+00:00] complete: ours__ln_wd1__learned__s03 attempt 1 in 235 s
+[2026-12-10T01:05:09+00:00] progress matched: 3/30 finished
+[2026-12-10T01:09:05+00:00] complete: ours__ln_wd1__learned__s04 attempt 1 in 236 s
+[2026-12-10T01:09:05+00:00] progress matched: 4/30 finished
+[2026-12-10T01:13:01+00:00] complete: ours__ln_wd1__learned__s05 attempt 1 in 236 s
+[2026-12-10T01:13:01+00:00] progress matched: 5/30 finished
+[2026-12-10T01:16:56+00:00] complete: ours__ln_wd1__learned__s06 attempt 1 in 235 s
+[2026-12-10T01:16:56+00:00] progress matched: 6/30 finished
+[2026-12-10T01:20:52+00:00] complete: ours__ln_wd1__learned__s07 attempt 1 in 236 s
+[2026-12-10T01:20:52+00:00] progress matched: 7/30 finished
+[2026-12-10T01:24:47+00:00] complete: ours__ln_wd1__learned__s08 attempt 1 in 235 s
+[2026-12-10T01:24:47+00:00] progress matched: 8/30 finished
+[2026-12-10T01:28:43+00:00] complete: ours__ln_wd1__learned__s09 attempt 1 in 236 s
+[2026-12-10T01:28:43+00:00] progress matched: 9/30 finished
+[2026-12-10T01:32:38+00:00] complete: ours__ln_wd1__learned__s10 attempt 1 in 235 s
+[2026-12-10T01:32:38+00:00] progress matched: 10/30 finished
+[2026-12-10T01:36:43+00:00] complete: ours__sphere_rawhead_wd1__learned__s01 attempt 1 in 245 s
+[2026-12-10T01:36:43+00:00] progress matched: 11/30 finished
+[2026-12-10T01:40:47+00:00] complete: ours__sphere_rawhead_wd1__learned__s02 attempt 1 in 244 s
+[2026-12-10T01:40:47+00:00] progress matched: 12/30 finished
+[2026-12-10T01:44:52+00:00] complete: ours__sphere_rawhead_wd1__learned__s03 attempt 1 in 245 s
+[2026-12-10T01:44:52+00:00] progress matched: 13/30 finished
+[2026-12-10T01:48:56+00:00] complete: ours__sphere_rawhead_wd1__learned__s04 attempt 1 in 245 s
+[2026-12-10T01:48:56+00:00] progress matched: 14/30 finished
+[2026-12-10T01:53:03+00:00] complete: ours__sphere_rawhead_wd1__learned__s05 attempt 1 in 246 s
+[2026-12-10T01:53:03+00:00] progress matched: 15/30 finished
+[2026-12-10T01:57:07+00:00] complete: ours__sphere_rawhead_wd1__learned__s06 attempt 1 in 245 s
+[2026-12-10T01:57:07+00:00] progress matched: 16/30 finished
+[2026-12-10T02:01:12+00:00] complete: ours__sphere_rawhead_wd1__learned__s07 attempt 1 in 245 s
+[2026-12-10T02:01:12+00:00] progress matched: 17/30 finished
+[2026-12-10T02:05:17+00:00] complete: ours__sphere_rawhead_wd1__learned__s08 attempt 1 in 245 s
+[2026-12-10T02:05:17+00:00] progress matched: 18/30 finished
+[2026-12-10T02:09:22+00:00] complete: ours__sphere_rawhead_wd1__learned__s09 attempt 1 in 245 s
+[2026-12-10T02:09:22+00:00] progress matched: 19/30 finished
+[2026-12-10T02:13:28+00:00] complete: ours__sphere_rawhead_wd1__learned__s10 attempt 1 in 246 s
+[2026-12-10T02:13:28+00:00] progress matched: 20/30 finished
+[2026-12-10T02:17:35+00:00] complete: ours__sphere_bounded_wd0__learned__s01 attempt 1 in 248 s
+[2026-12-10T02:17:35+00:00] progress matched: 21/30 finished
+[2026-12-10T02:21:43+00:00] complete: ours__sphere_bounded_wd0__learned__s02 attempt 1 in 248 s
+[2026-12-10T02:21:43+00:00] progress matched: 22/30 finished
+[2026-12-10T02:25:51+00:00] complete: ours__sphere_bounded_wd0__learned__s03 attempt 1 in 248 s
+[2026-12-10T02:25:51+00:00] progress matched: 23/30 finished
+[2026-12-10T02:29:59+00:00] complete: ours__sphere_bounded_wd0__learned__s04 attempt 1 in 248 s
+[2026-12-10T02:29:59+00:00] progress matched: 24/30 finished
+[2026-12-10T02:34:08+00:00] complete: ours__sphere_bounded_wd0__learned__s05 attempt 1 in 248 s
+[2026-12-10T02:34:08+00:00] progress matched: 25/30 finished
+[2026-12-10T02:38:16+00:00] complete: ours__sphere_bounded_wd0__learned__s06 attempt 1 in 248 s
+[2026-12-10T02:38:16+00:00] progress matched: 26/30 finished
+[2026-12-10T02:42:24+00:00] complete: ours__sphere_bounded_wd0__learned__s07 attempt 1 in 248 s
+[2026-12-10T02:42:24+00:00] progress matched: 27/30 finished
+[2026-12-10T02:46:32+00:00] complete: ours__sphere_bounded_wd0__learned__s08 attempt 1 in 248 s
+[2026-12-10T02:46:32+00:00] progress matched: 28/30 finished
+[2026-12-10T02:50:40+00:00] complete: ours__sphere_bounded_wd0__learned__s09 attempt 1 in 248 s
+[2026-12-10T02:50:40+00:00] progress matched: 29/30 finished
+[2026-12-10T02:54:47+00:00] complete: ours__sphere_bounded_wd0__learned__s10 attempt 1 in 246 s
+[2026-12-10T02:54:47+00:00] progress matched: 30/30 finished
+[2026-12-10T02:54:47+00:00] profile matched summary: {"planned": 30, "skipped_complete": 0, "completed": 30, "failed": [], "wall_s": 7285.4}
+
+# exit_code: 0
+# elapsed_seconds: 7285.7

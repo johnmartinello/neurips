@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reproduction: The Geometric Inductive Bias of Grokking (arXiv:2603.05228), Table 3</title>
+<style>
+body{font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:1100px;margin:0 auto;padding:18px;color:#1d1d1f;background:#fbfaf7}
+h1{font-size:24px;margin:0 0 4px} h2{font-size:18px;margin-top:26px} table{border-collapse:collapse;width:100%;font-size:14px;background:#fff}
+td,th{border:1px solid #e4e1da;padding:5px 8px;text-align:left} th{background:#f4f2ec} .verdict{display:inline-block;padding:3px 12px;border-radius:999px;background:#1d1d1f;color:#fff;font-weight:600}
+figure{margin:16px 0;background:#fff;border:1px solid #e4e1da;border-radius:8px;padding:8px} figure img{width:100%;height:auto} figcaption{font-size:13px;color:#6b6b70}
+code{background:#f1efe9;padding:0 3px;border-radius:3px} a{color:#3a6b4c}
+</style></head><body>
+<h1>Reproduction: <em>The Geometric Inductive Bias of Grokking</em> — Table 3 (Uniform Attention Ablation)</h1>
+<p><a href="https://arxiv.org/abs/2603.05228v3">arXiv:2603.05228v3</a> · <a href="https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/resolve/main/data/p/2603.05228.json">official claim card</a> ·
+NeurIPS 2026 ML Intern Reproductions. Full details: <code>README.md</code>, <code>PROTOCOL.md</code>, <code>results/summary_report.md</code>.</p>
+<p>Verdict: <span class="verdict">verified</span></p><ul><li>LayerNorm, lambda=1 (code-faithful head) and lambda=0 rows are C1-consistent; C2 equivalence passed; C4 supported for LayerNorm; lambda=1 row not nondeterminism-sensitive (P7)</li></ul>
+<h2>Table 3: paper vs. reproduction</h2>
+<p>per-seed peak held-out test accuracy over the authors&#x27; 21-checkpoint grid (epoch % 1000 == 0 or 19999), 20,000 epochs; success = exactly 8939/8939 at some checkpoint. Our numbers come from running the authors' unmodified notebook code (seeds 1–10).</p>
+<table><tr><th>Row (paper label)</th><th>Paper mean peak</th><th>Paper seeds at 100%</th><th>Ours mean peak [95% CI]</th><th>Ours seeds at 100%</th><th>C1 consistent</th><th>Ours, seeds 11–40</th></tr>
+<tr><td>LayerNorm Baseline (WD=1.0)</td><td>100.00%</td><td>10/10</td><td>100.00% [100.00, 100.00]</td><td>9/10</td><td>yes</td><td>28/30</td></tr><tr><td>Bounded Sphere (lambda=1.0)</td><td>97.65%</td><td>6/10</td><td>98.73% [97.33, 99.76]</td><td>3/10</td><td>yes</td><td>7/30</td></tr><tr><td>Bounded Sphere (lambda=0.0)</td><td>100.00%</td><td>10/10</td><td>100.00% [100.00, 100.00]</td><td>10/10</td><td>yes</td><td>30/30</td></tr></table>
+<h2>Additional pre-registered checks</h2>
+<ul><li>Uniform attention reached 99% test accuracy earlier than the same model with learned attention (C4): {&quot;ln_wd1&quot;: &quot;10/10&quot;, &quot;sphere_rawhead_wd1&quot;: &quot;6/10&quot;, &quot;sphere_bounded_wd0&quot;: &quot;6/10&quot;}</li>
+<li>Test accuracy started rising before training accuracy reached 99% (C5): {&quot;ln_wd1&quot;: &quot;0/10&quot;, &quot;sphere_rawhead_wd1&quot;: &quot;10/10&quot;, &quot;sphere_bounded_wd0&quot;: &quot;10/10&quot;}</li>
+<li>Which output head explains the λ=1 failures (C3): <code>paper_attribution_stands</code></li></ul>
+<h2>Figures</h2><figure><img src="results/figures/figure2_comparison.png" alt="Figure 2 (seed 2): the paper&#x27;s panels, our run of the authors&#x27; code on the same 1,000-epoch grid, and our 5-epoch aligned curves" loading="lazy"><figcaption>Figure 2 (seed 2): the paper&#x27;s panels, our run of the authors&#x27; code on the same 1,000-epoch grid, and our 5-epoch aligned curves</figcaption></figure><figure><img src="results/figures/table3_peaks.png" alt="Table 3: per-seed peak test accuracy, seeds 1–10 and 11–40" loading="lazy"><figcaption>Table 3: per-seed peak test accuracy, seeds 1–10 and 11–40</figcaption></figure><figure><img src="results/figures/uniform_vs_learned.png" alt="Matched control: the same models with learned attention" loading="lazy"><figcaption>Matched control: the same models with learned attention</figcaption></figure><figure><img src="results/figures/onset_vs_train99.png" alt="When does test accuracy start rising, relative to memorising the training set?" loading="lazy"><figcaption>When does test accuracy start rising, relative to memorising the training set?</figcaption></figure><figure><img src="results/figures/heads_factorial.png" alt="λ=1 failures: output head × weight decay" loading="lazy"><figcaption>λ=1 failures: output head × weight decay</figcaption></figure><figure><img src="results/figures/extended_success.png" alt="Success rates with 95% intervals" loading="lazy"><figcaption>Success rates with 95% intervals</figcaption></figure><figure><img src="results/figures/uniform_curves_all_seeds.png" alt="All uniform-attention curves (5-epoch grid)" loading="lazy"><figcaption>All uniform-attention curves (5-epoch grid)</figcaption></figure><figure><img src="results/figures/ln_learned_100k.png" alt="LayerNorm with learned attention, extended to 100k epochs" loading="lazy"><figcaption>LayerNorm with learned attention, extended to 100k epochs</figcaption></figure>
+<h2>Reproduce</h2>
+<pre><code>docker build -f env/Dockerfile -t grokking-repro:2603.05228 .
+python scripts/run_all.py --profile full</code></pre>
+<p>Hardware: 1x NVIDIA RTX 1000 Ada Generation Laptop GPU (sm_89) via Docker Desktop/WSL2; torch 2.15.0+cu132 CUDA 13.2. Training time (sum of runs): 1039.7 min.</p>
+</body></html>

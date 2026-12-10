@@ -1,0 +1,205 @@
+{
+  "time_utc": "2026-12-10T14:05:14+00:00",
+  "criterion": "data and initial weights identical; per-step training loss max relative difference <= 1e-06 over 200 steps (CPU)",
+  "seed": 1,
+  "steps": 200,
+  "env": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+    "torch": "2.15.0+cu132",
+    "torch_cuda": "13.2",
+    "numpy": "2.5.5",
+    "num_threads": 14,
+    "device": "cpu",
+    "cudnn": 92600
+  },
+  "conditions": [
+    {
+      "condition": "ln_wd1",
+      "upstream_model_type": "layernorm",
+      "norm": "layernorm",
+      "head": "raw",
+      "weight_decay": 1.0,
+      "seed": 1,
+      "steps": 200,
+      "data_identical": true,
+      "param_names_identical": true,
+      "init_identical": true,
+      "loss_steps_compared": 200,
+      "max_rel_loss_diff": 0.0,
+      "final_weights_max_abs_diff": 0.0,
+      "final_weights_bitwise_identical": true,
+      "test_correct_upstream_epochs": [
+        0,
+        199
+      ],
+      "test_correct_upstream": [
+        66,
+        38
+      ],
+      "test_correct_ours": [
+        66,
+        38
+      ],
+      "upstream_seconds": 11.7,
+      "ours_seconds": 17.5,
+      "passed": true
+    },
+    {
+      "condition": "sphere_rawhead_wd1",
+      "upstream_model_type": "spherical_wd",
+      "norm": "sphere",
+      "head": "raw",
+      "weight_decay": 1.0,
+      "seed": 1,
+      "steps": 200,
+      "data_identical": true,
+      "param_names_identical": true,
+      "init_identical": true,
+      "loss_steps_compared": 200,
+      "max_rel_loss_diff": 0.0,
+      "final_weights_max_abs_diff": 0.0,
+      "final_weights_bitwise_identical": true,
+      "test_correct_upstream_epochs": [
+        0,
+        199
+      ],
+      "test_correct_upstream": [
+        74,
+        30
+      ],
+      "test_correct_ours": [
+        74,
+        30
+      ],
+      "upstream_seconds": 11.5,
+      "ours_seconds": 11.2,
+      "passed": true
+    },
+    {
+      "condition": "sphere_bounded_wd0",
+      "upstream_model_type": "spherical_nowd",
+      "norm": "sphere",
+      "head": "bounded",
+      "weight_decay": 0.0,
+      "seed": 1,
+      "steps": 200,
+      "data_identical": true,
+      "param_names_identical": true,
+      "init_identical": true,
+      "loss_steps_compared": 200,
+      "max_rel_loss_diff": 0.0,
+      "final_weights_max_abs_diff": 0.0,
+      "final_weights_bitwise_identical": true,
+      "test_correct_upstream_epochs": [
+        0,
+        199
+      ],
+      "test_correct_upstream": [
+        74,
+        33
+      ],
+      "test_correct_ours": [
+        74,
+        33
+      ],
+      "upstream_seconds": 12.2,
+      "ours_seconds": 10.9,
+      "passed": true
+    },
+    {
+      "condition": "sphere_bounded_wd1",
+      "upstream_model_type": "spherical_nowd",
+      "norm": "sphere",
+      "head": "bounded",
+      "weight_decay": 1.0,
+      "seed": 1,
+      "steps": 200,
+      "data_identical": true,
+      "param_names_identical": true,
+      "init_identical": true,
+      "loss_steps_compared": 200,
+      "max_rel_loss_diff": 0.0,
+      "final_weights_max_abs_diff": 0.0,
+      "final_weights_bitwise_identical": true,
+      "test_correct_upstream_epochs": [
+        0,
+        199
+      ],
+      "test_correct_upstream": [
+        74,
+        33
+      ],
+      "test_correct_ours": [
+        74,
+        33
+      ],
+      "upstream_seconds": 11.4,
+      "ours_seconds": 10.9,
+      "passed": true
+    },
+    {
+      "condition": "sphere_rawhead_wd0",
+      "upstream_model_type": "spherical_wd",
+      "norm": "sphere",
+      "head": "raw",
+      "weight_decay": 0.0,
+      "seed": 1,
+      "steps": 200,
+      "data_identical": true,
+      "param_names_identical": true,
+      "init_identical": true,
+      "loss_steps_compared": 200,
+      "max_rel_loss_diff": 0.0,
+      "final_weights_max_abs_diff": 0.0,
+      "final_weights_bitwise_identical": true,
+      "test_correct_upstream_epochs": [
+        0,
+        199
+      ],
+      "test_correct_upstream": [
+        74,
+        30
+      ],
+      "test_correct_ours": [
+        74,
+        30
+      ],
+      "upstream_seconds": 11.4,
+      "ours_seconds": 11.8,
+      "passed": true
+    },
+    {
+      "condition": "nonorm_wd1",
+      "upstream_model_type": "no_norm",
+      "norm": "none",
+      "head": "raw",
+      "weight_decay": 1.0,
+      "seed": 1,
+      "steps": 200,
+      "data_identical": true,
+      "param_names_identical": true,
+      "init_identical": true,
+      "loss_steps_compared": 200,
+      "max_rel_loss_diff": 0.0,
+      "final_weights_max_abs_diff": 0.0,
+      "final_weights_bitwise_identical": true,
+      "test_correct_upstream_epochs": [
+        0,
+        199
+      ],
+      "test_correct_upstream": [
+        66,
+        44
+      ],
+      "test_correct_ours": [
+        66,
+        44
+      ],
+      "upstream_seconds": 9.6,
+      "ours_seconds": 10.2,
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}

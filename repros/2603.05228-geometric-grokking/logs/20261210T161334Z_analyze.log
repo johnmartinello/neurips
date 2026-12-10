@@ -1,0 +1,15 @@
+# step: analyze
+# started_utc: 2026-12-10T16:13:34+00:00
+# command: docker run --rm --init --name gg-analyze-20261210t161334z -e GG_IMAGE=grokking-repro:2603.05228 -e GG_IMAGE_ID=sha256:c5cc743be4fb862176f2a73e2b46e171384e33942d11d2ed1c15b3cb94017363 -v <REPRO_DIR>:/workspace -w /workspace grokking-repro:2603.05228 python -u scripts/run_profile.py --profile analyze
+# image: grokking-repro:2603.05228 sha256:c5cc743be4fb862176f2a73e2b46e171384e33942d11d2ed1c15b3cb94017363
+
+[2026-12-10T16:13:35+00:00] $ /usr/local/bin/python /workspace/scripts/fetch_paper_figures.py
+paper figures already present
+[2026-12-10T16:13:35+00:00] exit 0: /usr/local/bin/python /workspace/scripts/fetch_paper_figures.py
+[2026-12-10T16:13:35+00:00] $ /usr/local/bin/python /workspace/scripts/analyze.py
+[2026-12-10T16:13:39+00:00] records: P2=40, P5=30, P3=20, P4=30, P7a=9, P7b=10, P6=90, ext100k=10, P8=10
+[2026-12-10T16:13:56+00:00] verdict: verified (complete=True); figures: 9
+[2026-12-10T16:13:57+00:00] exit 0: /usr/local/bin/python /workspace/scripts/analyze.py
+
+# exit_code: 0
+# elapsed_seconds: 22.7

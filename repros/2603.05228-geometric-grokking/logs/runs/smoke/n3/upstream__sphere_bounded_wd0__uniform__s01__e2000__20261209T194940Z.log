@@ -1,0 +1,15 @@
+# run: upstream__sphere_bounded_wd0__uniform__s01__e2000
+# profile: smoke/n3
+# attempt: 2
+# started_utc: 2026-12-09T19:49:40+00:00
+# spec: {"attention": "uniform", "betas": [0.9, 0.98], "condition": "sphere_bounded_wd0", "dense_every": 5, "determinism": "full", "device": "cuda", "epochs": 2000, "grid": "faithful", "head": "bounded", "impl": "upstream", "lr": 0.0001, "norm": "sphere", "out": "results/raw/smoke/n3/upstream__sphere_bounded_wd0__uniform__s01__e2000.json", "profile": "smoke", "run_id": "upstream__sphere_bounded_wd0__uniform__s01__e2000", "seed": 1, "sub": "n3", "upstream_log_every": 100, "weight_decay": 0.0, "weights_out": "artifacts/weights/smoke/n3/upstream__sphere_bounded_wd0__uniform__s01__e2000.safetensors"}
+
+Traceback (most recent call last):
+  File "/workspace/scripts/train_one.py", line 49, in main
+    raise RuntimeError("spec requests CUDA but no GPU is visible (run the container with --gpus all)")
+RuntimeError: spec requests CUDA but no GPU is visible (run the container with --gpus all)
+
+[2026-12-09T19:49:44+00:00] FAILED: upstream__sphere_bounded_wd0__uniform__s01__e2000 (record: results/raw/smoke/n3/failed/upstream__sphere_bounded_wd0__uniform__s01__e2000__20261209T194944Z.json)
+
+# exit_code: 1
+# elapsed_seconds: 4.6

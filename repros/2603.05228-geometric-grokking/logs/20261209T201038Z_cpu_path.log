@@ -1,0 +1,10 @@
+# step: cpu_path
+# started_utc: 2026-12-09T20:10:38+00:00
+# command: docker run --rm --init --name gg-cpu-path-20261209t201038z -e GG_IMAGE=grokking-repro:2603.05228 -e GG_IMAGE_ID=sha256:c5cc743be4fb862176f2a73e2b46e171384e33942d11d2ed1c15b3cb94017363 -v <REPRO_DIR>:/workspace -w /workspace grokking-repro:2603.05228 python -u scripts/run_profile.py --profile cpu_path
+# image: grokking-repro:2603.05228 sha256:c5cc743be4fb862176f2a73e2b46e171384e33942d11d2ed1c15b3cb94017363
+
+[2026-12-09T20:10:39+00:00] profile cpu_path: 10 runs planned, 0 already complete, 10 to run with 1 worker(s)
+[2026-12-09T20:36:57+00:00] complete: upstream__sphere_rawhead_wd1__uniform__s01 attempt 1 in 1578 s
+[2026-12-09T20:36:57+00:00] progress cpu_path: 1/10 finished
+[2026-12-09T21:02:36+00:00] complete: upstream__sphere_rawhead_wd1__uniform__s02 attempt 1 in 1539 s
+[2026-12-09T21:02:36+00:00] progress cpu_path: 2/10 finished

@@ -1,0 +1,32 @@
+# run: ours__sphere_bounded_wd0__learned__s09
+# profile: matched
+# attempt: 1
+# started_utc: 2026-12-10T02:46:32+00:00
+# spec: {"attention": "learned", "betas": [0.9, 0.98], "condition": "sphere_bounded_wd0", "dense_every": 5, "determinism": "full", "device": "cuda", "epochs": 20000, "grid": "dense", "head": "bounded", "impl": "ours", "lr": 0.0001, "norm": "sphere", "out": "results/raw/matched/ours__sphere_bounded_wd0__learned__s09.json", "profile": "matched", "run_id": "ours__sphere_bounded_wd0__learned__s09", "seed": 9, "sub": null, "weight_decay": 0.0, "weights_out": "artifacts/weights/matched/ours__sphere_bounded_wd0__learned__s09.safetensors"}
+
+[2026-12-10T02:46:36+00:00] ours: sphere_bounded_wd0 attention=learned seed=9 epochs=20000 grid=dense (4001 evaluations) device=cuda
+[2026-12-10T02:46:36+00:00] epoch=0 train_pre=0.0107 train=0.0107 test=0.0081 train_loss=5.106 test_loss=5.121 elapsed_s=0.3
+[2026-12-10T02:46:49+00:00] epoch=1000 train_pre=0.5543 train=0.5496 test=0.0083 train_loss=2.425 test_loss=5.672 elapsed_s=13.2
+[2026-12-10T02:47:01+00:00] epoch=2000 train_pre=0.9948 train=0.9943 test=0.5681 train_loss=0.645 test_loss=1.721 elapsed_s=25.4
+[2026-12-10T02:47:13+00:00] epoch=3000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.1533 test_loss=0.2087 elapsed_s=37.5
+[2026-12-10T02:47:25+00:00] epoch=4000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.1012 test_loss=0.1262 elapsed_s=49.6
+[2026-12-10T02:47:38+00:00] epoch=5000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.06408 test_loss=0.07632 elapsed_s=61.9
+[2026-12-10T02:47:50+00:00] epoch=6000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.04603 test_loss=0.05335 elapsed_s=74.0
+[2026-12-10T02:48:02+00:00] epoch=7000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.04039 test_loss=0.0458 elapsed_s=86.3
+[2026-12-10T02:48:14+00:00] epoch=8000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.03792 test_loss=0.04264 elapsed_s=98.4
+[2026-12-10T02:48:26+00:00] epoch=9000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.0362 test_loss=0.04049 elapsed_s=110.5
+[2026-12-10T02:48:38+00:00] epoch=10000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.03553 test_loss=0.0396 elapsed_s=122.6
+[2026-12-10T02:48:51+00:00] epoch=11000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.03274 test_loss=0.03653 elapsed_s=134.9
+[2026-12-10T02:49:03+00:00] epoch=12000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.03097 test_loss=0.03433 elapsed_s=147.1
+[2026-12-10T02:49:15+00:00] epoch=13000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.02937 test_loss=0.03257 elapsed_s=159.2
+[2026-12-10T02:49:27+00:00] epoch=14000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.02861 test_loss=0.03177 elapsed_s=171.3
+[2026-12-10T02:49:39+00:00] epoch=15000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.02734 test_loss=0.03037 elapsed_s=183.4
+[2026-12-10T02:49:51+00:00] epoch=16000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.02697 test_loss=0.03002 elapsed_s=195.6
+[2026-12-10T02:50:03+00:00] epoch=17000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.02655 test_loss=0.02969 elapsed_s=207.6
+[2026-12-10T02:50:15+00:00] epoch=18000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.0249 test_loss=0.02788 elapsed_s=219.7
+[2026-12-10T02:50:27+00:00] epoch=19000 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.02403 test_loss=0.027 elapsed_s=231.8
+[2026-12-10T02:50:40+00:00] epoch=19999 train_pre=1.0000 train=1.0000 test=1.0000 train_loss=0.02316 test_loss=0.02605 elapsed_s=243.9
+[2026-12-10T02:50:40+00:00] complete: ours__sphere_bounded_wd0__learned__s09 -> results/raw/matched/ours__sphere_bounded_wd0__learned__s09.json (243.9 s)
+
+# exit_code: 0
+# elapsed_seconds: 248.2

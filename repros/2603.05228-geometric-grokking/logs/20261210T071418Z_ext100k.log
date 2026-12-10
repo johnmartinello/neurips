@@ -1,0 +1,30 @@
+# step: ext100k
+# started_utc: 2026-12-10T07:14:18+00:00
+# command: python -u scripts/run_profile.py --profile ext100k
+# image: grokking-repro:2603.05228 sha256:c5cc743be4fb862176f2a73e2b46e171384e33942d11d2ed1c15b3cb94017363
+
+[2026-12-10T07:14:19+00:00] profile ext100k: 10 runs planned, 0 already complete, 10 to run with 1 worker(s)
+[2026-12-10T07:26:03+00:00] complete: ours__ln_wd1__learned__s01__e100000 attempt 1 in 705 s
+[2026-12-10T07:26:03+00:00] progress ext100k: 1/10 finished
+[2026-12-10T07:37:05+00:00] complete: ours__ln_wd1__learned__s02__e100000 attempt 1 in 661 s
+[2026-12-10T07:37:05+00:00] progress ext100k: 2/10 finished
+[2026-12-10T07:50:38+00:00] complete: ours__ln_wd1__learned__s03__e100000 attempt 1 in 813 s
+[2026-12-10T07:50:38+00:00] progress ext100k: 3/10 finished
+[2026-12-10T08:00:43+00:00] complete: ours__ln_wd1__learned__s04__e100000 attempt 1 in 606 s
+[2026-12-10T08:00:43+00:00] progress ext100k: 4/10 finished
+[2026-12-10T08:19:01+00:00] complete: ours__ln_wd1__learned__s05__e100000 attempt 1 in 1097 s
+[2026-12-10T08:19:01+00:00] progress ext100k: 5/10 finished
+[2026-12-10T08:37:17+00:00] complete: ours__ln_wd1__learned__s06__e100000 attempt 1 in 1097 s
+[2026-12-10T08:37:17+00:00] progress ext100k: 6/10 finished
+[2026-12-10T08:54:07+00:00] complete: ours__ln_wd1__learned__s07__e100000 attempt 1 in 1009 s
+[2026-12-10T08:54:07+00:00] progress ext100k: 7/10 finished
+[2026-12-10T09:03:40+00:00] complete: ours__ln_wd1__learned__s08__e100000 attempt 1 in 573 s
+[2026-12-10T09:03:40+00:00] progress ext100k: 8/10 finished
+[2026-12-10T09:20:18+00:00] complete: ours__ln_wd1__learned__s09__e100000 attempt 1 in 998 s
+[2026-12-10T09:20:18+00:00] progress ext100k: 9/10 finished
+[2026-12-10T09:38:34+00:00] complete: ours__ln_wd1__learned__s10__e100000 attempt 1 in 1096 s
+[2026-12-10T09:38:34+00:00] progress ext100k: 10/10 finished
+[2026-12-10T09:38:34+00:00] profile ext100k summary: {"planned": 10, "skipped_complete": 0, "completed": 10, "failed": [], "wall_s": 8656.4}
+
+# exit_code: 0
+# elapsed_seconds: 8657.3

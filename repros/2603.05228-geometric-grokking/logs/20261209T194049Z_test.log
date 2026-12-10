@@ -1,0 +1,39 @@
+# step: test
+# started_utc: 2026-12-09T19:40:49+00:00
+# command: docker run --rm --init --name gg-test-20261209t194049z -e GG_IMAGE=grokking-repro:2603.05228 -e GG_IMAGE_ID=sha256:c5cc743be4fb862176f2a73e2b46e171384e33942d11d2ed1c15b3cb94017363 -v <REPRO_DIR>:/workspace -w /workspace grokking-repro:2603.05228 python -u scripts/run_profile.py --profile test
+# image: grokking-repro:2603.05228 sha256:c5cc743be4fb862176f2a73e2b46e171384e33942d11d2ed1c15b3cb94017363
+
+[2026-12-09T19:40:50+00:00] $ /usr/local/bin/python -m pytest -q -p no:cacheprovider tests
+......................................E................                  [100%]
+==================================== ERRORS ====================================
+______________________ ERROR at setup of test_rise_onset _______________________
+file /workspace/scripts/metrics.py, line 21
+  def test_rise_onset(epochs: Sequence[int], acc: Sequence[float], min_acc: float = 0.10, gain: float = 0.05,
+E       fixture 'epochs' not found
+>       available fixtures: capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, subtests, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory, upstream_ns
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/scripts/metrics.py:21
+=============================== warnings summary ===============================
+tests/test_data_model.py::test_sphere_projection_has_unit_norm_and_bounded_head_is_within_tau
+  /workspace/tests/test_data_model.py:76: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+  Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+    assert float(logits.abs().max()) <= 10.0 + 1e-5
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+ERROR tests/test_metrics_verdict.py::test_rise_onset
+54 passed, 1 warning, 1 error in 17.55s
+[2026-12-09T19:41:09+00:00] exit 1: /usr/local/bin/python -m pytest -q
+[2026-12-09T19:41:09+00:00] $ /usr/local/bin/python /workspace/scripts/check_equivalence.py --steps 200 --seed 1 --out results/equivalence_report.json
+[2026-12-09T19:41:36+00:00] equivalence ln_wd1: passed=True init_identical=True max_rel_loss_diff=0 final_weights_bitwise=True
+[2026-12-09T19:41:59+00:00] equivalence sphere_rawhead_wd1: passed=True init_identical=True max_rel_loss_diff=0 final_weights_bitwise=True
+[2026-12-09T19:42:23+00:00] equivalence sphere_bounded_wd0: passed=True init_identical=True max_rel_loss_diff=0 final_weights_bitwise=True
+[2026-12-09T19:42:47+00:00] equivalence sphere_bounded_wd1: passed=True init_identical=True max_rel_loss_diff=0 final_weights_bitwise=True
+[2026-12-09T19:43:13+00:00] equivalence sphere_rawhead_wd0: passed=True init_identical=True max_rel_loss_diff=0 final_weights_bitwise=True
+[2026-12-09T19:43:33+00:00] equivalence nonorm_wd1: passed=True init_identical=True max_rel_loss_diff=0 final_weights_bitwise=True
+[2026-12-09T19:43:33+00:00] equivalence all_passed=True -> results/equivalence_report.json
+[2026-12-09T19:43:33+00:00] exit 0: /usr/local/bin/python /workspace/scripts/check_equivalence.py --steps 200
+
+# exit_code: 1
+# elapsed_seconds: 164.1

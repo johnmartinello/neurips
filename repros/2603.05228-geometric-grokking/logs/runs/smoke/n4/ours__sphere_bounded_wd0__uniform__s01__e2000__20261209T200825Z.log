@@ -1,0 +1,14 @@
+# run: ours__sphere_bounded_wd0__uniform__s01__e2000
+# profile: smoke/n4
+# attempt: 1
+# started_utc: 2026-12-09T20:08:25+00:00
+# spec: {"attention": "uniform", "betas": [0.9, 0.98], "condition": "sphere_bounded_wd0", "dense_every": 5, "determinism": "full", "device": "cuda", "epochs": 2000, "grid": "dense", "head": "bounded", "impl": "ours", "lr": 0.0001, "norm": "sphere", "out": "results/raw/smoke/n4/ours__sphere_bounded_wd0__uniform__s01__e2000.json", "profile": "smoke", "run_id": "ours__sphere_bounded_wd0__uniform__s01__e2000", "seed": 1, "sub": "n4", "weight_decay": 0.0, "weights_out": "artifacts/weights/smoke/n4/ours__sphere_bounded_wd0__uniform__s01__e2000.safetensors"}
+
+[2026-12-09T20:08:28+00:00] ours: sphere_bounded_wd0 attention=uniform seed=1 epochs=2000 grid=dense (401 evaluations) device=cuda
+[2026-12-09T20:08:29+00:00] epoch=0 train_pre=0.0099 train=0.0097 test=0.0083 train_loss=5.078 test_loss=5.065 elapsed_s=0.9
+[2026-12-09T20:09:19+00:00] epoch=1000 train_pre=0.4658 train=0.4648 test=0.0758 train_loss=2.542 test_loss=4.864 elapsed_s=50.1
+[2026-12-09T20:10:02+00:00] epoch=1999 train_pre=0.9969 train=0.9969 test=0.8748 train_loss=0.5024 test_loss=0.9031 elapsed_s=93.7
+[2026-12-09T20:10:02+00:00] complete: ours__sphere_bounded_wd0__uniform__s01__e2000 -> results/raw/smoke/n4/ours__sphere_bounded_wd0__uniform__s01__e2000.json (93.7 s)
+
+# exit_code: 0
+# elapsed_seconds: 98.3

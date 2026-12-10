@@ -1,0 +1,46 @@
+# step: faithful
+# started_utc: 2026-12-09T20:10:38+00:00
+# command: docker run --rm --init --name gg-faithful-20261209t201038z -e GG_IMAGE=grokking-repro:2603.05228 -e GG_IMAGE_ID=sha256:c5cc743be4fb862176f2a73e2b46e171384e33942d11d2ed1c15b3cb94017363 --gpus all -v <REPRO_DIR>:/workspace -w /workspace grokking-repro:2603.05228 python -u scripts/run_profile.py --profile faithful
+# image: grokking-repro:2603.05228 sha256:c5cc743be4fb862176f2a73e2b46e171384e33942d11d2ed1c15b3cb94017363
+
+[2026-12-09T20:10:39+00:00] profile faithful: 40 runs planned, 0 already complete, 40 to run with 1 worker(s)
+[2026-12-09T20:13:23+00:00] complete: upstream__ln_wd1__uniform__s01 attempt 1 in 164 s
+[2026-12-09T20:13:23+00:00] progress faithful: 1/40 finished
+[2026-12-09T20:16:10+00:00] complete: upstream__ln_wd1__uniform__s02 attempt 1 in 168 s
+[2026-12-09T20:16:10+00:00] progress faithful: 2/40 finished
+[2026-12-09T20:19:00+00:00] complete: upstream__ln_wd1__uniform__s03 attempt 1 in 169 s
+[2026-12-09T20:19:00+00:00] progress faithful: 3/40 finished
+[2026-12-09T20:21:51+00:00] complete: upstream__ln_wd1__uniform__s04 attempt 1 in 171 s
+[2026-12-09T20:21:51+00:00] progress faithful: 4/40 finished
+[2026-12-09T20:24:45+00:00] complete: upstream__ln_wd1__uniform__s05 attempt 1 in 175 s
+[2026-12-09T20:24:45+00:00] progress faithful: 5/40 finished
+[2026-12-09T20:27:43+00:00] complete: upstream__ln_wd1__uniform__s06 attempt 1 in 178 s
+[2026-12-09T20:27:43+00:00] progress faithful: 6/40 finished
+[2026-12-09T20:30:34+00:00] complete: upstream__ln_wd1__uniform__s07 attempt 1 in 171 s
+[2026-12-09T20:30:34+00:00] progress faithful: 7/40 finished
+[2026-12-09T20:33:27+00:00] complete: upstream__ln_wd1__uniform__s08 attempt 1 in 172 s
+[2026-12-09T20:33:27+00:00] progress faithful: 8/40 finished
+[2026-12-09T20:36:20+00:00] complete: upstream__ln_wd1__uniform__s09 attempt 1 in 174 s
+[2026-12-09T20:36:20+00:00] progress faithful: 9/40 finished
+[2026-12-09T20:39:14+00:00] complete: upstream__ln_wd1__uniform__s10 attempt 1 in 173 s
+[2026-12-09T20:39:14+00:00] progress faithful: 10/40 finished
+[2026-12-09T20:42:27+00:00] complete: upstream__sphere_rawhead_wd1__uniform__s01 attempt 1 in 194 s
+[2026-12-09T20:42:27+00:00] progress faithful: 11/40 finished
+[2026-12-09T20:45:32+00:00] complete: upstream__sphere_rawhead_wd1__uniform__s02 attempt 1 in 184 s
+[2026-12-09T20:45:32+00:00] progress faithful: 12/40 finished
+[2026-12-09T20:48:34+00:00] complete: upstream__sphere_rawhead_wd1__uniform__s03 attempt 1 in 182 s
+[2026-12-09T20:48:34+00:00] progress faithful: 13/40 finished
+[2026-12-09T20:51:38+00:00] complete: upstream__sphere_rawhead_wd1__uniform__s04 attempt 1 in 184 s
+[2026-12-09T20:51:38+00:00] progress faithful: 14/40 finished
+[2026-12-09T20:54:42+00:00] complete: upstream__sphere_rawhead_wd1__uniform__s05 attempt 1 in 184 s
+[2026-12-09T20:54:42+00:00] progress faithful: 15/40 finished
+[2026-12-09T20:57:47+00:00] complete: upstream__sphere_rawhead_wd1__uniform__s06 attempt 1 in 185 s
+[2026-12-09T20:57:47+00:00] progress faithful: 16/40 finished
+[2026-12-09T21:00:51+00:00] complete: upstream__sphere_rawhead_wd1__uniform__s07 attempt 1 in 184 s
+[2026-12-09T21:00:51+00:00] progress faithful: 17/40 finished
+[2026-12-09T21:03:57+00:00] complete: upstream__sphere_rawhead_wd1__uniform__s08 attempt 1 in 185 s
+[2026-12-09T21:03:57+00:00] progress faithful: 18/40 finished
+[2026-12-09T21:07:06+00:00] complete: upstream__sphere_rawhead_wd1__uniform__s09 attempt 1 in 190 s
+[2026-12-09T21:07:06+00:00] progress faithful: 19/40 finished
+[2026-12-09T21:10:17+00:00] complete: upstream__sphere_rawhead_wd1__uniform__s10 attempt 1 in 191 s
+[2026-12-09T21:10:17+00:00] progress faithful: 20/40 finished

@@ -1,0 +1,7 @@
+# run: upstream__sphere_rawhead_wd1__uniform__s03
+# profile: cpu_path
+# attempt: 1
+# started_utc: 2026-12-09T21:02:36+00:00
+# spec: {"attention": "uniform", "betas": [0.9, 0.98], "condition": "sphere_rawhead_wd1", "dense_every": 5, "determinism": "full", "device": "cpu", "epochs": 20000, "grid": "faithful", "head": "raw", "impl": "upstream", "lr": 0.0001, "norm": "sphere", "out": "results/raw/cpu_path/upstream__sphere_rawhead_wd1__uniform__s03.json", "profile": "cpu_path", "run_id": "upstream__sphere_rawhead_wd1__uniform__s03", "seed": 3, "sub": null, "threads": 8, "weight_decay": 1.0, "weights_out": "artifacts/weights/cpu_path/upstream__sphere_rawhead_wd1__uniform__s03.safetensors"}
+
+[2026-12-09T21:02:41+00:00] upstream: sphere_rawhead_wd1 (model_type=spherical_wd, weight_decay=1.0) seed=3 epochs=20000 LOG_EVERY=1000 device=cpu

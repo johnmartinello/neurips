@@ -1,0 +1,7 @@
+# run: upstream__sphere_bounded_wd0__uniform__s01
+# profile: faithful
+# attempt: 1
+# started_utc: 2026-12-09T21:10:17+00:00
+# spec: {"attention": "uniform", "betas": [0.9, 0.98], "condition": "sphere_bounded_wd0", "dense_every": 5, "determinism": "full", "device": "cuda", "epochs": 20000, "grid": "faithful", "head": "bounded", "impl": "upstream", "lr": 0.0001, "norm": "sphere", "out": "results/raw/faithful/upstream__sphere_bounded_wd0__uniform__s01.json", "profile": "faithful", "run_id": "upstream__sphere_bounded_wd0__uniform__s01", "seed": 1, "sub": null, "weight_decay": 0.0, "weights_out": "artifacts/weights/faithful/upstream__sphere_bounded_wd0__uniform__s01.safetensors"}
+
+[2026-12-09T21:10:24+00:00] upstream: sphere_bounded_wd0 (model_type=spherical_nowd, weight_decay=0.0) seed=1 epochs=20000 LOG_EVERY=1000 device=cuda

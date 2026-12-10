@@ -1,0 +1,11 @@
+seed,last_logged_epoch,stop_reason,train_99,test_99,test_100,test_rise_onset,dense_peak_test_acc,final_test_acc
+1,64000,"early_stop: test_acc >= 0.99 at every evaluation in epochs [62000, 64000]",1860,56565.0,57565.0,39245,1.0,1.0
+2,60000,"early_stop: test_acc >= 0.99 at every evaluation in epochs [58000, 60000]",1250,48315.0,49960.0,25370,1.0,1.0
+3,74000,"early_stop: test_acc >= 0.99 at every evaluation in epochs [72000, 74000]",1280,61165.0,63435.0,39490,1.0,1.0
+4,55000,"early_stop: test_acc >= 0.99 at every evaluation in epochs [53000, 55000]",1295,40490.0,41800.0,11445,1.0,1.0
+5,99999,max_epochs,1255,95170.0,96175.0,61355,1.0,1.0
+6,99999,max_epochs,1270,89690.0,91250.0,78680,1.0,1.0
+7,92000,"early_stop: test_acc >= 0.99 at every evaluation in epochs [90000, 92000]",1585,76320.0,79705.0,38790,1.0,1.0
+8,52000,"early_stop: test_acc >= 0.99 at every evaluation in epochs [50000, 52000]",1400,36690.0,37665.0,13745,1.0,1.0
+9,91000,"early_stop: test_acc >= 0.99 at every evaluation in epochs [89000, 91000]",1290,69510.0,71065.0,4965,1.0,1.0
+10,99999,max_epochs,1430,,,32870,0.45329455196330687,0.4520639892605437

@@ -1,0 +1,14 @@
+# run: upstream__sphere_rawhead_wd1__uniform__s01__e500
+# profile: smoke/cpu
+# attempt: 1
+# started_utc: 2026-12-09T19:50:33+00:00
+# spec: {"attention": "uniform", "betas": [0.9, 0.98], "condition": "sphere_rawhead_wd1", "dense_every": 5, "determinism": "full", "device": "cpu", "epochs": 500, "grid": "faithful", "head": "raw", "impl": "upstream", "lr": 0.0001, "norm": "sphere", "out": "results/raw/smoke/cpu/upstream__sphere_rawhead_wd1__uniform__s01__e500.json", "profile": "smoke", "run_id": "upstream__sphere_rawhead_wd1__uniform__s01__e500", "seed": 1, "sub": "cpu", "threads": 8, "weight_decay": 1.0, "weights_out": "artifacts/weights/smoke/cpu/upstream__sphere_rawhead_wd1__uniform__s01__e500.safetensors"}
+
+[2026-12-09T19:50:37+00:00] upstream: sphere_rawhead_wd1 (model_type=spherical_wd, weight_decay=1.0) seed=1 epochs=500 LOG_EVERY=1000 device=cpu
+[2026-12-09T19:51:10+00:00] epoch=0 train_acc(pre-update)=0.010183 test_acc=0.008278
+[2026-12-09T19:51:10+00:00] epoch=499 train_acc(pre-update)=0.109138 test_acc=0.004810
+[2026-12-09T19:51:10+00:00] peak_test_acc=0.008278 runtime_s=33.2
+[2026-12-09T19:51:10+00:00] complete: upstream__sphere_rawhead_wd1__uniform__s01__e500 -> results/raw/smoke/cpu/upstream__sphere_rawhead_wd1__uniform__s01__e500.json (33.2 s)
+
+# exit_code: 0
+# elapsed_seconds: 38.4

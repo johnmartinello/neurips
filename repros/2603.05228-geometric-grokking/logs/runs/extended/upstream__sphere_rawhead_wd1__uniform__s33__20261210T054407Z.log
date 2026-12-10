@@ -1,0 +1,33 @@
+# run: upstream__sphere_rawhead_wd1__uniform__s33
+# profile: extended
+# attempt: 1
+# started_utc: 2026-12-10T05:44:07+00:00
+# spec: {"attention": "uniform", "betas": [0.9, 0.98], "condition": "sphere_rawhead_wd1", "dense_every": 5, "determinism": "full", "device": "cuda", "epochs": 20000, "grid": "faithful", "head": "raw", "impl": "upstream", "lr": 0.0001, "norm": "sphere", "out": "results/raw/extended/upstream__sphere_rawhead_wd1__uniform__s33.json", "profile": "extended", "run_id": "upstream__sphere_rawhead_wd1__uniform__s33", "seed": 33, "sub": null, "weight_decay": 1.0, "weights_out": "artifacts/weights/extended/upstream__sphere_rawhead_wd1__uniform__s33.safetensors"}
+
+[2026-12-10T05:44:11+00:00] upstream: sphere_rawhead_wd1 (model_type=spherical_wd, weight_decay=1.0) seed=33 epochs=20000 LOG_EVERY=1000 device=cuda
+[2026-12-10T05:46:28+00:00] epoch=0 train_acc(pre-update)=0.008616 test_acc=0.008950
+[2026-12-10T05:46:28+00:00] epoch=1000 train_acc(pre-update)=0.203916 test_acc=0.011523
+[2026-12-10T05:46:28+00:00] epoch=2000 train_acc(pre-update)=0.332115 test_acc=0.040832
+[2026-12-10T05:46:28+00:00] epoch=3000 train_acc(pre-update)=0.410183 test_acc=0.063318
+[2026-12-10T05:46:28+00:00] epoch=4000 train_acc(pre-update)=0.488512 test_acc=0.098333
+[2026-12-10T05:46:28+00:00] epoch=5000 train_acc(pre-update)=0.577807 test_acc=0.138830
+[2026-12-10T05:46:28+00:00] epoch=6000 train_acc(pre-update)=0.652741 test_acc=0.183689
+[2026-12-10T05:46:28+00:00] epoch=7000 train_acc(pre-update)=0.713577 test_acc=0.232464
+[2026-12-10T05:46:28+00:00] epoch=8000 train_acc(pre-update)=0.756658 test_acc=0.312115
+[2026-12-10T05:46:28+00:00] epoch=9000 train_acc(pre-update)=0.871018 test_acc=0.454190
+[2026-12-10T05:46:28+00:00] epoch=10000 train_acc(pre-update)=0.910444 test_acc=0.552970
+[2026-12-10T05:46:28+00:00] epoch=11000 train_acc(pre-update)=0.939426 test_acc=0.641906
+[2026-12-10T05:46:28+00:00] epoch=12000 train_acc(pre-update)=0.960313 test_acc=0.779394
+[2026-12-10T05:46:28+00:00] epoch=13000 train_acc(pre-update)=0.986945 test_acc=0.927061
+[2026-12-10T05:46:28+00:00] epoch=14000 train_acc(pre-update)=0.993473 test_acc=0.956035
+[2026-12-10T05:46:28+00:00] epoch=15000 train_acc(pre-update)=0.998172 test_acc=0.992393
+[2026-12-10T05:46:28+00:00] epoch=16000 train_acc(pre-update)=1.000000 test_acc=0.996868
+[2026-12-10T05:46:28+00:00] epoch=17000 train_acc(pre-update)=1.000000 test_acc=0.998769
+[2026-12-10T05:46:28+00:00] epoch=18000 train_acc(pre-update)=1.000000 test_acc=0.999441
+[2026-12-10T05:46:28+00:00] epoch=19000 train_acc(pre-update)=1.000000 test_acc=0.999105
+[2026-12-10T05:46:28+00:00] epoch=19999 train_acc(pre-update)=0.999478 test_acc=0.999441
+[2026-12-10T05:46:28+00:00] peak_test_acc=0.999441 runtime_s=137.2
+[2026-12-10T05:46:28+00:00] complete: upstream__sphere_rawhead_wd1__uniform__s33 -> results/raw/extended/upstream__sphere_rawhead_wd1__uniform__s33.json (137.2 s)
+
+# exit_code: 0
+# elapsed_seconds: 141.7

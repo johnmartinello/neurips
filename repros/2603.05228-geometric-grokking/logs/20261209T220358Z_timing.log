@@ -1,0 +1,70 @@
+# step: timing
+# started_utc: 2026-12-09T22:03:58+00:00
+# command: python -u scripts/run_profile.py --profile timing
+# image: grokking-repro:2603.05228 sha256:c5cc743be4fb862176f2a73e2b46e171384e33942d11d2ed1c15b3cb94017363
+
+[2026-12-09T22:03:59+00:00] profile timing: 30 runs planned, 0 already complete, 30 to run with 1 worker(s)
+[2026-12-09T22:07:10+00:00] complete: ours__ln_wd1__uniform__s01 attempt 1 in 191 s
+[2026-12-09T22:07:10+00:00] progress timing: 1/30 finished
+[2026-12-09T22:10:20+00:00] complete: ours__ln_wd1__uniform__s02 attempt 1 in 190 s
+[2026-12-09T22:10:20+00:00] progress timing: 2/30 finished
+[2026-12-09T22:13:30+00:00] complete: ours__ln_wd1__uniform__s03 attempt 1 in 190 s
+[2026-12-09T22:13:30+00:00] progress timing: 3/30 finished
+[2026-12-09T22:16:41+00:00] complete: ours__ln_wd1__uniform__s04 attempt 1 in 191 s
+[2026-12-09T22:16:41+00:00] progress timing: 4/30 finished
+[2026-12-09T22:19:51+00:00] complete: ours__ln_wd1__uniform__s05 attempt 1 in 190 s
+[2026-12-09T22:19:51+00:00] progress timing: 5/30 finished
+[2026-12-09T22:23:01+00:00] complete: ours__ln_wd1__uniform__s06 attempt 1 in 190 s
+[2026-12-09T22:23:01+00:00] progress timing: 6/30 finished
+[2026-12-09T22:26:12+00:00] complete: ours__ln_wd1__uniform__s07 attempt 1 in 191 s
+[2026-12-09T22:26:12+00:00] progress timing: 7/30 finished
+[2026-12-09T22:29:21+00:00] complete: ours__ln_wd1__uniform__s08 attempt 1 in 189 s
+[2026-12-09T22:29:21+00:00] progress timing: 8/30 finished
+[2026-12-09T22:32:31+00:00] complete: ours__ln_wd1__uniform__s09 attempt 1 in 190 s
+[2026-12-09T22:32:31+00:00] progress timing: 9/30 finished
+[2026-12-09T22:35:41+00:00] complete: ours__ln_wd1__uniform__s10 attempt 1 in 190 s
+[2026-12-09T22:35:41+00:00] progress timing: 10/30 finished
+[2026-12-09T22:39:03+00:00] complete: ours__sphere_rawhead_wd1__uniform__s01 attempt 1 in 202 s
+[2026-12-09T22:39:03+00:00] progress timing: 11/30 finished
+[2026-12-09T22:42:28+00:00] complete: ours__sphere_rawhead_wd1__uniform__s02 attempt 1 in 205 s
+[2026-12-09T22:42:28+00:00] progress timing: 12/30 finished
+[2026-12-09T22:45:53+00:00] complete: ours__sphere_rawhead_wd1__uniform__s03 attempt 1 in 205 s
+[2026-12-09T22:45:53+00:00] progress timing: 13/30 finished
+[2026-12-09T22:49:16+00:00] complete: ours__sphere_rawhead_wd1__uniform__s04 attempt 1 in 203 s
+[2026-12-09T22:49:16+00:00] progress timing: 14/30 finished
+[2026-12-09T22:52:40+00:00] complete: ours__sphere_rawhead_wd1__uniform__s05 attempt 1 in 204 s
+[2026-12-09T22:52:40+00:00] progress timing: 15/30 finished
+[2026-12-09T22:56:05+00:00] complete: ours__sphere_rawhead_wd1__uniform__s06 attempt 1 in 205 s
+[2026-12-09T22:56:05+00:00] progress timing: 16/30 finished
+[2026-12-09T22:59:30+00:00] complete: ours__sphere_rawhead_wd1__uniform__s07 attempt 1 in 205 s
+[2026-12-09T22:59:30+00:00] progress timing: 17/30 finished
+[2026-12-09T23:02:58+00:00] complete: ours__sphere_rawhead_wd1__uniform__s08 attempt 1 in 208 s
+[2026-12-09T23:02:58+00:00] progress timing: 18/30 finished
+[2026-12-09T23:06:25+00:00] complete: ours__sphere_rawhead_wd1__uniform__s09 attempt 1 in 207 s
+[2026-12-09T23:06:25+00:00] progress timing: 19/30 finished
+[2026-12-09T23:09:52+00:00] complete: ours__sphere_rawhead_wd1__uniform__s10 attempt 1 in 208 s
+[2026-12-09T23:09:52+00:00] progress timing: 20/30 finished
+[2026-12-09T23:13:31+00:00] complete: ours__sphere_bounded_wd0__uniform__s01 attempt 1 in 218 s
+[2026-12-09T23:13:31+00:00] progress timing: 21/30 finished
+[2026-12-09T23:17:07+00:00] complete: ours__sphere_bounded_wd0__uniform__s02 attempt 1 in 216 s
+[2026-12-09T23:17:07+00:00] progress timing: 22/30 finished
+[2026-12-09T23:20:45+00:00] complete: ours__sphere_bounded_wd0__uniform__s03 attempt 1 in 219 s
+[2026-12-09T23:20:45+00:00] progress timing: 23/30 finished
+[2026-12-09T23:24:22+00:00] complete: ours__sphere_bounded_wd0__uniform__s04 attempt 1 in 216 s
+[2026-12-09T23:24:22+00:00] progress timing: 24/30 finished
+[2026-12-09T23:27:58+00:00] complete: ours__sphere_bounded_wd0__uniform__s05 attempt 1 in 216 s
+[2026-12-09T23:27:58+00:00] progress timing: 25/30 finished
+[2026-12-09T23:31:36+00:00] complete: ours__sphere_bounded_wd0__uniform__s06 attempt 1 in 218 s
+[2026-12-09T23:31:36+00:00] progress timing: 26/30 finished
+[2026-12-09T23:35:11+00:00] complete: ours__sphere_bounded_wd0__uniform__s07 attempt 1 in 215 s
+[2026-12-09T23:35:11+00:00] progress timing: 27/30 finished
+[2026-12-09T23:38:45+00:00] complete: ours__sphere_bounded_wd0__uniform__s08 attempt 1 in 214 s
+[2026-12-09T23:38:45+00:00] progress timing: 28/30 finished
+[2026-12-09T23:42:20+00:00] complete: ours__sphere_bounded_wd0__uniform__s09 attempt 1 in 215 s
+[2026-12-09T23:42:20+00:00] progress timing: 29/30 finished
+[2026-12-09T23:45:56+00:00] complete: ours__sphere_bounded_wd0__uniform__s10 attempt 1 in 216 s
+[2026-12-09T23:45:56+00:00] progress timing: 30/30 finished
+[2026-12-09T23:45:56+00:00] profile timing summary: {"planned": 30, "skipped_complete": 0, "completed": 30, "failed": [], "wall_s": 6117.4}
+
+# exit_code: 0
+# elapsed_seconds: 6118.0

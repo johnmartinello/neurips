@@ -1,0 +1,115 @@
+{
+ "schema": "gg-run/v1",
+ "status": "complete",
+ "run_id": "upstream__sphere_rawhead_wd1__uniform__s01__e500",
+ "profile": "smoke",
+ "spec": {
+  "profile": "smoke",
+  "sub": "cpu",
+  "run_id": "upstream__sphere_rawhead_wd1__uniform__s01__e500",
+  "impl": "upstream",
+  "condition": "sphere_rawhead_wd1",
+  "norm": "sphere",
+  "head": "raw",
+  "weight_decay": 1.0,
+  "attention": "uniform",
+  "seed": 1,
+  "epochs": 500,
+  "lr": 0.0001,
+  "betas": [
+   0.9,
+   0.98
+  ],
+  "grid": "faithful",
+  "dense_every": 5,
+  "determinism": "full",
+  "device": "cpu",
+  "out": "results/raw/smoke/cpu/upstream__sphere_rawhead_wd1__uniform__s01__e500.json",
+  "weights_out": "artifacts/weights/smoke/cpu/upstream__sphere_rawhead_wd1__uniform__s01__e500.safetensors",
+  "threads": 8
+ },
+ "spec_sha256": "ede8b9d894ae7eacb032b60787148489bb11cd02bc3b5c868738bf8f2d8681f7",
+ "started_utc": "2026-12-09T19:50:33+00:00",
+ "code_sha256": {
+  "common.py": "3bfb28dd9b1bdc860a3867858955bc63dd34b9f4dd02bdeb391da9b5b2f8c116",
+  "grokking.py": "3f544aa61c25b4c316ab94e638c96f69be624486da314424e9e4d961addf06bb",
+  "upstream_harness.py": "e70dc64d35f228b362af98f1bcb2838a224dbafa9144bbcc9173cd8a05906e9c",
+  "train_one.py": "5bbd8b9dbd4db7aed4de391a32038f5857e8f0d1d788630045c8324b90f3b3e2"
+ },
+ "determinism_requested": "full",
+ "impl": "upstream",
+ "history": {
+  "epoch": [
+   0,
+   499
+  ],
+  "train_acc": [
+   0.010182767175137997,
+   0.1091383844614029
+  ],
+  "test_acc": [
+   0.00827833078801632,
+   0.004810381680727005
+  ],
+  "train_correct_pre": [
+   39,
+   418
+  ],
+  "test_correct": [
+   74,
+   43
+  ]
+ },
+ "peak_test_acc_upstream": 0.00827833078801632,
+ "runtime_s": 33.17631928999981,
+ "stop_reason": "max_epochs",
+ "last_epoch": 499,
+ "n_train": 3830,
+ "n_test": 8939,
+ "final_weights": {
+  "path": "artifacts/weights/smoke/cpu/upstream__sphere_rawhead_wd1__uniform__s01__e500.safetensors",
+  "sha256": "4777cd7d10cfaa7dba5b160f1e22dae379bfea6386dd3b0880675e7a2a499d86",
+  "bytes": 907768
+ },
+ "upstream": {
+  "commit": "a73f13ec9c5b5af6b8abee796956b0a52927e76a",
+  "notebook": "Final_No_attention_all_models.ipynb",
+  "notebook_sha256": "c02ff7995e7532012a1b144041cad96c904ce582588406ad1c99f5cd0bcc6605",
+  "model_type": "spherical_wd",
+  "notebook_weight_decay_for_model_type": 1.0,
+  "LR": 0.0001,
+  "EPOCHS_notebook": 20000,
+  "LOG_EVERY": 1000,
+  "LOG_EVERY_overridden": false
+ },
+ "optimizer": {
+  "name": "AdamW",
+  "lr": 0.0001,
+  "betas": [
+   0.9,
+   0.98
+  ],
+  "weight_decay": 1.0,
+  "note": "constructed inside the notebook's train_model()"
+ },
+ "determinism": {
+  "deterministic_algorithms": true,
+  "deterministic_warn_only": false,
+  "cudnn_deterministic": true,
+  "cudnn_benchmark": false,
+  "float32_matmul_precision": "highest",
+  "cublas_workspace_config": ":4096:8",
+  "cuda_matmul_fp32_precision": "ieee"
+ },
+ "env": {
+  "python": "3.12.16",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "torch": "2.15.0+cu132",
+  "torch_cuda": "13.2",
+  "numpy": "2.5.5",
+  "num_threads": 8,
+  "device": "cpu",
+  "cudnn": 92600
+ },
+ "ended_utc": "2026-12-09T19:51:10+00:00"
+}

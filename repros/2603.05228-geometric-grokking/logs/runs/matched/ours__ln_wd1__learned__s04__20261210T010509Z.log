@@ -1,0 +1,32 @@
+# run: ours__ln_wd1__learned__s04
+# profile: matched
+# attempt: 1
+# started_utc: 2026-12-10T01:05:09+00:00
+# spec: {"attention": "learned", "betas": [0.9, 0.98], "condition": "ln_wd1", "dense_every": 5, "determinism": "full", "device": "cuda", "epochs": 20000, "grid": "dense", "head": "raw", "impl": "ours", "lr": 0.0001, "norm": "layernorm", "out": "results/raw/matched/ours__ln_wd1__learned__s04.json", "profile": "matched", "run_id": "ours__ln_wd1__learned__s04", "seed": 4, "sub": null, "weight_decay": 1.0, "weights_out": "artifacts/weights/matched/ours__ln_wd1__learned__s04.safetensors"}
+
+[2026-12-10T01:05:12+00:00] ours: ln_wd1 attention=learned seed=4 epochs=20000 grid=dense (4001 evaluations) device=cuda
+[2026-12-10T01:05:13+00:00] epoch=0 train_pre=0.0068 train=0.0068 test=0.0097 train_loss=4.878 test_loss=4.87 elapsed_s=0.3
+[2026-12-10T01:05:25+00:00] epoch=1000 train_pre=0.9031 train=0.9018 test=0.0574 train_loss=1.121 test_loss=5.799 elapsed_s=12.6
+[2026-12-10T01:05:37+00:00] epoch=2000 train_pre=1.0000 train=1.0000 test=0.1092 train_loss=0.1113 test_loss=7.147 elapsed_s=24.2
+[2026-12-10T01:05:48+00:00] epoch=3000 train_pre=1.0000 train=1.0000 test=0.1246 train_loss=0.01867 test_loss=8.458 elapsed_s=35.7
+[2026-12-10T01:06:00+00:00] epoch=4000 train_pre=0.9990 train=0.9997 test=0.1127 train_loss=0.05933 test_loss=8.517 elapsed_s=47.3
+[2026-12-10T01:06:11+00:00] epoch=5000 train_pre=1.0000 train=1.0000 test=0.1301 train_loss=0.0245 test_loss=8.375 elapsed_s=58.8
+[2026-12-10T01:06:23+00:00] epoch=6000 train_pre=1.0000 train=1.0000 test=0.1353 train_loss=0.03262 test_loss=8.065 elapsed_s=70.3
+[2026-12-10T01:06:34+00:00] epoch=7000 train_pre=0.9493 train=0.9460 test=0.1015 train_loss=0.3202 test_loss=7.99 elapsed_s=81.9
+[2026-12-10T01:06:46+00:00] epoch=8000 train_pre=1.0000 train=1.0000 test=0.1407 train_loss=0.06084 test_loss=7.555 elapsed_s=93.4
+[2026-12-10T01:06:57+00:00] epoch=9000 train_pre=1.0000 train=1.0000 test=0.1323 train_loss=0.08624 test_loss=7.667 elapsed_s=105.0
+[2026-12-10T01:07:09+00:00] epoch=10000 train_pre=0.9990 train=0.9997 test=0.1369 train_loss=0.1201 test_loss=7.493 elapsed_s=116.6
+[2026-12-10T01:07:20+00:00] epoch=11000 train_pre=1.0000 train=1.0000 test=0.1514 train_loss=0.07038 test_loss=7.541 elapsed_s=128.0
+[2026-12-10T01:07:32+00:00] epoch=12000 train_pre=1.0000 train=1.0000 test=0.1593 train_loss=0.04607 test_loss=7.591 elapsed_s=139.6
+[2026-12-10T01:07:43+00:00] epoch=13000 train_pre=1.0000 train=1.0000 test=0.1618 train_loss=0.04464 test_loss=7.59 elapsed_s=151.0
+[2026-12-10T01:07:55+00:00] epoch=14000 train_pre=1.0000 train=1.0000 test=0.1708 train_loss=0.03648 test_loss=7.642 elapsed_s=162.5
+[2026-12-10T01:08:06+00:00] epoch=15000 train_pre=1.0000 train=1.0000 test=0.1757 train_loss=0.02902 test_loss=7.66 elapsed_s=174.2
+[2026-12-10T01:08:18+00:00] epoch=16000 train_pre=1.0000 train=1.0000 test=0.1817 train_loss=0.0246 test_loss=7.649 elapsed_s=185.6
+[2026-12-10T01:08:30+00:00] epoch=17000 train_pre=1.0000 train=1.0000 test=0.1865 train_loss=0.01337 test_loss=7.945 elapsed_s=197.2
+[2026-12-10T01:08:41+00:00] epoch=18000 train_pre=1.0000 train=1.0000 test=0.1926 train_loss=0.01271 test_loss=7.836 elapsed_s=208.8
+[2026-12-10T01:08:53+00:00] epoch=19000 train_pre=1.0000 train=1.0000 test=0.1985 train_loss=0.01365 test_loss=7.629 elapsed_s=220.2
+[2026-12-10T01:09:04+00:00] epoch=19999 train_pre=1.0000 train=1.0000 test=0.2033 train_loss=0.01118 test_loss=7.443 elapsed_s=231.7
+[2026-12-10T01:09:04+00:00] complete: ours__ln_wd1__learned__s04 -> results/raw/matched/ours__ln_wd1__learned__s04.json (231.7 s)
+
+# exit_code: 0
+# elapsed_seconds: 236.0
