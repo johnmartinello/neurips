@@ -10,7 +10,7 @@ Candidate and selected papers found through the official NeurIPS 2026 ML Intern 
 ## Selected papers (4/5 — 1 slot open)
 
 1. **`2605.06466`** — *Diversity Curves for Graph Representation Learning* (**Verdict: `verified`**)
-2. **`2603.05228`** — *The Geometric Inductive Bias of Grokking: Bypassing Phase Transitions via Architectural Topology* (**Verdict: `verified`**; published on HF Hub)
+2. **`2603.05228`** — *The Geometric Inductive Bias of Grokking: Bypassing Phase Transitions via Architectural Topology* (**Verdict: `verified`**; submitted)
 3. **`2602.08616`** — *Breaking the Grid: Distance-Guided Reinforcement Learning in Large Discrete Action Spaces*
 4. **`2602.13483`** — *Finding Interpretable Prompt-Specific Circuits in Language Models* (ACC++)
 
@@ -28,7 +28,7 @@ Candidate and selected papers found through the official NeurIPS 2026 ML Intern 
 
 ## The Geometric Inductive Bias of Grokking: Bypassing Phase Transitions via Architectural Topology
 
-- **Status:** Selected (4/5) · **Reproduced (`verified`)** on Dec 10, 2026 in [`repros/2603.05228-geometric-grokking/`](./repros/2603.05228-geometric-grokking/README.md) (249 runs in Docker on RTX 1000 Ada; LayerNorm 9/10 mean 100.00%, Sphere λ=1 3/10 mean 98.73% [7/30 on seeds 11–40], Sphere λ=0 10/10 mean 100.00% [30/30 on seeds 11–40]; C4 LayerNorm 10/10, C5 LayerNorm 0/10, C3 normalized λ=1 hits 10/10 peak with 55–75% drawdowns; published on HF Hub, awaiting submission form).
+- **Status:** Selected (4/5) · **Reproduced (`verified`) & Submitted** on Dec 10, 2026 in [`repros/2603.05228-geometric-grokking/`](./repros/2603.05228-geometric-grokking/README.md) (249 runs in Docker on RTX 1000 Ada; LayerNorm 9/10 mean 100.00%, Sphere λ=1 3/10 mean 98.73% [7/30 on seeds 11–40], Sphere λ=0 10/10 mean 100.00% [30/30 on seeds 11–40]; C4 LayerNorm 10/10, C5 LayerNorm 0/10, C3 normalized λ=1 hits 10/10 peak with 55–75% drawdowns; submitted via official form at commit `a20ec42d`, `complete: true`).
 - **Paper:** Version 3, arXiv:2603.05228.
 - **Author:** Alper YILDIRIM.
 - **Paper:** https://arxiv.org/abs/2603.05228v3
